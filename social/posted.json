@@ -735,6 +735,62 @@
    "title": "Drip pricing and hidden fees: what the law says in the UK, US and EU",
    "site": "OnBusLaw",
    "buffer": "6b0af71dc2294c5dfcd8d08f"
+  },
+  {
+   "at": "2026-11-30T17:00:00.000Z",
+   "service": "facebook",
+   "url": "https://petsavings.shmor.ai/blog/is-my-dog-or-cat-overweight/",
+   "title": "Is my dog or cat overweight? A simple hands-on check you can do at home",
+   "site": "PetSavings",
+   "buffer": "6b0c48d13e3c740122c36b1e"
+  },
+  {
+   "at": "2026-11-30T17:00:00.000Z",
+   "service": "twitter",
+   "url": "https://petsavings.shmor.ai/blog/is-my-dog-or-cat-overweight/",
+   "title": "Is my dog or cat overweight? A simple hands-on check you can do at home",
+   "site": "PetSavings",
+   "buffer": "6b0c48d1ccd8867028093016"
+  },
+  {
+   "at": "2026-12-01T08:00:00.000Z",
+   "service": "facebook",
+   "url": "https://profinders.shmor.ai/blog/making-tax-digital-income-tax-sole-traders-landlords/",
+   "title": "Making Tax Digital for Income Tax: who must join, and what to do next",
+   "site": "ProFinders",
+   "buffer": "6b0c48d129c771e720b5d28f"
+  },
+  {
+   "at": "2026-12-01T08:00:00.000Z",
+   "service": "twitter",
+   "url": "https://profinders.shmor.ai/blog/making-tax-digital-income-tax-sole-traders-landlords/",
+   "title": "Making Tax Digital for Income Tax: who must join, and what to do next",
+   "site": "ProFinders",
+   "buffer": "6b0c48d1fdca5b4894df09af"
+  },
+  {
+   "at": "2026-12-01T12:00:00.000Z",
+   "service": "facebook",
+   "url": "https://prosourced.shmor.ai/blog/employment-rights-act-2025-what-employers-need-to-know/",
+   "title": "The UK Employment Rights Act 2025: dates every employer should know",
+   "site": "ProSourced",
+   "buffer": "6b0c48d23e3c740122c36b68"
+  },
+  {
+   "at": "2026-12-01T12:00:00.000Z",
+   "service": "twitter",
+   "url": "https://prosourced.shmor.ai/blog/employment-rights-act-2025-what-employers-need-to-know/",
+   "title": "The UK Employment Rights Act 2025: dates every employer should know",
+   "site": "ProSourced",
+   "buffer": "6b0c48d2fdca5b4894df09dc"
+  },
+  {
+   "at": "2026-12-01T12:00:00.000Z",
+   "service": "linkedin",
+   "url": "https://prosourced.shmor.ai/blog/employment-rights-act-2025-what-employers-need-to-know/",
+   "title": "The UK Employment Rights Act 2025: dates every employer should know",
+   "site": "ProSourced",
+   "buffer": "6b0c48d2fdca5b4894df0a04"
   }
  ]
 }
