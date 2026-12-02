@@ -3358,6 +3358,20 @@ Object.assign(AFFILIATE_LINKS, {
     },
     "sector": "petsavings"
   },
+  "rk52910-home": {
+    "merchant": "Easy Plumbing",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=viZlAleWBzM&offerid=1898982.5&type=3&subid=0",
+    "blurb": "US online store for plumbing supplies, fixtures and parts.",
+    "sector": "localplumbers"
+  },
+  "rk53950-filters": {
+    "merchant": "Waterdrop",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=viZlAleWBzM&offerid=1888875.3&type=3&subid=0",
+    "blurb": "Water filters, under-sink and reverse osmosis systems (US store).",
+    "sector": "localplumbers"
+  },
   "cj4544498-business": {
     "merchant": "LawDepot",
     "network": "cj",

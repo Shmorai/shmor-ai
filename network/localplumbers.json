@@ -66,7 +66,20 @@
     }
   ],
   "offers": [],
-  "links": {},
+  "links": {
+    "rk52910-home": {
+      "merchant": "Easy Plumbing",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=viZlAleWBzM&offerid=1898982.5&type=3&subid=0",
+      "blurb": "US online store for plumbing supplies, fixtures and parts."
+    },
+    "rk53950-filters": {
+      "merchant": "Waterdrop",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=viZlAleWBzM&offerid=1888875.3&type=3&subid=0",
+      "blurb": "Water filters, under-sink and reverse osmosis systems (US store)."
+    }
+  },
   "seo": {
     "siteName": "LocalPlumbers",
     "description": "Compare and get introduced to local plumbers in the UK and USA. Choose your country and region, then compare ways to find a plumber you can trust.",
