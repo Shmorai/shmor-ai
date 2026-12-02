@@ -228,6 +228,72 @@
         "height": 50,
         "alt": "VIP Cars: save up to 70% on car rentals"
       }
+    },
+    "rk44683-home": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=NgCfHZ1ySuk&offerid=748863.1552&type=3&subid=0",
+      "blurb": "Green Motion: UK-based car and van rental with branches at airports worldwide."
+    },
+    "rk44683-drivegreen": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=NgCfHZ1ySuk&offerid=748863.1556&type=3&subid=0",
+      "expires": "2032-10-12",
+      "then": "rk44683-home",
+      "blurb": "Green Motion's free Drive Green rewards: 10% off direct bookings when you join, 15% at VIP level."
+    },
+    "rk44683-b-728": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=NgCfHZ1ySuk&offerid=748863.47&subid=0&type=4",
+      "banner": {
+        "src": "/assets/img/partners/rk44683-b-728.png",
+        "width": 728,
+        "height": 90,
+        "alt": "Green Motion"
+      }
+    },
+    "rk44683-b-300": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=NgCfHZ1ySuk&offerid=748863.44&subid=0&type=4",
+      "banner": {
+        "src": "/assets/img/partners/rk44683-b-300.png",
+        "width": 300,
+        "height": 250,
+        "alt": "Green Motion"
+      }
+    },
+    "rk44683-lhr": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/deeplink?id=NgCfHZ1ySuk&mid=44683&murl=https%3A%2F%2Fgreenmotion.com%2Flocations%2Funited-kingdom%2Flondon-heathrow-airport"
+    },
+    "rk44683-lgw": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/deeplink?id=NgCfHZ1ySuk&mid=44683&murl=https%3A%2F%2Fgreenmotion.com%2Flocations%2Funited-kingdom%2Flondon-gatwick-airport"
+    },
+    "rk44683-fao": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/deeplink?id=NgCfHZ1ySuk&mid=44683&murl=https%3A%2F%2Fgreenmotion.com%2Flocations%2Fportugal%2Ffaro-airport"
+    },
+    "rk44683-mco": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/deeplink?id=NgCfHZ1ySuk&mid=44683&murl=https%3A%2F%2Fgreenmotion.com%2Flocations%2Funited-states%2Forlando-airport"
+    },
+    "rk44683-lax": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/deeplink?id=NgCfHZ1ySuk&mid=44683&murl=https%3A%2F%2Fgreenmotion.com%2Flocations%2Funited-states%2Flos-angeles-airport"
+    },
+    "rk44683-dxb": {
+      "merchant": "Green Motion",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/deeplink?id=NgCfHZ1ySuk&mid=44683&murl=https%3A%2F%2Fgreenmotion.com%2Flocations%2Funited-arab-emirates%2Fdubai-airport"
     }
   },
   "seo": {
