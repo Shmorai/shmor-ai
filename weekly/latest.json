@@ -1,10 +1,21 @@
 {
-  "issue": "2026-W48",
-  "generated": "2026-11-29T06:43:40.510Z",
-  "subject": "The Shmor Weekly: Does the Construction Act apply to your job?",
-  "preheader": "This week: BuildLaw, HappyDaysOut, LocalPlumbers and more, all in one place.",
+  "issue": "2026-W49",
+  "generated": "2026-12-02T01:05:07.889Z",
+  "subject": "The Shmor Weekly: How to get rid of old gadget batteries safely (and why the bin is the wrong place)",
+  "preheader": "This week: ViralGadgets, BuildLaw, HappyDaysOut and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
+    {
+      "site": "ViralGadgets",
+      "siteId": "viralgadgets",
+      "accent": "#0E0E10",
+      "date": "2026-12-01",
+      "title": "How to get rid of old gadget batteries safely (and why the bin is the wrong place)",
+      "blurb": "Where old lithium-ion batteries and gadgets should go, and how to store them safely until then.",
+      "url": "https://viralgadgets.shmor.ai/blog/dispose-old-gadget-batteries-safely/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "A silver iPhone next to a cup and a MacBook"
+    },
     {
       "site": "BuildLaw",
       "siteId": "buildlaw",
@@ -12,7 +23,7 @@
       "date": "2026-11-28",
       "title": "Does the Construction Act apply to your job?",
       "blurb": "What counts as a construction contract, what the Act excludes, and why work for a homeowner living in the property is usually outside it.",
-      "url": "https://buildlaw.shmor.ai/blog/does-the-construction-act-apply-to-my-job/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48",
+      "url": "https://buildlaw.shmor.ai/blog/does-the-construction-act-apply-to-my-job/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1564846824194-346b7871b855?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Person writing on a white printed form with a pen"
     },
@@ -23,7 +34,7 @@
       "date": "2026-11-28",
       "title": "Santa steam train specials: how to book one and what to check first",
       "blurb": "How Santa special bookings work, what is included and what to ask before you pay.",
-      "url": "https://happydaysout.shmor.ai/blog/santa-steam-train-specials-booking-tips/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48",
+      "url": "https://happydaysout.shmor.ai/blog/santa-steam-train-specials-booking-tips/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1535535112387-56ffe8db21ff?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "A heritage steam train passing through a forest"
     },
@@ -34,7 +45,7 @@
       "date": "2026-11-28",
       "title": "Who is responsible for water pipes: you or your water company?",
       "blurb": "Which water pipes belong to you and which to your water company in the UK, and what to do about a leak.",
-      "url": "https://localplumbers.shmor.ai/blog/who-is-responsible-for-water-pipes-uk/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48",
+      "url": "https://localplumbers.shmor.ai/blog/who-is-responsible-for-water-pipes-uk/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1596394723269-b2cbca4e6313?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Water drop on a brass pipe"
     },
@@ -45,7 +56,7 @@
       "date": "2026-11-28",
       "title": "Fake reviews: what the law says in the UK, US and EU",
       "blurb": "The UK ban on fake and hidden incentivised reviews, the US FTC rule, and what sellers and shoppers should do.",
-      "url": "https://onbuslaw.shmor.ai/blog/fake-reviews-law-uk-us-eu/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48",
+      "url": "https://onbuslaw.shmor.ai/blog/fake-reviews-law-uk-us-eu/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Statue of Lady Justice holding scales and a sword"
     },
@@ -56,7 +67,7 @@
       "date": "2026-11-28",
       "title": "Making Tax Digital for Income Tax: who must join, and what to do next",
       "blurb": "Thresholds, start dates, quarterly deadlines and penalties for Making Tax Digital for Income Tax, with tips on getting help.",
-      "url": "https://profinders.shmor.ai/blog/making-tax-digital-income-tax-sole-traders-landlords/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48",
+      "url": "https://profinders.shmor.ai/blog/making-tax-digital-income-tax-sole-traders-landlords/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Tax paperwork, a pen and a phone calculator on a desk"
     },
@@ -67,7 +78,7 @@
       "date": "2026-11-28",
       "title": "The UK Employment Rights Act 2025: dates every employer should know",
       "blurb": "A dated timeline of UK Employment Rights Act changes, and when a small business should get HR or legal help.",
-      "url": "https://prosourced.shmor.ai/blog/employment-rights-act-2025-what-employers-need-to-know/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48",
+      "url": "https://prosourced.shmor.ai/blog/employment-rights-act-2025-what-employers-need-to-know/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "HR consultant meeting a candidate at an office desk"
     },
@@ -78,24 +89,13 @@
       "date": "2026-11-28",
       "title": "Porch planning permission: the 3m² rule and what else to check",
       "blurb": "The size and position limits for a porch without planning permission in England, and when Building Regulations apply.",
-      "url": "https://tradesstation.shmor.ai/blog/porch-planning-permission-building-regulations/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48",
+      "url": "https://tradesstation.shmor.ai/blog/porch-planning-permission-building-regulations/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1754063257992-bb9eabdbdd86?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Modern single-storey home extension with large glazed windows"
-    },
-    {
-      "site": "UK SEW",
-      "siteId": "uksew",
-      "accent": "#14213D",
-      "date": "2026-11-28",
-      "title": "Sewing machine electrical safety: the checks every UK sewer should make",
-      "blurb": "Plug, cord, RCD and recall checks for electric sewing machines in UK homes, and the warning signs to act on.",
-      "url": "https://uksew.shmor.ai/blog/sewing-machine-electrical-safety/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48",
-      "image": "https://images.unsplash.com/photo-1605002619330-080580537d72?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "White and blue domestic sewing machine"
     }
   ],
   "cta": {
     "text": "Explore every Shmor marketplace",
-    "url": "https://shmor.ai/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W48"
+    "url": "https://shmor.ai/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49"
   }
 }
