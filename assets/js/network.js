@@ -3437,6 +3437,25 @@ Object.assign(AFFILIATE_LINKS, {
     },
     "sector": "petsavings"
   },
+  "rk53633-home": {
+    "merchant": "Paw.com",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=MAGiftVC%2aHQ&offerid=1783560.2&type=3&subid=0",
+    "blurb": "Paw.com: washable dog beds and waterproof throw blankets. US store that also ships internationally (shipping, taxes and duties shown at checkout).",
+    "sector": "petsavings"
+  },
+  "rk53633-logo": {
+    "merchant": "Paw.com",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=MAGiftVC%2aHQ&offerid=1783560.10&subid=0&type=4",
+    "banner": {
+      "src": "/assets/img/partners/rk53633-logo.png",
+      "width": 1476,
+      "height": 472,
+      "alt": "Paw.com"
+    },
+    "sector": "petsavings"
+  },
   "rk52910-home": {
     "merchant": "Easy Plumbing",
     "network": "rakuten",
