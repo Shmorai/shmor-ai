@@ -863,6 +863,62 @@
    "title": "Porch planning permission: the 3m² rule and what else to check",
    "site": "TradesStation",
    "buffer": "6b0dd09bb616c948fb20d139"
+  },
+  {
+   "at": "2026-12-03T08:00:00.000Z",
+   "service": "facebook",
+   "url": "https://traveldeals.shmor.ai/blog/fcdo-travel-advice-check-before-you-book/",
+   "title": "FCDO travel advice: what to check before you book",
+   "site": "TravelDeals",
+   "buffer": "6b0f8e57a547c92df838a709"
+  },
+  {
+   "at": "2026-12-03T08:00:00.000Z",
+   "service": "twitter",
+   "url": "https://traveldeals.shmor.ai/blog/fcdo-travel-advice-check-before-you-book/",
+   "title": "FCDO travel advice: what to check before you book",
+   "site": "TravelDeals",
+   "buffer": "6b0f8e57f77e1a4f4aa7d068"
+  },
+  {
+   "at": "2026-12-03T12:00:00.000Z",
+   "service": "facebook",
+   "url": "https://uksew.shmor.ai/blog/protect-wool-and-yarn-from-clothes-moths/",
+   "title": "How to protect wool and yarn from clothes moths",
+   "site": "UK SEW",
+   "buffer": "6b0f8e58a547c92df838a736"
+  },
+  {
+   "at": "2026-12-03T12:00:00.000Z",
+   "service": "twitter",
+   "url": "https://uksew.shmor.ai/blog/protect-wool-and-yarn-from-clothes-moths/",
+   "title": "How to protect wool and yarn from clothes moths",
+   "site": "UK SEW",
+   "buffer": "6b0f8e58c64318af5262ed3a"
+  },
+  {
+   "at": "2026-12-03T12:00:00.000Z",
+   "service": "linkedin",
+   "url": "https://uksew.shmor.ai/blog/protect-wool-and-yarn-from-clothes-moths/",
+   "title": "How to protect wool and yarn from clothes moths",
+   "site": "UK SEW",
+   "buffer": "6b0f8e585cc14d2c86bed73f"
+  },
+  {
+   "at": "2026-12-03T17:00:00.000Z",
+   "service": "facebook",
+   "url": "https://viralgadgets.shmor.ai/blog/dispose-old-gadget-batteries-safely/",
+   "title": "How to get rid of old gadget batteries safely (and why the bin is the wrong place)",
+   "site": "ViralGadgets",
+   "buffer": "6b0f8e58f77e1a4f4aa7d0a3"
+  },
+  {
+   "at": "2026-12-03T17:00:00.000Z",
+   "service": "twitter",
+   "url": "https://viralgadgets.shmor.ai/blog/dispose-old-gadget-batteries-safely/",
+   "title": "How to get rid of old gadget batteries safely (and why the bin is the wrong place)",
+   "site": "ViralGadgets",
+   "buffer": "6b0f8e58667b9591ec06b6c0"
   }
  ]
 }

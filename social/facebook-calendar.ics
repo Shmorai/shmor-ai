@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:shmor-20261117184500000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261117T184500Z
 DTEND:20261117T190000Z
 SUMMARY:✅ Facebook + X + LinkedIn: BestVPNs: How to test your VPN for IP
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261118T080000Z
 DTEND:20261118T081500Z
 SUMMARY:✅ Facebook + X: BuildLaw: Are construction retentions being bann
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261118T120000Z
 DTEND:20261118T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: CareCompass: Medicare open enrollment
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261118T170000Z
 DTEND:20261118T171500Z
 SUMMARY:✅ Facebook + X: CarHireDeals: Dubai car rental
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261119T080000Z
 DTEND:20261119T081500Z
 SUMMARY:✅ Facebook + X: CruiseDeals: Christmas and New Year cruises: fes
@@ -149,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261119T120000Z
 DTEND:20261119T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: DevisArtisans: Audit énergétique :
@@ -185,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261119T170000Z
 DTEND:20261119T171500Z
 SUMMARY:✅ Facebook + X: DomCom Insure: Christmas gifts and your contents
@@ -213,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261120T080000Z
 DTEND:20261120T081500Z
 SUMMARY:✅ Facebook + X: EnergySavers: Energy price cap January 2027: whe
@@ -241,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261120T120000Z
 DTEND:20261120T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: FullBars: How to switch mobile provid
@@ -274,7 +274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261120T170000Z
 DTEND:20261120T171500Z
 SUMMARY:✅ Facebook + X: HandwerkerFinder: Drei Angebote einholen und fai
@@ -300,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261121T080000Z
 DTEND:20261121T081500Z
 SUMMARY:✅ Facebook + X: HappyDaysOut: An advent calendar of days out
@@ -325,7 +325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261121T120000Z
 DTEND:20261121T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: HotelHero: UK visitor levy: what Edin
@@ -362,7 +362,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261121T170000Z
 DTEND:20261121T171500Z
 SUMMARY:✅ Facebook + X: LocalPlumbers: Frozen pipes: what to do\, and wh
@@ -388,7 +388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261122T080000Z
 DTEND:20261122T081500Z
 SUMMARY:✅ Facebook + X: OnBusLaw: Selling on Vinted or eBay: when platfo
@@ -418,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261122T120000Z
 DTEND:20261122T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: PetSavings: Pet insurance: pre-existi
@@ -454,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261122T170000Z
 DTEND:20261122T171500Z
 SUMMARY:✅ Facebook + X: ProFinders: Employment Rights Act 2025: the date
@@ -482,7 +482,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261123T080000Z
 DTEND:20261123T081500Z
 SUMMARY:✅ Facebook + X: ProSourced: Making Tax Digital for Income Tax: d
@@ -510,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261123T120000Z
 DTEND:20261123T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: SillyBaby: Winter baby care: cosy\, s
@@ -540,7 +540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261123T170000Z
 DTEND:20261123T171500Z
 SUMMARY:✅ Facebook + X: StorageSavings: Storing a car for winter: SORN\,
@@ -568,7 +568,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261124T080000Z
 DTEND:20261124T081500Z
 SUMMARY:✅ Facebook + X: TapTill: Card chargebacks: how they work and wha
@@ -596,7 +596,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261124T120000Z
 DTEND:20261124T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: TradesStation: Replacement windows an
@@ -633,7 +633,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261124T170000Z
 DTEND:20261124T171500Z
 SUMMARY:✅ Facebook + X: TravelDeals: Black Friday travel deals: how to t
@@ -663,7 +663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261125T080000Z
 DTEND:20261125T081500Z
 SUMMARY:✅ Facebook + X: UK SEW: How to mend clothes: simple sewing repai
@@ -689,7 +689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261125T120000Z
 DTEND:20261125T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: ViralGadgets: Cheap chargers and powe
@@ -724,7 +724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261125T170000Z
 DTEND:20261125T171500Z
 SUMMARY:✅ Facebook + X: VoucherVault: Black Friday fake discounts: how t
@@ -752,7 +752,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261126T080000Z
 DTEND:20261126T081500Z
 SUMMARY:✅ Facebook + X: BestVPNs: Black Friday and Cyber Monday VPN deal
@@ -779,7 +779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261126T120000Z
 DTEND:20261126T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: BuildLaw: Late payment interest on co
@@ -816,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261126T170000Z
 DTEND:20261126T171500Z
 SUMMARY:✅ Facebook + X: CareCompass: Using FSA and HSA money for dental 
@@ -842,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261127T080000Z
 DTEND:20261127T081500Z
 SUMMARY:✅ Facebook + X: CarHireDeals: Car hire excess and collision dama
@@ -873,7 +873,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261127T120000Z
 DTEND:20261127T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: CruiseDeals: Barcelona's cruise passe
@@ -912,7 +912,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261127T170000Z
 DTEND:20261127T171500Z
 SUMMARY:✅ Facebook + X: DevisArtisans: Monoxyde de carbone : comment é
@@ -942,7 +942,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261128T080000Z
 DTEND:20261128T081500Z
 SUMMARY:✅ Facebook + X: DomCom Insure: Home emergency cover explained: w
@@ -970,7 +970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261128T120000Z
 DTEND:20261128T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: EnergySavers: Winter Fuel Payment 202
@@ -1005,7 +1005,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261128T170000Z
 DTEND:20261128T171500Z
 SUMMARY:✅ Facebook + X: FullBars: Slow broadband: how to use Ofcom’s s
@@ -1033,7 +1033,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261129T080000Z
 DTEND:20261129T081500Z
 SUMMARY:✅ Facebook + X: HandwerkerFinder: Rauchmelderpflicht: Welche Rä
@@ -1063,7 +1063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261129T120000Z
 DTEND:20261129T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: HappyDaysOut: Christmas light trails 
@@ -1097,7 +1097,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261129T170000Z
 DTEND:20261129T171500Z
 SUMMARY:✅ Facebook + X: HotelHero: Hotel booking scams: how to spot fake
@@ -1127,7 +1127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261130T080000Z
 DTEND:20261130T081500Z
 SUMMARY:✅ Facebook + X: LocalPlumbers: How to find your stop tap or main
@@ -1156,7 +1156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261130T120000Z
 DTEND:20261130T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: OnBusLaw: Drip pricing and hidden fee
@@ -1190,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261130T170000Z
 DTEND:20261130T171500Z
 SUMMARY:✅ Facebook + X: PetSavings: Is my dog or cat overweight? A simpl
@@ -1217,101 +1217,101 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261201T080000Z
 DTEND:20261201T081500Z
-SUMMARY:🗓 Facebook + X: ProFinders: Making Tax Digital for Income Tax: 
- who must join\, and what to do next
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Tue\, 1 Dec 2026\, 08:00 (U
- K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: ProFind
- ers (profinders.shmor.ai)\nArticle: Making Tax Digital for Income Tax: wh
- o must join\, and what to do next\nLink: https://profinders.shmor.ai/blog
- /making-tax-digital-income-tax-sole-traders-landlords/\nKeywords: making 
- tax digital for income tax\, mtd for income tax\, making tax digital sole
-  traders\, making tax digital landlords\, mtd quarterly updates deadlines
- \, making tax digital threshold 50000\nHashtags:\n  Facebook: #HrConsulta
- nt #HrHelp #ProFinders #ShmorAI\n  X: #HrConsultant #ProFinders\n\n━━
-  Facebook post ━━\nMaking Tax Digital for Income Tax: who must join\,
-  and what to do next\n\nThresholds\, start dates\, quarterly deadlines an
- d penalties for Making Tax Digital for Income Tax\, with tips on getting 
- help.\n\nRead it on ProFinders 👇\n\n#HrConsultant #HrHelp #ProFinders 
- #ShmorAI\n\n━━ X post ━━\nMaking Tax Digital for Income Tax: who 
- must join\, and what to do next\n\nThresholds\, start dates\, quarterly d
- eadlines and penalties for Making Tax Digital for Income Tax\, with tips 
- on getting help.\n\nhttps://profinders.shmor.ai/blog/making-tax-digital-i
- ncome-tax-sole-traders-landlords/?utm_source=x&utm_medium=social&utm_camp
- aign=autopost\n\n#HrConsultant #ProFinders
+SUMMARY:✅ Facebook + X: ProFinders: Making Tax Digital for Income Tax: w
+ ho must join\, and what to do next
+DESCRIPTION:Status: Published via Buffer\nWhen: Tue\, 1 Dec 2026\, 08:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: ProFin
+ ders (profinders.shmor.ai)\nArticle: Making Tax Digital for Income Tax: w
+ ho must join\, and what to do next\nLink: https://profinders.shmor.ai/blo
+ g/making-tax-digital-income-tax-sole-traders-landlords/\nKeywords: making
+  tax digital for income tax\, mtd for income tax\, making tax digital sol
+ e traders\, making tax digital landlords\, mtd quarterly updates deadline
+ s\, making tax digital threshold 50000\nHashtags:\n  Facebook: #HrConsult
+ ant #HrHelp #ProFinders #ShmorAI\n  X: #HrConsultant #ProFinders\n\n━
+ ━ Facebook post ━━\nMaking Tax Digital for Income Tax: who must joi
+ n\, and what to do next\n\nThresholds\, start dates\, quarterly deadlines
+  and penalties for Making Tax Digital for Income Tax\, with tips on getti
+ ng help.\n\nRead it on ProFinders 👇\n\n#HrConsultant #HrHelp #ProFinde
+ rs #ShmorAI\n\n━━ X post ━━\nMaking Tax Digital for Income Tax: w
+ ho must join\, and what to do next\n\nThresholds\, start dates\, quarterl
+ y deadlines and penalties for Making Tax Digital for Income Tax\, with ti
+ ps on getting help.\n\nhttps://profinders.shmor.ai/blog/making-tax-digita
+ l-income-tax-sole-traders-landlords/?utm_source=x&utm_medium=social&utm_c
+ ampaign=autopost\n\n#HrConsultant #ProFinders
 URL:https://profinders.shmor.ai/blog/making-tax-digital-income-tax-sole-tr
  aders-landlords/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261201T120000Z
 DTEND:20261201T121500Z
-SUMMARY:🗓 Facebook + X + LinkedIn: ProSourced: The UK Employment Rights
-  Act 2025: dates every employer should know
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Tue\, 1 Dec 2026\, 12:00 (U
- K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (Al
- ex F Morgan)\nSite: ProSourced (prosourced.shmor.ai)\nArticle: The UK Emp
- loyment Rights Act 2025: dates every employer should know\nLink: https://
- prosourced.shmor.ai/blog/employment-rights-act-2025-what-employers-need-t
- o-know/\nKeywords: employment rights act 2025\, employment rights act 202
- 5 dates\, unfair dismissal six months 2027\, employment rights act employ
- ers uk\, ssp changes april 2026\, tribunal time limit six months\nHashtag
- s:\n  Facebook: #Outsourcing #Outsource #ProSourced #ShmorAI\n  X: #Outso
- urcing #ProSourced\n  LinkedIn: #Outsourcing #Outsource #ProSourced #Shmo
- rAI\n\n━━ Facebook post ━━\nThe UK Employment Rights Act 2025: da
- tes every employer should know\n\nA dated timeline of UK Employment Right
- s Act changes\, and when a small business should get HR or legal help.\n\
- nRead it on ProSourced 👇\n\n#Outsourcing #Outsource #ProSourced #Shmor
- AI\n\n━━ X post ━━\nThe UK Employment Rights Act 2025: dates ever
- y employer should know\n\nA dated timeline of UK Employment Rights Act ch
- anges\, and when a small business should get HR or legal help.\n\nhttps:/
+SUMMARY:✅ Facebook + X + LinkedIn: ProSourced: The UK Employment Rights 
+ Act 2025: dates every employer should know
+DESCRIPTION:Status: Published via Buffer\nWhen: Tue\, 1 Dec 2026\, 12:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (A
+ lex F Morgan)\nSite: ProSourced (prosourced.shmor.ai)\nArticle: The UK Em
+ ployment Rights Act 2025: dates every employer should know\nLink: https:/
  /prosourced.shmor.ai/blog/employment-rights-act-2025-what-employers-need-
- to-know/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Outsour
- cing #ProSourced\n\n━━ LinkedIn post ━━\nThe UK Employment Rights
-  Act 2025: dates every employer should know\n\nA dated timeline of UK Emp
- loyment Rights Act changes\, and when a small business should get HR or l
- egal help.\n\nRead it on ProSourced: https://prosourced.shmor.ai/blog/emp
- loyment-rights-act-2025-what-employers-need-to-know/?utm_source=linkedin&
- utm_medium=social&utm_campaign=autopost\n\n#Outsourcing #Outsource #ProSo
- urced #ShmorAI
+ to-know/\nKeywords: employment rights act 2025\, employment rights act 20
+ 25 dates\, unfair dismissal six months 2027\, employment rights act emplo
+ yers uk\, ssp changes april 2026\, tribunal time limit six months\nHashta
+ gs:\n  Facebook: #Outsourcing #Outsource #ProSourced #ShmorAI\n  X: #Outs
+ ourcing #ProSourced\n  LinkedIn: #Outsourcing #Outsource #ProSourced #Shm
+ orAI\n\n━━ Facebook post ━━\nThe UK Employment Rights Act 2025: d
+ ates every employer should know\n\nA dated timeline of UK Employment Righ
+ ts Act changes\, and when a small business should get HR or legal help.\n
+ \nRead it on ProSourced 👇\n\n#Outsourcing #Outsource #ProSourced #Shmo
+ rAI\n\n━━ X post ━━\nThe UK Employment Rights Act 2025: dates eve
+ ry employer should know\n\nA dated timeline of UK Employment Rights Act c
+ hanges\, and when a small business should get HR or legal help.\n\nhttps:
+ //prosourced.shmor.ai/blog/employment-rights-act-2025-what-employers-need
+ -to-know/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Outsou
+ rcing #ProSourced\n\n━━ LinkedIn post ━━\nThe UK Employment Right
+ s Act 2025: dates every employer should know\n\nA dated timeline of UK Em
+ ployment Rights Act changes\, and when a small business should get HR or 
+ legal help.\n\nRead it on ProSourced: https://prosourced.shmor.ai/blog/em
+ ployment-rights-act-2025-what-employers-need-to-know/?utm_source=linkedin
+ &utm_medium=social&utm_campaign=autopost\n\n#Outsourcing #Outsource #ProS
+ ourced #ShmorAI
 URL:https://prosourced.shmor.ai/blog/employment-rights-act-2025-what-emplo
  yers-need-to-know/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261201T170000Z
 DTEND:20261201T171500Z
-SUMMARY:🗓 Facebook + X: SillyBaby: Baby-led weaning: gagging vs choking
- \, and how to keep mealtimes safe
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Tue\, 1 Dec 2026\, 17:00 (U
- K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: SillyBa
- by (sillybaby.shmor.ai)\nArticle: Baby-led weaning: gagging vs choking\, 
- and how to keep mealtimes safe\nLink: https://sillybaby.shmor.ai/blog/bab
- y-led-weaning-gagging-vs-choking/\nKeywords: baby led weaning\, gagging v
- s choking baby\, baby choking what to do\, baby led weaning foods\, start
- ing solids\, weaning 6 months\nHashtags:\n  Facebook: #BabyLedWeaning #St
- artingSolids #Weaning6Months #SillyBaby #ShmorAI\n  X: #BabyLedWeaning #S
- illyBaby\n\n━━ Facebook post ━━\nBaby-led weaning: gagging vs cho
- king\, and how to keep mealtimes safe\n\nHow to tell gagging from choking
- \, which foods to avoid and what to do in an emergency.\n\nRead it on Sil
- lyBaby 👇\n\n#BabyLedWeaning #StartingSolids #Weaning6Months #SillyBaby
-  #ShmorAI\n\n━━ X post ━━\nBaby-led weaning: gagging vs choking\,
-  and how to keep mealtimes safe\n\nHow to tell gagging from choking\, whi
- ch foods to avoid and what to do in an emergency.\n\nhttps://sillybaby.sh
- mor.ai/blog/baby-led-weaning-gagging-vs-choking/?utm_source=x&utm_medium=
- social&utm_campaign=autopost\n\n#BabyLedWeaning #SillyBaby
+SUMMARY:✅ Facebook + X: SillyBaby: Baby-led weaning: gagging vs choking\
+ , and how to keep mealtimes safe
+DESCRIPTION:Status: Published via Buffer\nWhen: Tue\, 1 Dec 2026\, 17:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: SillyB
+ aby (sillybaby.shmor.ai)\nArticle: Baby-led weaning: gagging vs choking\,
+  and how to keep mealtimes safe\nLink: https://sillybaby.shmor.ai/blog/ba
+ by-led-weaning-gagging-vs-choking/\nKeywords: baby led weaning\, gagging 
+ vs choking baby\, baby choking what to do\, baby led weaning foods\, star
+ ting solids\, weaning 6 months\nHashtags:\n  Facebook: #BabyLedWeaning #S
+ tartingSolids #Weaning6Months #SillyBaby #ShmorAI\n  X: #BabyLedWeaning #
+ SillyBaby\n\n━━ Facebook post ━━\nBaby-led weaning: gagging vs ch
+ oking\, and how to keep mealtimes safe\n\nHow to tell gagging from chokin
+ g\, which foods to avoid and what to do in an emergency.\n\nRead it on Si
+ llyBaby 👇\n\n#BabyLedWeaning #StartingSolids #Weaning6Months #SillyBab
+ y #ShmorAI\n\n━━ X post ━━\nBaby-led weaning: gagging vs choking\
+ , and how to keep mealtimes safe\n\nHow to tell gagging from choking\, wh
+ ich foods to avoid and what to do in an emergency.\n\nhttps://sillybaby.s
+ hmor.ai/blog/baby-led-weaning-gagging-vs-choking/?utm_source=x&utm_medium
+ =social&utm_campaign=autopost\n\n#BabyLedWeaning #SillyBaby
 URL:https://sillybaby.shmor.ai/blog/baby-led-weaning-gagging-vs-choking/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261202T080000Z
 DTEND:20261202T081500Z
 SUMMARY:🗓 Facebook + X: StorageSavings: Self storage contract: what to 
@@ -1341,7 +1341,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261202T120000Z
 DTEND:20261202T121500Z
 SUMMARY:🗓 Facebook + X + LinkedIn: TapTill: Card machine contract lengt
@@ -1378,7 +1378,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261202T170000Z
 DTEND:20261202T171500Z
 SUMMARY:🗓 Facebook + X: TradesStation: Porch planning permission: the 3
@@ -1409,130 +1409,127 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261203T080000Z
 DTEND:20261203T081500Z
-SUMMARY:📝 Facebook + X: TravelDeals: GHIC card explained: what it cover
- s abroad and what it doesn’t
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Thu\, 3 Dec 2026\, 08
- :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: T
- ravelDeals (traveldeals.shmor.ai)\nArticle: GHIC card explained: what it 
- covers abroad and what it doesn’t\nLink: https://traveldeals.shmor.ai/b
- log/ghic-uk-global-health-insurance-card-what-it-covers/\nKeywords: ghic 
- card\, ghic card europe\, ghic vs travel insurance\, what does ghic cover
- \, apply for ghic\, ghic card free\nHashtags:\n  Facebook: #GhicCard #App
- lyForGhic #TravelDeals #ShmorAI\n  X: #GhicCard #TravelDeals\n\n━━ Fa
- cebook post ━━\nGHIC card explained: what it covers abroad and what i
- t doesn’t\n\nWhat the free UK GHIC covers in Europe\, what it leaves ou
- t\, and how to apply on the official NHS site.\n\nRead it on TravelDeals 
- 👇\n\n#GhicCard #ApplyForGhic #TravelDeals #ShmorAI\n\n━━ X post 
- ━━\nGHIC card explained: what it covers abroad and what it doesn’t\
- n\nWhat the free UK GHIC covers in Europe\, what it leaves out\, and how 
- to apply on the official NHS site.\n\nhttps://traveldeals.shmor.ai/blog/g
- hic-uk-global-health-insurance-card-what-it-covers/?utm_source=x&utm_medi
- um=social&utm_campaign=autopost\n\n#GhicCard #TravelDeals
-URL:https://traveldeals.shmor.ai/blog/ghic-uk-global-health-insurance-card
- -what-it-covers/
+SUMMARY:🗓 Facebook + X: TravelDeals: FCDO travel advice: what to check 
+ before you book
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Thu\, 3 Dec 2026\, 08:00 (U
+ K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: TravelD
+ eals (traveldeals.shmor.ai)\nArticle: FCDO travel advice: what to check b
+ efore you book\nLink: https://traveldeals.shmor.ai/blog/fcdo-travel-advic
+ e-check-before-you-book/\nKeywords: fcdo travel advice\, foreign office t
+ ravel advice\, gov.uk foreign travel advice\, check travel advice before 
+ booking\, fcdo advises against all but essential travel insurance\, trave
+ l advice email alerts\nHashtags:\n  Facebook: #FcdoTravelAdvice #TravelDe
+ als #ShmorAI\n  X: #FcdoTravelAdvice #TravelDeals\n\n━━ Facebook post
+  ━━\nFCDO travel advice: what to check before you book\n\nHow to read
+  FCDO travel advice before you book\, and why it matters for your insuran
+ ce.\n\nRead it on TravelDeals 👇\n\n#FcdoTravelAdvice #TravelDeals #Shm
+ orAI\n\n━━ X post ━━\nFCDO travel advice: what to check before yo
+ u book\n\nHow to read FCDO travel advice before you book\, and why it mat
+ ters for your insurance.\n\nhttps://traveldeals.shmor.ai/blog/fcdo-travel
+ -advice-check-before-you-book/?utm_source=x&utm_medium=social&utm_campaig
+ n=autopost\n\n#FcdoTravelAdvice #TravelDeals
+URL:https://traveldeals.shmor.ai/blog/fcdo-travel-advice-check-before-you-
+ book/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261203T120000Z
 DTEND:20261203T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: UK SEW: Sewing machine electrical sa
- fety: the checks every UK sewer should make
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Thu\, 3 Dec 2026\, 12
- :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linked
- In (Alex F Morgan)\nSite: UK SEW (uksew.shmor.ai)\nArticle: Sewing machin
- e electrical safety: the checks every UK sewer should make\nLink: https:/
- /uksew.shmor.ai/blog/sewing-machine-electrical-safety/\nKeywords: sewing 
- machine electrical safety\, sewing machine plug and fuse\, is my sewing m
- achine safe\, sewing machine burning smell\, sewing machine recall check\
- , rcd for sewing machine\nHashtags:\n  Facebook: #SewingMachine #Overlock
- er #UKSEW #ShmorAI\n  X: #SewingMachine #UKSEW\n  LinkedIn: #SewingMachin
- e #Overlocker #UKSEW #ShmorAI\n\n━━ Facebook post ━━\nSewing mach
- ine electrical safety: the checks every UK sewer should make\n\nPlug\, co
- rd\, RCD and recall checks for electric sewing machines in UK homes\, and
-  the warning signs to act on.\n\nRead it on UK SEW 👇\n\n#SewingMachine
-  #Overlocker #UKSEW #ShmorAI\n\n━━ X post ━━\nSewing machine elec
- trical safety: the checks every UK sewer should make\n\nPlug\, cord\, RCD
-  and recall checks for electric sewing machines in UK homes\, and the war
- ning signs to act on.\n\nhttps://uksew.shmor.ai/blog/sewing-machine-elect
- rical-safety/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Se
- wingMachine #UKSEW\n\n━━ LinkedIn post ━━\nSewing machine electri
- cal safety: the checks every UK sewer should make\n\nPlug\, cord\, RCD an
- d recall checks for electric sewing machines in UK homes\, and the warnin
- g signs to act on.\n\nRead it on UK SEW: https://uksew.shmor.ai/blog/sewi
- ng-machine-electrical-safety/?utm_source=linkedin&utm_medium=social&utm_c
- ampaign=autopost\n\n#SewingMachine #Overlocker #UKSEW #ShmorAI
-URL:https://uksew.shmor.ai/blog/sewing-machine-electrical-safety/
+SUMMARY:🗓 Facebook + X + LinkedIn: UK SEW: How to protect wool and yarn
+  from clothes moths
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Thu\, 3 Dec 2026\, 12:00 (U
+ K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (Al
+ ex F Morgan)\nSite: UK SEW (uksew.shmor.ai)\nArticle: How to protect wool
+  and yarn from clothes moths\nLink: https://uksew.shmor.ai/blog/protect-w
+ ool-and-yarn-from-clothes-moths/\nKeywords: clothes moths wool\, how to p
+ rotect wool from moths\, moth damage knitwear\, storing yarn stash moths\
+ , clothes moth larvae\, moth holes in jumper\nHashtags:\n  Facebook: #Clo
+ thesMothsWool #MothDamageKnitwear #ClothesMothLarvae #UKSEW #ShmorAI\n  X
+ : #ClothesMothsWool #UKSEW\n  LinkedIn: #ClothesMothsWool #MothDamageKnit
+ wear #UKSEW #ShmorAI\n\n━━ Facebook post ━━\nHow to protect wool 
+ and yarn from clothes moths\n\nSpot clothes moth damage\, keep your wool 
+ and knitwear clean and sealed\, and know what to do if you find an infest
+ ation.\n\nRead it on UK SEW 👇\n\n#ClothesMothsWool #MothDamageKnitwear
+  #ClothesMothLarvae #UKSEW #ShmorAI\n\n━━ X post ━━\nHow to prote
+ ct wool and yarn from clothes moths\n\nSpot clothes moth damage\, keep yo
+ ur wool and knitwear clean and sealed\, and know what to do if you find a
+ n infestation.\n\nhttps://uksew.shmor.ai/blog/protect-wool-and-yarn-from-
+ clothes-moths/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#C
+ lothesMothsWool #UKSEW\n\n━━ LinkedIn post ━━\nHow to protect woo
+ l and yarn from clothes moths\n\nSpot clothes moth damage\, keep your woo
+ l and knitwear clean and sealed\, and know what to do if you find an infe
+ station.\n\nRead it on UK SEW: https://uksew.shmor.ai/blog/protect-wool-a
+ nd-yarn-from-clothes-moths/?utm_source=linkedin&utm_medium=social&utm_cam
+ paign=autopost\n\n#ClothesMothsWool #MothDamageKnitwear #UKSEW #ShmorAI
+URL:https://uksew.shmor.ai/blog/protect-wool-and-yarn-from-clothes-moths/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261203T170000Z
 DTEND:20261203T171500Z
-SUMMARY:📝 Facebook + X: ViralGadgets: Smart gadget gifts: a quick secur
- ity checklist before you buy or unwrap
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Thu\, 3 Dec 2026\, 17
- :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: V
- iralGadgets (viralgadgets.shmor.ai)\nArticle: Smart gadget gifts: a quick
-  security checklist before you buy or unwrap\nLink: https://viralgadgets.
- shmor.ai/blog/smart-gadget-gifts-security-checklist/\nKeywords: smart gad
- get gifts security\, are smart devices safe\, smart device security check
- list\, psti act smart devices\, smart device support period\, change defa
- ult password smart device\nHashtags:\n  Facebook: #Gadget #AmazonFinds #V
- iralGadgets #ShmorAI\n  X: #Gadget #ViralGadgets\n\n━━ Facebook post 
- ━━\nSmart gadget gifts: a quick security checklist before you buy or 
- unwrap\n\nWhat to check before buying a connected gadget\, and the setup 
- steps that matter most.\n\nRead it on ViralGadgets 👇\n\n#Gadget #Amazo
- nFinds #ViralGadgets #ShmorAI\n\n━━ X post ━━\nSmart gadget gifts
- : a quick security checklist before you buy or unwrap\n\nWhat to check be
- fore buying a connected gadget\, and the setup steps that matter most.\n\
- nhttps://viralgadgets.shmor.ai/blog/smart-gadget-gifts-security-checklist
- /?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Gadget #ViralG
- adgets
-URL:https://viralgadgets.shmor.ai/blog/smart-gadget-gifts-security-checkli
- st/
+SUMMARY:🗓 Facebook + X: ViralGadgets: How to get rid of old gadget batt
+ eries safely (and why the bin is the wrong place)
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Thu\, 3 Dec 2026\, 17:00 (U
+ K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: ViralGa
+ dgets (viralgadgets.shmor.ai)\nArticle: How to get rid of old gadget batt
+ eries safely (and why the bin is the wrong place)\nLink: https://viralgad
+ gets.shmor.ai/blog/dispose-old-gadget-batteries-safely/\nKeywords: dispos
+ e lithium ion battery\, recycle old power bank\, how to recycle old phone
+ \, battery recycling near me\, swollen battery what to do\, old gadgets w
+ hat to do\nHashtags:\n  Facebook: #Gadget #AmazonFinds #ViralGadgets #Shm
+ orAI\n  X: #Gadget #ViralGadgets\n\n━━ Facebook post ━━\nHow to g
+ et rid of old gadget batteries safely (and why the bin is the wrong place
+ )\n\nWhere old lithium-ion batteries and gadgets should go\, and how to s
+ tore them safely until then.\n\nRead it on ViralGadgets 👇\n\n#Gadget #
+ AmazonFinds #ViralGadgets #ShmorAI\n\n━━ X post ━━\nHow to get ri
+ d of old gadget batteries safely (and why the bin is the wrong place)\n\n
+ Where old lithium-ion batteries and gadgets should go\, and how to store 
+ them safely until then.\n\nhttps://viralgadgets.shmor.ai/blog/dispose-old
+ -gadget-batteries-safely/?utm_source=x&utm_medium=social&utm_campaign=aut
+ opost\n\n#Gadget #ViralGadgets
+URL:https://viralgadgets.shmor.ai/blog/dispose-old-gadget-batteries-safely
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261204T080000Z
 DTEND:20261204T081500Z
-SUMMARY:📝 Facebook + X: VoucherVault: Cyber Monday 2026: how to use pro
- mo codes without wasting them
+SUMMARY:📝 Facebook + X: VoucherVault: Gift card rules: expiry dates\, f
+ ees and how to get full value
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Fri\, 4 Dec 2026\, 08
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: V
- oucherVault (vouchervault.shmor.ai)\nArticle: Cyber Monday 2026: how to u
- se promo codes without wasting them\nLink: https://vouchervault.shmor.ai/
- blog/cyber-monday-2026-promo-code-checklist/\nKeywords: cyber monday 2026
- \, cyber monday promo codes\, cyber monday discount codes\, when is cyber
-  monday 2026\, cyber monday vs black friday\, how to use promo codes\nHas
- htags:\n  Facebook: #Voucher #DiscountCode #VoucherVault #ShmorAI\n  X: #
- Voucher #VoucherVault\n\n━━ Facebook post ━━\nCyber Monday 2026: 
- how to use promo codes without wasting them\n\nA short checklist for Cybe
- r Monday: terms\, expiry\, stacking\, price checks and cancellation right
- s.\n\nRead it on VoucherVault 👇\n\n#Voucher #DiscountCode #VoucherVaul
- t #ShmorAI\n\n━━ X post ━━\nCyber Monday 2026: how to use promo c
- odes without wasting them\n\nA short checklist for Cyber Monday: terms\, 
- expiry\, stacking\, price checks and cancellation rights.\n\nhttps://vouc
- hervault.shmor.ai/blog/cyber-monday-2026-promo-code-checklist/?utm_source
- =x&utm_medium=social&utm_campaign=autopost\n\n#Voucher #VoucherVault
-URL:https://vouchervault.shmor.ai/blog/cyber-monday-2026-promo-code-checkl
- ist/
+ oucherVault (vouchervault.shmor.ai)\nArticle: Gift card rules: expiry dat
+ es\, fees and how to get full value\nLink: https://vouchervault.shmor.ai/
+ blog/gift-card-rules-expiry-fees-use-them/\nKeywords: gift card rules\, g
+ ift card expiration law\, do gift cards expire\, gift card fees\, gift ca
+ rd inactivity fee\, five year gift card law\nHashtags:\n  Facebook: #Gift
+ CardRules #GiftCardFees #VoucherVault #ShmorAI\n  X: #GiftCardRules #Vouc
+ herVault\n\n━━ Facebook post ━━\nGift card rules: expiry dates\, 
+ fees and how to get full value\n\nFederal US gift card rules on expiry an
+ d fees\, plus tips to avoid losing value.\n\nRead it on VoucherVault 👇
+ \n\n#GiftCardRules #GiftCardFees #VoucherVault #ShmorAI\n\n━━ X post 
+ ━━\nGift card rules: expiry dates\, fees and how to get full value\n\
+ nFederal US gift card rules on expiry and fees\, plus tips to avoid losin
+ g value.\n\nhttps://vouchervault.shmor.ai/blog/gift-card-rules-expiry-fee
+ s-use-them/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Gift
+ CardRules #VoucherVault
+URL:https://vouchervault.shmor.ai/blog/gift-card-rules-expiry-fees-use-the
+ m/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261204T120000Z
 DTEND:20261204T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: BestVPNs: New devices for Christmas:
@@ -1566,781 +1563,776 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261204T170000Z
 DTEND:20261204T171500Z
-SUMMARY:📝 Facebook + X: BuildLaw: Does the Construction Act apply to yo
- ur job?
+SUMMARY:📝 Facebook + X: BuildLaw: How to enforce an adjudicator's decis
+ ion when the other side won't pay
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Fri\, 4 Dec 2026\, 17
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: B
- uildLaw (buildlaw.shmor.ai)\nArticle: Does the Construction Act apply to 
- your job?\nLink: https://buildlaw.shmor.ai/blog/does-the-construction-act
- -apply-to-my-job/\nKeywords: does the construction act apply\, constructi
- on act 1996 what is covered\, construction operations definition\, constr
- uction contract definition uk\, residential occupier exemption constructi
- on act\, hgcra section 105\nHashtags:\n  Facebook: #HgcraSection105 #Buil
- dLaw #ShmorAI\n  X: #HgcraSection105 #BuildLaw\n\n━━ Facebook post 
- ━━\nDoes the Construction Act apply to your job?\n\nWhat counts as a 
- construction contract\, what the Act excludes\, and why work for a homeow
- ner living in the property is usually outside it.\n\nRead it on BuildLaw 
- 👇\n\n#HgcraSection105 #BuildLaw #ShmorAI\n\n━━ X post ━━\nDoes
-  the Construction Act apply to your job?\n\nWhat counts as a construction
-  contract\, what the Act excludes\, and why work for a homeowner living i
- n the property is usually outside it.\n\nhttps://buildlaw.shmor.ai/blog/d
- oes-the-construction-act-apply-to-my-job/?utm_source=x&utm_medium=social&
- utm_campaign=autopost\n\n#HgcraSection105 #BuildLaw
-URL:https://buildlaw.shmor.ai/blog/does-the-construction-act-apply-to-my-j
- ob/
+ uildLaw (buildlaw.shmor.ai)\nArticle: How to enforce an adjudicator's dec
+ ision when the other side won't pay\nLink: https://buildlaw.shmor.ai/blog
+ /enforce-adjudicators-decision/\nKeywords: enforce adjudicator's decision
+ \, adjudication enforcement\, enforcing an adjudication award\, adjudicat
+ or's decision not paid\, summary judgment adjudication\, adjudication enf
+ orcement tcc\nHashtags:\n  Facebook: #AdjudicationEnforcement #BuildLaw #
+ ShmorAI\n  X: #AdjudicationEnforcement #BuildLaw\n\n━━ Facebook post 
+ ━━\nHow to enforce an adjudicator's decision when the other side won'
+ t pay\n\nWon your adjudication but not been paid? How enforcement works: 
+ binding effect\, the TCC\, summary judgment and the limited defences.\n\n
+ Read it on BuildLaw 👇\n\n#AdjudicationEnforcement #BuildLaw #ShmorAI\n
+ \n━━ X post ━━\nHow to enforce an adjudicator's decision when the
+  other side won't pay\n\nWon your adjudication but not been paid? How enf
+ orcement works: binding effect\, the TCC\, summary judgment and the limit
+ ed defences.\n\nhttps://buildlaw.shmor.ai/blog/enforce-adjudicators-decis
+ ion/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Adjudicatio
+ nEnforcement #BuildLaw
+URL:https://buildlaw.shmor.ai/blog/enforce-adjudicators-decision/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261205T080000Z
 DTEND:20261205T081500Z
-SUMMARY:📝 Facebook + X: CareCompass: In-network vs out-of-network denti
- st: what you will actually pay
+SUMMARY:📝 Facebook + X: CareCompass: Dental X-rays: how often you need 
+ them\, and are they safe?
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sat\, 5 Dec 2026\, 08
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: C
- areCompass (carecompass.shmor.ai)\nArticle: In-network vs out-of-network 
- dentist: what you will actually pay\nLink: https://carecompass.shmor.ai/b
- log/in-network-vs-out-of-network-dentist/\nKeywords: in network vs out of
-  network dentist\, out of network dentist cost\, does dental insurance co
- ver out of network\, dental balance billing\, ppo vs epo dental\, find de
- ntist that accepts my insurance\nHashtags:\n  Facebook: #DentalBalanceBil
- ling #CareCompass #ShmorAI\n  X: #DentalBalanceBilling #CareCompass\n\n
- ━━ Facebook post ━━\nIn-network vs out-of-network dentist: what y
- ou will actually pay\n\nHow network status changes your dental bill\, and
-  how to check before you book.\n\nRead it on CareCompass 👇\n\n#DentalB
- alanceBilling #CareCompass #ShmorAI\n\n━━ X post ━━\nIn-network v
- s out-of-network dentist: what you will actually pay\n\nHow network statu
- s changes your dental bill\, and how to check before you book.\n\nhttps:/
- /carecompass.shmor.ai/blog/in-network-vs-out-of-network-dentist/?utm_sour
- ce=x&utm_medium=social&utm_campaign=autopost\n\n#DentalBalanceBilling #Ca
- reCompass
-URL:https://carecompass.shmor.ai/blog/in-network-vs-out-of-network-dentist
- /
+ areCompass (carecompass.shmor.ai)\nArticle: Dental X-rays: how often you 
+ need them\, and are they safe?\nLink: https://carecompass.shmor.ai/blog/d
+ ental-x-rays-how-often-are-they-safe/\nKeywords: dental x-rays how often\
+ , are dental x-rays safe\, dental x-ray radiation\, do i need dental x-ra
+ ys every year\, dental x-rays pregnancy\, does dental insurance cover x-r
+ ays\nHashtags:\n  Facebook: #DentalXRayRadiation #DentalXRaysPregnancy #C
+ areCompass #ShmorAI\n  X: #DentalXRayRadiation #CareCompass\n\n━━ Fac
+ ebook post ━━\nDental X-rays: how often you need them\, and are they 
+ safe?\n\nWhat the ADA says about how often you need X-rays\, radiation do
+ se and lead aprons.\n\nRead it on CareCompass 👇\n\n#DentalXRayRadiatio
+ n #DentalXRaysPregnancy #CareCompass #ShmorAI\n\n━━ X post ━━\nDe
+ ntal X-rays: how often you need them\, and are they safe?\n\nWhat the ADA
+  says about how often you need X-rays\, radiation dose and lead aprons.\n
+ \nhttps://carecompass.shmor.ai/blog/dental-x-rays-how-often-are-they-safe
+ /?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#DentalXRayRadi
+ ation #CareCompass
+URL:https://carecompass.shmor.ai/blog/dental-x-rays-how-often-are-they-saf
+ e/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261205T120000Z
 DTEND:20261205T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: CarHireDeals: Dartford Crossing char
- ge in a hire car: how to pay the Dart Charge
+SUMMARY:📝 Facebook + X + LinkedIn: CarHireDeals: Child car seats in a h
+ ire car: UK rules and tips
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sat\, 5 Dec 2026\, 12
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linked
  In (Alex F Morgan)\nSite: CarHireDeals (carhiredeals.shmor.ai)\nArticle: 
- Dartford Crossing charge in a hire car: how to pay the Dart Charge\nLink:
-  https://carhiredeals.shmor.ai/blog/dartford-crossing-charge-hire-car-uk/
- \nKeywords: dartford crossing hire car\, dart charge hire car\, dartford 
- crossing charge\, how to pay dart charge\, dart charge rental car\, dartf
- ord crossing toll\nHashtags:\n  Facebook: #DartfordCrossingCharge #Dartfo
- rdCrossingToll #CarHireDeals #ShmorAI\n  X: #DartfordCrossingCharge #CarH
- ireDeals\n  LinkedIn: #DartfordCrossingCharge #DartfordCrossingToll #CarH
- ireDeals #ShmorAI\n\n━━ Facebook post ━━\nDartford Crossing charg
- e in a hire car: how to pay the Dart Charge\n\nHow the Dartford Crossing 
- charge works for hire car drivers\, when to pay it and what to check with
-  your rental company.\n\nRead it on CarHireDeals 👇\n\n#DartfordCrossin
- gCharge #DartfordCrossingToll #CarHireDeals #ShmorAI\n\n━━ X post ━
- ━\nDartford Crossing charge in a hire car: how to pay the Dart Charge\n
- \nHow the Dartford Crossing charge works for hire car drivers\, when to p
- ay it and what to check with your rental company.\n\nhttps://carhiredeals
- .shmor.ai/blog/dartford-crossing-charge-hire-car-uk/?utm_source=x&utm_med
- ium=social&utm_campaign=autopost\n\n#DartfordCrossingCharge #CarHireDeals
- \n\n━━ LinkedIn post ━━\nDartford Crossing charge in a hire car: 
- how to pay the Dart Charge\n\nHow the Dartford Crossing charge works for 
- hire car drivers\, when to pay it and what to check with your rental comp
- any.\n\nRead it on CarHireDeals: https://carhiredeals.shmor.ai/blog/dartf
- ord-crossing-charge-hire-car-uk/?utm_source=linkedin&utm_medium=social&ut
- m_campaign=autopost\n\n#DartfordCrossingCharge #DartfordCrossingToll #Car
- HireDeals #ShmorAI
-URL:https://carhiredeals.shmor.ai/blog/dartford-crossing-charge-hire-car-u
- k/
+ Child car seats in a hire car: UK rules and tips\nLink: https://carhirede
+ als.shmor.ai/blog/child-car-seats-hire-car-uk-rules/\nKeywords: child car
+  seat hire car\, car hire child seat uk\, booster seat car hire\, baby se
+ at car rental\, child car seat rules uk\, car seat rules 135cm\nHashtags:
+ \n  Facebook: #CarHire #CarRental #CarHireDeals #ShmorAI\n  X: #CarHire #
+ CarHireDeals\n  LinkedIn: #CarHire #CarRental #CarHireDeals #ShmorAI\n\n
+ ━━ Facebook post ━━\nChild car seats in a hire car: UK rules and 
+ tips\n\nUK child car seat rules and what to ask your hire company before 
+ you book a seat.\n\nRead it on CarHireDeals 👇\n\n#CarHire #CarRental #
+ CarHireDeals #ShmorAI\n\n━━ X post ━━\nChild car seats in a hire 
+ car: UK rules and tips\n\nUK child car seat rules and what to ask your hi
+ re company before you book a seat.\n\nhttps://carhiredeals.shmor.ai/blog/
+ child-car-seats-hire-car-uk-rules/?utm_source=x&utm_medium=social&utm_cam
+ paign=autopost\n\n#CarHire #CarHireDeals\n\n━━ LinkedIn post ━━\n
+ Child car seats in a hire car: UK rules and tips\n\nUK child car seat rul
+ es and what to ask your hire company before you book a seat.\n\nRead it o
+ n CarHireDeals: https://carhiredeals.shmor.ai/blog/child-car-seats-hire-c
+ ar-uk-rules/?utm_source=linkedin&utm_medium=social&utm_campaign=autopost\
+ n\n#CarHire #CarRental #CarHireDeals #ShmorAI
+URL:https://carhiredeals.shmor.ai/blog/child-car-seats-hire-car-uk-rules/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261205T170000Z
 DTEND:20261205T171500Z
-SUMMARY:📝 Facebook + X: CruiseDeals: Cruise gratuities explained: how d
- aily tips work and how to budget for them
+SUMMARY:📝 Facebook + X: CruiseDeals: Seasickness on a cruise: how to pr
+ event and ease it
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sat\, 5 Dec 2026\, 17
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: C
- ruiseDeals (cruisedeals.shmor.ai)\nArticle: Cruise gratuities explained: 
- how daily tips work and how to budget for them\nLink: https://cruisedeals
- .shmor.ai/blog/cruise-gratuities-service-charges-explained/\nKeywords: cr
- uise gratuities\, cruise tipping\, cruise service charge\, daily gratuity
-  cruise\, how much to tip on a cruise\, prepay cruise gratuities\nHashtag
- s:\n  Facebook: #CruiseGratuities #CruiseTipping #CruiseServiceCharge #Cr
- uiseDeals #ShmorAI\n  X: #CruiseGratuities #CruiseDeals\n\n━━ Faceboo
- k post ━━\nCruise gratuities explained: how daily tips work and how t
- o budget for them\n\nHow daily cruise gratuities and service charges work
- \, who gets them\, and how to budget or change them.\n\nRead it on Cruise
- Deals 👇\n\n#CruiseGratuities #CruiseTipping #CruiseServiceCharge #Crui
- seDeals #ShmorAI\n\n━━ X post ━━\nCruise gratuities explained: ho
- w daily tips work and how to budget for them\n\nHow daily cruise gratuiti
- es and service charges work\, who gets them\, and how to budget or change
-  them.\n\nhttps://cruisedeals.shmor.ai/blog/cruise-gratuities-service-cha
- rges-explained/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#
- CruiseGratuities #CruiseDeals
-URL:https://cruisedeals.shmor.ai/blog/cruise-gratuities-service-charges-ex
- plained/
+ ruiseDeals (cruisedeals.shmor.ai)\nArticle: Seasickness on a cruise: how 
+ to prevent and ease it\nLink: https://cruisedeals.shmor.ai/blog/seasickne
+ ss-on-a-cruise-how-to-prevent-it/\nKeywords: seasickness on a cruise\, cr
+ uise seasickness tips\, how to avoid seasickness on a cruise\, motion sic
+ kness cruise ship\, seasickness remedies cruise\, best cabin for seasickn
+ ess\nHashtags:\n  Facebook: #CruiseSeasicknessTips #CruiseDeals #ShmorAI\
+ n  X: #CruiseSeasicknessTips #CruiseDeals\n\n━━ Facebook post ━━\
+ nSeasickness on a cruise: how to prevent and ease it\n\nNHS-based tips to
+  prevent and ease seasickness on a cruise\, from cabin choice to pharmacy
+  remedies.\n\nRead it on CruiseDeals 👇\n\n#CruiseSeasicknessTips #Crui
+ seDeals #ShmorAI\n\n━━ X post ━━\nSeasickness on a cruise: how to
+  prevent and ease it\n\nNHS-based tips to prevent and ease seasickness on
+  a cruise\, from cabin choice to pharmacy remedies.\n\nhttps://cruisedeal
+ s.shmor.ai/blog/seasickness-on-a-cruise-how-to-prevent-it/?utm_source=x&u
+ tm_medium=social&utm_campaign=autopost\n\n#CruiseSeasicknessTips #CruiseD
+ eals
+URL:https://cruisedeals.shmor.ai/blog/seasickness-on-a-cruise-how-to-preve
+ nt-it/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261206T080000Z
 DTEND:20261206T081500Z
-SUMMARY:📝 Facebook + X: DevisArtisans: Poêle à bois ou cheminée : l
- es règles à connaître avant d’allumer cet hiver
+SUMMARY:📝 Facebook + X: DevisArtisans: Affichage du permis de construir
+ e : ce que le panneau doit indiquer
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sun\, 6 Dec 2026\, 08
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: D
- evisArtisans (devisartisans.shmor.ai)\nArticle: Poêle à bois ou chemin
- ée : les règles à connaître avant d’allumer cet hiver\nLink: https
- ://devisartisans.shmor.ai/blog/poele-a-bois-cheminee-regles-a-connaitre/\
- nKeywords: poêle à bois règles\, cheminée foyer ouvert interdit\, che
- minée en copropriété\, poêle à bois copropriété autorisation\, foy
- er ouvert interdit paris\, remplacer cheminée par poêle\nHashtags:\n  F
- acebook: #CheminéeEnCopropriété #DevisArtisans #ShmorAI\n  X: #Chemin
- éeEnCopropriété #DevisArtisans\n\n━━ Facebook post ━━\nPoêle 
- à bois ou cheminée : les règles à connaître avant d’allumer cet h
- iver\n\nCopropriété\, foyer ouvert\, ramonage\, aides : ce qu’il fau
- t vérifier avant d’allumer.\n\nÀ lire sur DevisArtisans 👇\n\n#Chem
- inéeEnCopropriété #DevisArtisans #ShmorAI\n\n━━ X post ━━\nPo
- êle à bois ou cheminée : les règles à connaître avant d’allumer 
- cet hiver\n\nCopropriété\, foyer ouvert\, ramonage\, aides : ce qu’i
- l faut vérifier avant d’allumer.\n\nhttps://devisartisans.shmor.ai/blo
- g/poele-a-bois-cheminee-regles-a-connaitre/?utm_source=x&utm_medium=socia
- l&utm_campaign=autopost\n\n#CheminéeEnCopropriété #DevisArtisans
-URL:https://devisartisans.shmor.ai/blog/poele-a-bois-cheminee-regles-a-con
- naitre/
+ evisArtisans (devisartisans.shmor.ai)\nArticle: Affichage du permis de co
+ nstruire : ce que le panneau doit indiquer\nLink: https://devisartisans.
+ shmor.ai/blog/affichage-permis-de-construire-panneau/\nKeywords: affichag
+ e permis de construire\, panneau permis de construire\, mentions obligato
+ ires panneau chantier\, délai recours permis de construire\, afficher so
+ n permis de construire\, durée affichage permis\nHashtags:\n  Facebook: 
+ #DuréeAffichagePermis #DevisArtisans #ShmorAI\n  X: #DuréeAffichagePerm
+ is #DevisArtisans\n\n━━ Facebook post ━━\nAffichage du permis de 
+ construire : ce que le panneau doit indiquer\n\nQuand et comment affiche
+ r votre permis de construire\, et quelles mentions faire figurer sur le p
+ anneau.\n\nÀ lire sur DevisArtisans 👇\n\n#DuréeAffichagePermis #Devi
+ sArtisans #ShmorAI\n\n━━ X post ━━\nAffichage du permis de constr
+ uire : ce que le panneau doit indiquer\n\nQuand et comment afficher votr
+ e permis de construire\, et quelles mentions faire figurer sur le panneau
+ .\n\nhttps://devisartisans.shmor.ai/blog/affichage-permis-de-construire-p
+ anneau/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#DuréeAf
+ fichagePermis #DevisArtisans
+URL:https://devisartisans.shmor.ai/blog/affichage-permis-de-construire-pan
+ neau/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261206T120000Z
 DTEND:20261206T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: DomCom Insure: Alternative accommoda
- tion cover: what happens if you cannot live in your home
+SUMMARY:📝 Facebook + X + LinkedIn: DomCom Insure: Renovating or buildin
+ g work? What to tell your home insurer before it starts
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sun\, 6 Dec 2026\, 12
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linked
  In (Alex F Morgan)\nSite: DomCom Insure (domcominsure.shmor.ai)\nArticle:
-  Alternative accommodation cover: what happens if you cannot live in your
-  home\nLink: https://domcominsure.shmor.ai/blog/alternative-accommodation
- -cover-explained/\nKeywords: alternative accommodation cover\, alternativ
- e accommodation home insurance\, loss of use home insurance\, additional 
- living expenses\, home insurance hotel cost after fire\, house flooded wh
- ere to stay insurance\nHashtags:\n  Facebook: #AdditionalLivingExpenses #
- DomComInsure #ShmorAI\n  X: #AdditionalLivingExpenses #DomComInsure\n  Li
- nkedIn: #AdditionalLivingExpenses #DomComInsure #ShmorAI\n\n━━ Facebo
- ok post ━━\nAlternative accommodation cover: what happens if you cann
- ot live in your home\n\nWhat home insurance pays for temporary housing af
- ter fire\, flood or storm damage.\n\nRead it on DomCom Insure 👇\n\n#Ad
- ditionalLivingExpenses #DomComInsure #ShmorAI\n\n━━ X post ━━\nAl
- ternative accommodation cover: what happens if you cannot live in your ho
- me\n\nWhat home insurance pays for temporary housing after fire\, flood o
- r storm damage.\n\nhttps://domcominsure.shmor.ai/blog/alternative-accommo
- dation-cover-explained/?utm_source=x&utm_medium=social&utm_campaign=autop
- ost\n\n#AdditionalLivingExpenses #DomComInsure\n\n━━ LinkedIn post 
- ━━\nAlternative accommodation cover: what happens if you cannot live 
- in your home\n\nWhat home insurance pays for temporary housing after fire
- \, flood or storm damage.\n\nRead it on DomCom Insure: https://domcominsu
- re.shmor.ai/blog/alternative-accommodation-cover-explained/?utm_source=li
- nkedin&utm_medium=social&utm_campaign=autopost\n\n#AdditionalLivingExpens
- es #DomComInsure #ShmorAI
-URL:https://domcominsure.shmor.ai/blog/alternative-accommodation-cover-exp
- lained/
+  Renovating or building work? What to tell your home insurer before it st
+ arts\nLink: https://domcominsure.shmor.ai/blog/home-renovation-building-w
+ ork-insurance/\nKeywords: home renovation insurance\, do i need to tell m
+ y insurer about building work\, home insurance building work\, loft conve
+ rsion home insurance\, extension home insurance uk\, renovating house ins
+ urance\nHashtags:\n  Facebook: #HomeRenovationInsurance #RenovatingHouseI
+ nsurance #DomComInsure #ShmorAI\n  X: #HomeRenovationInsurance #DomComIns
+ ure\n  LinkedIn: #HomeRenovationInsurance #RenovatingHouseInsurance #DomC
+ omInsure #ShmorAI\n\n━━ Facebook post ━━\nRenovating or building 
+ work? What to tell your home insurer before it starts\n\nWhat to tell you
+ r home insurer before building work starts\, and what the law says if you
+  don't.\n\nRead it on DomCom Insure 👇\n\n#HomeRenovationInsurance #Ren
+ ovatingHouseInsurance #DomComInsure #ShmorAI\n\n━━ X post ━━\nRen
+ ovating or building work? What to tell your home insurer before it starts
+ \n\nWhat to tell your home insurer before building work starts\, and what
+  the law says if you don't.\n\nhttps://domcominsure.shmor.ai/blog/home-re
+ novation-building-work-insurance/?utm_source=x&utm_medium=social&utm_camp
+ aign=autopost\n\n#HomeRenovationInsurance #DomComInsure\n\n━━ LinkedI
+ n post ━━\nRenovating or building work? What to tell your home insure
+ r before it starts\n\nWhat to tell your home insurer before building work
+  starts\, and what the law says if you don't.\n\nRead it on DomCom Insure
+ : https://domcominsure.shmor.ai/blog/home-renovation-building-work-insura
+ nce/?utm_source=linkedin&utm_medium=social&utm_campaign=autopost\n\n#Home
+ RenovationInsurance #RenovatingHouseInsurance #DomComInsure #ShmorAI
+URL:https://domcominsure.shmor.ai/blog/home-renovation-building-work-insur
+ ance/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261206T170000Z
 DTEND:20261206T171500Z
-SUMMARY:📝 Facebook + X: EnergySavers: How to complain to your energy su
- pplier\, step by step
+SUMMARY:📝 Facebook + X: EnergySavers: Priority Services Register: who c
+ an join and how to sign up
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sun\, 6 Dec 2026\, 17
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: E
- nergySavers (energysavers.shmor.ai)\nArticle: How to complain to your ene
- rgy supplier\, step by step\nLink: https://energysavers.shmor.ai/blog/how
- -to-complain-energy-supplier/\nKeywords: how to complain to energy suppli
- er\, energy supplier complaint uk\, energy ombudsman\, energy complaint 8
-  weeks\, deadlock letter energy\, wrong energy bill complaint\nHashtags:\
- n  Facebook: #EnergyOmbudsman #DeadlockLetterEnergy #EnergySavers #ShmorA
- I\n  X: #EnergyOmbudsman #EnergySavers\n\n━━ Facebook post ━━\nHo
- w to complain to your energy supplier\, step by step\n\nThe 8-week rule\,
-  deadlock letters and when the free Energy Ombudsman can step in.\n\nRead
-  it on EnergySavers 👇\n\n#EnergyOmbudsman #DeadlockLetterEnergy #Energ
- ySavers #ShmorAI\n\n━━ X post ━━\nHow to complain to your energy 
- supplier\, step by step\n\nThe 8-week rule\, deadlock letters and when th
- e free Energy Ombudsman can step in.\n\nhttps://energysavers.shmor.ai/blo
- g/how-to-complain-energy-supplier/?utm_source=x&utm_medium=social&utm_cam
- paign=autopost\n\n#EnergyOmbudsman #EnergySavers
-URL:https://energysavers.shmor.ai/blog/how-to-complain-energy-supplier/
+ nergySavers (energysavers.shmor.ai)\nArticle: Priority Services Register:
+  who can join and how to sign up\nLink: https://energysavers.shmor.ai/blo
+ g/priority-services-register-energy/\nKeywords: priority services registe
+ r\, priority services register energy\, psr energy supplier\, how to join
+  priority services register\, who is eligible for priority services regis
+ ter\, extra help power cut\nHashtags:\n  Facebook: #PriorityServicesRegis
+ ter #PsrEnergySupplier #EnergySavers #ShmorAI\n  X: #PriorityServicesRegi
+ ster #EnergySavers\n\n━━ Facebook post ━━\nPriority Services Regi
+ ster: who can join and how to sign up\n\nFree extra help in a power cut o
+ r gas outage: who qualifies\, what you get and how to join.\n\nRead it on
+  EnergySavers 👇\n\n#PriorityServicesRegister #PsrEnergySupplier #Energ
+ ySavers #ShmorAI\n\n━━ X post ━━\nPriority Services Register: who
+  can join and how to sign up\n\nFree extra help in a power cut or gas out
+ age: who qualifies\, what you get and how to join.\n\nhttps://energysaver
+ s.shmor.ai/blog/priority-services-register-energy/?utm_source=x&utm_mediu
+ m=social&utm_campaign=autopost\n\n#PriorityServicesRegister #EnergySavers
+URL:https://energysavers.shmor.ai/blog/priority-services-register-energy/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261207T080000Z
 DTEND:20261207T081500Z
-SUMMARY:📝 Facebook + X: FullBars: Black Friday SIM-only and broadband d
- eals: what to check before you sign
+SUMMARY:📝 Facebook + X: FullBars: EU roam like at home: what’s covere
+ d\, the fair use limits and the traps
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Mon\, 7 Dec 2026\, 08
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: F
- ullBars (fullbars.shmor.ai)\nArticle: Black Friday SIM-only and broadband
-  deals: what to check before you sign\nLink: https://fullbars.shmor.ai/bl
- og/black-friday-sim-only-broadband-deals-checklist/\nKeywords: black frid
- ay sim only deals\, black friday broadband deals\, cyber monday sim deals
- \, black friday broadband uk\, what to check before signing broadband con
- tract\, sim only contract length\nHashtags:\n  Facebook: #Broadband #Full
- Fibre #FullBars #ShmorAI\n  X: #Broadband #FullBars\n\n━━ Facebook po
- st ━━\nBlack Friday SIM-only and broadband deals: what to check befor
- e you sign\n\nContract length\, price rises\, speeds and switching rights
-  to check before you take a Black Friday deal.\n\nRead it on FullBars 
- 👇\n\n#Broadband #FullFibre #FullBars #ShmorAI\n\n━━ X post ━━\
- nBlack Friday SIM-only and broadband deals: what to check before you sign
- \n\nContract length\, price rises\, speeds and switching rights to check 
- before you take a Black Friday deal.\n\nhttps://fullbars.shmor.ai/blog/bl
- ack-friday-sim-only-broadband-deals-checklist/?utm_source=x&utm_medium=so
- cial&utm_campaign=autopost\n\n#Broadband #FullBars
-URL:https://fullbars.shmor.ai/blog/black-friday-sim-only-broadband-deals-c
- hecklist/
+ ullBars (fullbars.shmor.ai)\nArticle: EU roam like at home: what’s cove
+ red\, the fair use limits and the traps\nLink: https://fullbars.shmor.ai/
+ blog/eu-roam-like-at-home-explained/\nKeywords: roam like at home\, eu ro
+ aming rules\, eu roaming fair use policy\, roaming in europe\, roam like 
+ at home countries\, does roam like at home include uk\nHashtags:\n  Faceb
+ ook: #EURoamingRules #RoamingInEurope #FullBars #ShmorAI\n  X: #EURoaming
+ Rules #FullBars\n\n━━ Facebook post ━━\nEU roam like at home: wha
+ t’s covered\, the fair use limits and the traps\n\nWhich countries are 
+ covered\, how fair use limits are worked out and what still costs extra.\
+ n\nRead it on FullBars 👇\n\n#EURoamingRules #RoamingInEurope #FullBars
+  #ShmorAI\n\n━━ X post ━━\nEU roam like at home: what’s covered
+ \, the fair use limits and the traps\n\nWhich countries are covered\, how
+  fair use limits are worked out and what still costs extra.\n\nhttps://fu
+ llbars.shmor.ai/blog/eu-roam-like-at-home-explained/?utm_source=x&utm_med
+ ium=social&utm_campaign=autopost\n\n#EURoamingRules #FullBars
+URL:https://fullbars.shmor.ai/blog/eu-roam-like-at-home-explained/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261207T120000Z
 DTEND:20261207T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: HandwerkerFinder: Winterdienst: Wer 
- Schnee räumen und streuen muss und wann sich eine Firma lohnt
+SUMMARY:📝 Facebook + X + LinkedIn: HandwerkerFinder: Widerrufsrecht bei
+  Handwerkerverträgen: Wann Sie 14 Tage Zeit haben
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Mon\, 7 Dec 2026\, 12
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linked
  In (Alex F Morgan)\nSite: HandwerkerFinder (handwerkerfinder.shmor.ai)\nA
- rticle: Winterdienst: Wer Schnee räumen und streuen muss und wann sich e
- ine Firma lohnt\nLink: https://handwerkerfinder.shmor.ai/blog/winterdiens
- t-raeumpflicht-streupflicht/\nKeywords: winterdienst pflicht\, räumpflic
- ht streupflicht\, wer muss schnee räumen mieter\, winterdienst mietvertr
- ag\, streupflicht eigentümer\, winterdienst beauftragen\nHashtags:\n  Fa
- cebook: #WinterdienstPflicht #RäumpflichtStreupflicht #WinterdienstMietv
- ertrag #HandwerkerFinder #ShmorAI\n  X: #WinterdienstPflicht #HandwerkerF
- inder\n  LinkedIn: #WinterdienstPflicht #RäumpflichtStreupflicht #Handwe
- rkerFinder #ShmorAI\n\n━━ Facebook post ━━\nWinterdienst: Wer Sch
- nee räumen und streuen muss und wann sich eine Firma lohnt\n\nWer räume
- n muss\, was im Mietvertrag stehen muss und worauf Sie bei einer Firma ac
- hten.\n\nJetzt lesen auf HandwerkerFinder 👇\n\n#WinterdienstPflicht #R
- äumpflichtStreupflicht #WinterdienstMietvertrag #HandwerkerFinder #Shmor
- AI\n\n━━ X post ━━\nWinterdienst: Wer Schnee räumen und streuen 
- muss und wann sich eine Firma lohnt\n\nWer räumen muss\, was im Mietvert
- rag stehen muss und worauf Sie bei einer Firma achten.\n\nhttps://handwer
- kerfinder.shmor.ai/blog/winterdienst-raeumpflicht-streupflicht/?utm_sourc
- e=x&utm_medium=social&utm_campaign=autopost\n\n#WinterdienstPflicht #Hand
- werkerFinder\n\n━━ LinkedIn post ━━\nWinterdienst: Wer Schnee rä
- umen und streuen muss und wann sich eine Firma lohnt\n\nWer räumen muss\
- , was im Mietvertrag stehen muss und worauf Sie bei einer Firma achten.\n
- \nJetzt lesen auf HandwerkerFinder: https://handwerkerfinder.shmor.ai/blo
- g/winterdienst-raeumpflicht-streupflicht/?utm_source=linkedin&utm_medium=
- social&utm_campaign=autopost\n\n#WinterdienstPflicht #RäumpflichtStreupf
- licht #HandwerkerFinder #ShmorAI
-URL:https://handwerkerfinder.shmor.ai/blog/winterdienst-raeumpflicht-streu
- pflicht/
+ rticle: Widerrufsrecht bei Handwerkerverträgen: Wann Sie 14 Tage Zeit ha
+ ben\nLink: https://handwerkerfinder.shmor.ai/blog/widerrufsrecht-handwerk
+ ervertrag/\nKeywords: widerrufsrecht handwerker\, handwerkervertrag wider
+ rufen\, haustürgeschäft handwerker\, widerruf bauvertrag\, verbraucherb
+ auvertrag widerruf\, widerrufsfrist 14 tage handwerker\nHashtags:\n  Face
+ book: #WiderrufsrechtHandwerker #WiderrufBauvertrag #HandwerkerFinder #Sh
+ morAI\n  X: #WiderrufsrechtHandwerker #HandwerkerFinder\n  LinkedIn: #Wid
+ errufsrechtHandwerker #WiderrufBauvertrag #HandwerkerFinder #ShmorAI\n\n
+ ━━ Facebook post ━━\nWiderrufsrecht bei Handwerkerverträgen: Wan
+ n Sie 14 Tage Zeit haben\n\nWann Sie einen Handwerkervertrag widerrufen k
+ önnen\, welche Frist gilt und welche Ausnahmen es gibt.\n\nJetzt lesen a
+ uf HandwerkerFinder 👇\n\n#WiderrufsrechtHandwerker #WiderrufBauvertrag
+  #HandwerkerFinder #ShmorAI\n\n━━ X post ━━\nWiderrufsrecht bei H
+ andwerkerverträgen: Wann Sie 14 Tage Zeit haben\n\nWann Sie einen Handwe
+ rkervertrag widerrufen können\, welche Frist gilt und welche Ausnahmen e
+ s gibt.\n\nhttps://handwerkerfinder.shmor.ai/blog/widerrufsrecht-handwerk
+ ervertrag/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Wider
+ rufsrechtHandwerker #HandwerkerFinder\n\n━━ LinkedIn post ━━\nWid
+ errufsrecht bei Handwerkerverträgen: Wann Sie 14 Tage Zeit haben\n\nWann
+  Sie einen Handwerkervertrag widerrufen können\, welche Frist gilt und w
+ elche Ausnahmen es gibt.\n\nJetzt lesen auf HandwerkerFinder: https://han
+ dwerkerfinder.shmor.ai/blog/widerrufsrecht-handwerkervertrag/?utm_source=
+ linkedin&utm_medium=social&utm_campaign=autopost\n\n#WiderrufsrechtHandwe
+ rker #WiderrufBauvertrag #HandwerkerFinder #ShmorAI
+URL:https://handwerkerfinder.shmor.ai/blog/widerrufsrecht-handwerkervertra
+ g/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261207T170000Z
 DTEND:20261207T171500Z
-SUMMARY:📝 Facebook + X: HappyDaysOut: Santa steam train specials: how t
- o book one and what to check first
+SUMMARY:📝 Facebook + X: HappyDaysOut: First Day Hikes: how to start the
+  new year with a family walk
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Mon\, 7 Dec 2026\, 17
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: H
- appyDaysOut (happydaysout.shmor.ai)\nArticle: Santa steam train specials:
-  how to book one and what to check first\nLink: https://happydaysout.shmo
- r.ai/blog/santa-steam-train-specials-booking-tips/\nKeywords: santa steam
-  train\, santa special train\, santa train with kids\, santa special tick
- ets 2026\, christmas steam train uk\, heritage railway santa special\nHas
- htags:\n  Facebook: #SantaSteamTrain #SantaSpecialTrain #HappyDaysOut #Sh
- morAI\n  X: #SantaSteamTrain #HappyDaysOut\n\n━━ Facebook post ━━
- \nSanta steam train specials: how to book one and what to check first\n\n
- How Santa special bookings work\, what is included and what to ask before
-  you pay.\n\nRead it on HappyDaysOut 👇\n\n#SantaSteamTrain #SantaSpeci
- alTrain #HappyDaysOut #ShmorAI\n\n━━ X post ━━\nSanta steam train
-  specials: how to book one and what to check first\n\nHow Santa special b
- ookings work\, what is included and what to ask before you pay.\n\nhttps:
- //happydaysout.shmor.ai/blog/santa-steam-train-specials-booking-tips/?utm
- _source=x&utm_medium=social&utm_campaign=autopost\n\n#SantaSteamTrain #Ha
- ppyDaysOut
-URL:https://happydaysout.shmor.ai/blog/santa-steam-train-specials-booking-
- tips/
+ appyDaysOut (happydaysout.shmor.ai)\nArticle: First Day Hikes: how to sta
+ rt the new year with a family walk\nLink: https://happydaysout.shmor.ai/b
+ log/first-day-hikes-new-year-family-walk/\nKeywords: first day hikes\, fi
+ rst day hikes 2027\, new year's day hike\, new year's day walk with kids\
+ , state park first day hike\, 1 january family walk\nHashtags:\n  Faceboo
+ k: #FirstDayHikes #HappyDaysOut #ShmorAI\n  X: #FirstDayHikes #HappyDaysO
+ ut\n\n━━ Facebook post ━━\nFirst Day Hikes: how to start the new 
+ year with a family walk\n\nHow First Day Hikes work\, how to find one and
+  how to plan a family walk on 1 January.\n\nRead it on HappyDaysOut 👇\
+ n\n#FirstDayHikes #HappyDaysOut #ShmorAI\n\n━━ X post ━━\nFirst D
+ ay Hikes: how to start the new year with a family walk\n\nHow First Day H
+ ikes work\, how to find one and how to plan a family walk on 1 January.\n
+ \nhttps://happydaysout.shmor.ai/blog/first-day-hikes-new-year-family-walk
+ /?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#FirstDayHikes 
+ #HappyDaysOut
+URL:https://happydaysout.shmor.ai/blog/first-day-hikes-new-year-family-wal
+ k/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261208T080000Z
 DTEND:20261208T081500Z
-SUMMARY:📝 Facebook + X: HotelHero: UK hotel star ratings explained: who
-  awards them and what the stars mean
+SUMMARY:📝 Facebook + X: HotelHero: Hotel complaint in the UK: how to cl
+ aim compensation
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Tue\, 8 Dec 2026\, 08
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: H
- otelHero (hotelhero.shmor.ai)\nArticle: UK hotel star ratings explained: 
- who awards them and what the stars mean\nLink: https://hotelhero.shmor.ai
- /blog/uk-hotel-star-ratings-explained/\nKeywords: uk hotel star ratings\,
-  hotel star ratings explained\, what do hotel stars mean\, 3 star hotel u
- k\, 4 star hotel uk\, 5 star hotel uk\nHashtags:\n  Facebook: #Hotel #Wee
- kendBreak #HotelHero #ShmorAI\n  X: #Hotel #HotelHero\n\n━━ Facebook 
- post ━━\nUK hotel star ratings explained: who awards them and what th
- e stars mean\n\nWho awards UK hotel stars\, what 3\, 4 and 5 stars mean a
- nd why some booking-site ratings differ.\n\nRead it on HotelHero 👇\n\n
- #Hotel #WeekendBreak #HotelHero #ShmorAI\n\n━━ X post ━━\nUK hote
- l star ratings explained: who awards them and what the stars mean\n\nWho 
- awards UK hotel stars\, what 3\, 4 and 5 stars mean and why some booking-
- site ratings differ.\n\nhttps://hotelhero.shmor.ai/blog/uk-hotel-star-rat
- ings-explained/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#
- Hotel #HotelHero
-URL:https://hotelhero.shmor.ai/blog/uk-hotel-star-ratings-explained/
+ otelHero (hotelhero.shmor.ai)\nArticle: Hotel complaint in the UK: how to
+  claim compensation\nLink: https://hotelhero.shmor.ai/blog/hotel-complain
+ t-compensation-uk-how-to-claim/\nKeywords: hotel complaint compensation u
+ k\, how to complain about a hotel\, hotel not as advertised compensation\
+ , claim compensation hotel uk\, citizens advice holiday accommodation com
+ plaint\, hotel room not as booked\nHashtags:\n  Facebook: #Hotel #Weekend
+ Break #HotelHero #ShmorAI\n  X: #Hotel #HotelHero\n\n━━ Facebook post
+  ━━\nHotel complaint in the UK: how to claim compensation\n\nHow to c
+ omplain about a hotel and what Citizens Advice says you can claim.\n\nRea
+ d it on HotelHero 👇\n\n#Hotel #WeekendBreak #HotelHero #ShmorAI\n\n━
+ ━ X post ━━\nHotel complaint in the UK: how to claim compensation\n
+ \nHow to complain about a hotel and what Citizens Advice says you can cla
+ im.\n\nhttps://hotelhero.shmor.ai/blog/hotel-complaint-compensation-uk-ho
+ w-to-claim/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Hote
+ l #HotelHero
+URL:https://hotelhero.shmor.ai/blog/hotel-complaint-compensation-uk-how-to
+ -claim/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261208T120000Z
 DTEND:20261208T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: LocalPlumbers: Who is responsible fo
- r water pipes: you or your water company?
+SUMMARY:📝 Facebook + X + LinkedIn: LocalPlumbers: Boiler pressure low: 
+ what the gauge should read and what to do next
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Tue\, 8 Dec 2026\, 12
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linked
  In (Alex F Morgan)\nSite: LocalPlumbers (localplumbers.shmor.ai)\nArticle
- : Who is responsible for water pipes: you or your water company?\nLink: h
- ttps://localplumbers.shmor.ai/blog/who-is-responsible-for-water-pipes-uk/
- \nKeywords: who is responsible for water pipes\, who is responsible for w
- ater supply pipe\, water pipe responsibility uk\, leak outside property w
- ho pays\, external stop tap responsibility\, shared water supply pipe\nHa
- shtags:\n  Facebook: #Plumber #Plumbing #LocalPlumbers #ShmorAI\n  X: #Pl
- umber #LocalPlumbers\n  LinkedIn: #Plumber #Plumbing #LocalPlumbers #Shmo
- rAI\n\n━━ Facebook post ━━\nWho is responsible for water pipes: y
- ou or your water company?\n\nWhich water pipes belong to you and which to
-  your water company in the UK\, and what to do about a leak.\n\nRead it o
- n LocalPlumbers 👇\n\n#Plumber #Plumbing #LocalPlumbers #ShmorAI\n\n━
- ━ X post ━━\nWho is responsible for water pipes: you or your water 
- company?\n\nWhich water pipes belong to you and which to your water compa
- ny in the UK\, and what to do about a leak.\n\nhttps://localplumbers.shmo
- r.ai/blog/who-is-responsible-for-water-pipes-uk/?utm_source=x&utm_medium=
- social&utm_campaign=autopost\n\n#Plumber #LocalPlumbers\n\n━━ LinkedI
- n post ━━\nWho is responsible for water pipes: you or your water comp
- any?\n\nWhich water pipes belong to you and which to your water company i
- n the UK\, and what to do about a leak.\n\nRead it on LocalPlumbers: http
- s://localplumbers.shmor.ai/blog/who-is-responsible-for-water-pipes-uk/?ut
- m_source=linkedin&utm_medium=social&utm_campaign=autopost\n\n#Plumber #Pl
- umbing #LocalPlumbers #ShmorAI
-URL:https://localplumbers.shmor.ai/blog/who-is-responsible-for-water-pipes
- -uk/
+ : Boiler pressure low: what the gauge should read and what to do next\nLi
+ nk: https://localplumbers.shmor.ai/blog/boiler-pressure-low-what-to-do/\n
+ Keywords: boiler pressure low\, how to repressurise a boiler\, boiler los
+ ing pressure\, boiler filling loop\, what should boiler pressure be\, boi
+ ler pressure too low no heating\nHashtags:\n  Facebook: #BoilerPressureLo
+ w #BoilerLosingPressure #BoilerFillingLoop #LocalPlumbers #ShmorAI\n  X: 
+ #BoilerPressureLow #LocalPlumbers\n  LinkedIn: #BoilerPressureLow #Boiler
+ LosingPressure #LocalPlumbers #ShmorAI\n\n━━ Facebook post ━━\nBo
+ iler pressure low: what the gauge should read and what to do next\n\nWhat
+  normal boiler pressure looks like\, how to repressurise safely\, and whe
+ n low pressure needs a Gas Safe engineer.\n\nRead it on LocalPlumbers 
+ 👇\n\n#BoilerPressureLow #BoilerLosingPressure #BoilerFillingLoop #Loca
+ lPlumbers #ShmorAI\n\n━━ X post ━━\nBoiler pressure low: what the
+  gauge should read and what to do next\n\nWhat normal boiler pressure loo
+ ks like\, how to repressurise safely\, and when low pressure needs a Gas 
+ Safe engineer.\n\nhttps://localplumbers.shmor.ai/blog/boiler-pressure-low
+ -what-to-do/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Boi
+ lerPressureLow #LocalPlumbers\n\n━━ LinkedIn post ━━\nBoiler pres
+ sure low: what the gauge should read and what to do next\n\nWhat normal b
+ oiler pressure looks like\, how to repressurise safely\, and when low pre
+ ssure needs a Gas Safe engineer.\n\nRead it on LocalPlumbers: https://loc
+ alplumbers.shmor.ai/blog/boiler-pressure-low-what-to-do/?utm_source=linke
+ din&utm_medium=social&utm_campaign=autopost\n\n#BoilerPressureLow #Boiler
+ LosingPressure #LocalPlumbers #ShmorAI
+URL:https://localplumbers.shmor.ai/blog/boiler-pressure-low-what-to-do/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261208T170000Z
 DTEND:20261208T171500Z
-SUMMARY:📝 Facebook + X: OnBusLaw: Fake reviews: what the law says in th
- e UK\, US and EU
+SUMMARY:📝 Facebook + X: OnBusLaw: Your online order never arrived: what
+  the law says in the UK\, US and EU
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Tue\, 8 Dec 2026\, 17
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: O
- nBusLaw (onbuslaw.shmor.ai)\nArticle: Fake reviews: what the law says in 
- the UK\, US and EU\nLink: https://onbuslaw.shmor.ai/blog/fake-reviews-law
- -uk-us-eu/\nKeywords: fake reviews law uk\, fake reviews illegal\, dmcc a
- ct fake reviews\, ftc fake reviews rule\, paid reviews illegal\, incentiv
- ised reviews rules\nHashtags:\n  Facebook: #FakeReviewsIllegal #PaidRevie
- wsIllegal #IncentivisedReviewsRules #OnBusLaw #ShmorAI\n  X: #FakeReviews
- Illegal #OnBusLaw\n\n━━ Facebook post ━━\nFake reviews: what the 
- law says in the UK\, US and EU\n\nThe UK ban on fake and hidden incentivi
- sed reviews\, the US FTC rule\, and what sellers and shoppers should do.\
- n\nRead it on OnBusLaw 👇\n\n#FakeReviewsIllegal #PaidReviewsIllegal #I
- ncentivisedReviewsRules #OnBusLaw #ShmorAI\n\n━━ X post ━━\nFake 
- reviews: what the law says in the UK\, US and EU\n\nThe UK ban on fake an
- d hidden incentivised reviews\, the US FTC rule\, and what sellers and sh
- oppers should do.\n\nhttps://onbuslaw.shmor.ai/blog/fake-reviews-law-uk-u
- s-eu/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#FakeReview
- sIllegal #OnBusLaw
-URL:https://onbuslaw.shmor.ai/blog/fake-reviews-law-uk-us-eu/
+ nBusLaw (onbuslaw.shmor.ai)\nArticle: Your online order never arrived: wh
+ at the law says in the UK\, US and EU\nLink: https://onbuslaw.shmor.ai/bl
+ og/online-order-never-arrived/\nKeywords: online order not delivered\, pa
+ rcel never arrived refund\, item not received online\, seller says delive
+ red but not received\, consumer rights act delivery 30 days\, ftc mail or
+ der rule 30 days\nHashtags:\n  Facebook: #OnlineBusinessLaw #EcommerceLaw
+  #OnBusLaw #ShmorAI\n  X: #OnlineBusinessLaw #OnBusLaw\n\n━━ Facebook
+  post ━━\nYour online order never arrived: what the law says in the U
+ K\, US and EU\n\nDelivery deadlines and refund rights when an online orde
+ r does not arrive\, in the UK\, US and EU\, plus the steps to take.\n\nRe
+ ad it on OnBusLaw 👇\n\n#OnlineBusinessLaw #EcommerceLaw #OnBusLaw #Shm
+ orAI\n\n━━ X post ━━\nYour online order never arrived: what the l
+ aw says in the UK\, US and EU\n\nDelivery deadlines and refund rights whe
+ n an online order does not arrive\, in the UK\, US and EU\, plus the step
+ s to take.\n\nhttps://onbuslaw.shmor.ai/blog/online-order-never-arrived/?
+ utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#OnlineBusinessLa
+ w #OnBusLaw
+URL:https://onbuslaw.shmor.ai/blog/online-order-never-arrived/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261209T080000Z
 DTEND:20261209T081500Z
-SUMMARY:📝 Facebook + X: PetSavings: Antifreeze poisoning in dogs and ca
- ts: the winter danger to know about
+SUMMARY:📝 Facebook + X: PetSavings: Cat and dog microchipping in Englan
+ d: the rules\, the deadline and the cost
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Wed\, 9 Dec 2026\, 08
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: P
- etSavings (petsavings.shmor.ai)\nArticle: Antifreeze poisoning in dogs an
- d cats: the winter danger to know about\nLink: https://petsavings.shmor.a
- i/blog/antifreeze-and-winter-walk-dangers-for-pets/\nKeywords: antifreeze
-  poisoning dogs\, antifreeze poisoning cats\, ethylene glycol pets\, pet 
- safe antifreeze\, dog ate antifreeze what to do\, winter pet dangers\nHas
- htags:\n  Facebook: #AntifreezePoisoningDogs #AntifreezePoisoningCats #Et
- hyleneGlycolPets #PetSavings #ShmorAI\n  X: #AntifreezePoisoningDogs #Pet
- Savings\n\n━━ Facebook post ━━\nAntifreeze poisoning in dogs and 
- cats: the winter danger to know about\n\nWhy antifreeze is so dangerous f
- or pets\, the warning signs and what to do straight away.\n\nRead it on P
- etSavings 👇\n\n#AntifreezePoisoningDogs #AntifreezePoisoningCats #Ethy
- leneGlycolPets #PetSavings #ShmorAI\n\n━━ X post ━━\nAntifreeze p
- oisoning in dogs and cats: the winter danger to know about\n\nWhy antifre
- eze is so dangerous for pets\, the warning signs and what to do straight 
- away.\n\nhttps://petsavings.shmor.ai/blog/antifreeze-and-winter-walk-dang
- ers-for-pets/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#An
- tifreezePoisoningDogs #PetSavings
-URL:https://petsavings.shmor.ai/blog/antifreeze-and-winter-walk-dangers-fo
- r-pets/
+ etSavings (petsavings.shmor.ai)\nArticle: Cat and dog microchipping in En
+ gland: the rules\, the deadline and the cost\nLink: https://petsavings.sh
+ mor.ai/blog/cat-and-dog-microchipping-rules-england/\nKeywords: cat micro
+ chipping law england\, microchip cat 20 weeks\, cat microchip fine £500\
+ , dog microchipping law\, microchip database update\, do indoor cats need
+  microchip\nHashtags:\n  Facebook: #DogMicrochippingLaw #MicrochipDatabas
+ eUpdate #PetSavings #ShmorAI\n  X: #DogMicrochippingLaw #PetSavings\n\n
+ ━━ Facebook post ━━\nCat and dog microchipping in England: the ru
+ les\, the deadline and the cost\n\nThe 20-week cat deadline\, £500 fines
+ \, dog rules\, cost and keeping your database record right.\n\nRead it on
+  PetSavings 👇\n\n#DogMicrochippingLaw #MicrochipDatabaseUpdate #PetSav
+ ings #ShmorAI\n\n━━ X post ━━\nCat and dog microchipping in Engla
+ nd: the rules\, the deadline and the cost\n\nThe 20-week cat deadline\, 
+ £500 fines\, dog rules\, cost and keeping your database record right.\n\
+ nhttps://petsavings.shmor.ai/blog/cat-and-dog-microchipping-rules-england
+ /?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#DogMicrochippi
+ ngLaw #PetSavings
+URL:https://petsavings.shmor.ai/blog/cat-and-dog-microchipping-rules-engla
+ nd/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261209T120000Z
 DTEND:20261209T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: ProFinders: UK limited company deadl
- ines: accounts\, Company Tax Return and Corporation Tax
+SUMMARY:📝 Facebook + X + LinkedIn: ProFinders: Self Assessment deadline
+  31 January 2027: dates\, penalties and what to do now
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Wed\, 9 Dec 2026\, 12
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linked
- In (Alex F Morgan)\nSite: ProFinders (profinders.shmor.ai)\nArticle: UK l
- imited company deadlines: accounts\, Company Tax Return and Corporation T
- ax\nLink: https://profinders.shmor.ai/blog/limited-company-filing-deadlin
- es-uk/\nKeywords: limited company filing deadlines\, companies house acco
- unts deadline\, company tax return deadline\, corporation tax payment dea
- dline\, first accounts limited company\, late filing penalty companies ho
- use\nHashtags:\n  Facebook: #HrConsultant #HrHelp #ProFinders #ShmorAI\n 
-  X: #HrConsultant #ProFinders\n  LinkedIn: #HrConsultant #HrHelp #ProFind
- ers #ShmorAI\n\n━━ Facebook post ━━\nUK limited company deadlines
- : accounts\, Company Tax Return and Corporation Tax\n\nCompanies House an
- d HMRC deadlines for a UK limited company\, and the cost of filing late.\
- n\nRead it on ProFinders 👇\n\n#HrConsultant #HrHelp #ProFinders #Shmor
- AI\n\n━━ X post ━━\nUK limited company deadlines: accounts\, Comp
- any Tax Return and Corporation Tax\n\nCompanies House and HMRC deadlines 
- for a UK limited company\, and the cost of filing late.\n\nhttps://profin
- ders.shmor.ai/blog/limited-company-filing-deadlines-uk/?utm_source=x&utm_
- medium=social&utm_campaign=autopost\n\n#HrConsultant #ProFinders\n\n━
- ━ LinkedIn post ━━\nUK limited company deadlines: accounts\, Compan
- y Tax Return and Corporation Tax\n\nCompanies House and HMRC deadlines fo
- r a UK limited company\, and the cost of filing late.\n\nRead it on ProFi
- nders: https://profinders.shmor.ai/blog/limited-company-filing-deadlines-
- uk/?utm_source=linkedin&utm_medium=social&utm_campaign=autopost\n\n#HrCon
- sultant #HrHelp #ProFinders #ShmorAI
-URL:https://profinders.shmor.ai/blog/limited-company-filing-deadlines-uk/
+ In (Alex F Morgan)\nSite: ProFinders (profinders.shmor.ai)\nArticle: Self
+  Assessment deadline 31 January 2027: dates\, penalties and what to do no
+ w\nLink: https://profinders.shmor.ai/blog/self-assessment-deadline-31-jan
+ uary-2027/\nKeywords: self assessment deadline 2027\, 31 january 2027 tax
+  return\, self assessment late filing penalty\, self assessment late paym
+ ent penalty\, how to file a self assessment tax return\, self assessment 
+ deadline uk\nHashtags:\n  Facebook: #HrConsultant #HrHelp #ProFinders #Sh
+ morAI\n  X: #HrConsultant #ProFinders\n  LinkedIn: #HrConsultant #HrHelp 
+ #ProFinders #ShmorAI\n\n━━ Facebook post ━━\nSelf Assessment dead
+ line 31 January 2027: dates\, penalties and what to do now\n\nThe key Sel
+ f Assessment dates for 2027\, what a late return or payment costs\, and w
+ hen to bring in an accountant.\n\nRead it on ProFinders 👇\n\n#HrConsul
+ tant #HrHelp #ProFinders #ShmorAI\n\n━━ X post ━━\nSelf Assessmen
+ t deadline 31 January 2027: dates\, penalties and what to do now\n\nThe k
+ ey Self Assessment dates for 2027\, what a late return or payment costs\,
+  and when to bring in an accountant.\n\nhttps://profinders.shmor.ai/blog/
+ self-assessment-deadline-31-january-2027/?utm_source=x&utm_medium=social&
+ utm_campaign=autopost\n\n#HrConsultant #ProFinders\n\n━━ LinkedIn pos
+ t ━━\nSelf Assessment deadline 31 January 2027: dates\, penalties and
+  what to do now\n\nThe key Self Assessment dates for 2027\, what a late r
+ eturn or payment costs\, and when to bring in an accountant.\n\nRead it o
+ n ProFinders: https://profinders.shmor.ai/blog/self-assessment-deadline-3
+ 1-january-2027/?utm_source=linkedin&utm_medium=social&utm_campaign=autopo
+ st\n\n#HrConsultant #HrHelp #ProFinders #ShmorAI
+URL:https://profinders.shmor.ai/blog/self-assessment-deadline-31-january-2
+ 027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261209T170000Z
 DTEND:20261209T171500Z
-SUMMARY:📝 Facebook + X: ProSourced: Bookkeeper vs accountant vs fractio
- nal CFO: which finance help do you need?
+SUMMARY:📝 Facebook + X: ProSourced: Paying freelancers and contractors 
+ in the US: W-9\, 1099-NEC and records
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Wed\, 9 Dec 2026\, 17
  :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: P
- roSourced (prosourced.shmor.ai)\nArticle: Bookkeeper vs accountant vs fra
- ctional CFO: which finance help do you need?\nLink: https://prosourced.sh
- mor.ai/blog/bookkeeper-vs-accountant-vs-fractional-cfo/\nKeywords: bookke
- eper vs accountant\, bookkeeper or accountant\, fractional cfo vs account
- ant\, what does a fractional cfo do\, do i need a bookkeeper\, bookkeeper
-  vs accountant uk\nHashtags:\n  Facebook: #BookkeeperVsAccountant #Bookke
- eperOrAccountant #ProSourced #ShmorAI\n  X: #BookkeeperVsAccountant #ProS
- ourced\n\n━━ Facebook post ━━\nBookkeeper vs accountant vs fracti
- onal CFO: which finance help do you need?\n\nWhat a bookkeeper\, accounta
- nt and fractional CFO each do\, when to hire which\, and how to brief the
- m.\n\nRead it on ProSourced 👇\n\n#BookkeeperVsAccountant #BookkeeperOr
- Accountant #ProSourced #ShmorAI\n\n━━ X post ━━\nBookkeeper vs ac
- countant vs fractional CFO: which finance help do you need?\n\nWhat a boo
- kkeeper\, accountant and fractional CFO each do\, when to hire which\, an
- d how to brief them.\n\nhttps://prosourced.shmor.ai/blog/bookkeeper-vs-ac
- countant-vs-fractional-cfo/?utm_source=x&utm_medium=social&utm_campaign=a
- utopost\n\n#BookkeeperVsAccountant #ProSourced
-URL:https://prosourced.shmor.ai/blog/bookkeeper-vs-accountant-vs-fractiona
- l-cfo/
+ roSourced (prosourced.shmor.ai)\nArticle: Paying freelancers and contract
+ ors in the US: W-9\, 1099-NEC and records\nLink: https://prosourced.shmor
+ .ai/blog/paying-freelancers-w9-1099-nec/\nKeywords: w-9 for freelancers\,
+  1099-nec threshold 2026\, how to pay a freelancer us\, 1099-nec who need
+ s one\, backup withholding contractors\, when to collect w-9\nHashtags:\n
+   Facebook: #W9ForFreelancers #ProSourced #ShmorAI\n  X: #W9ForFreelancer
+ s #ProSourced\n\n━━ Facebook post ━━\nPaying freelancers and cont
+ ractors in the US: W-9\, 1099-NEC and records\n\nW-9\, 1099-NEC\, the 202
+ 6 threshold and backup withholding: the paperwork when a US business pays
+  freelancers.\n\nRead it on ProSourced 👇\n\n#W9ForFreelancers #ProSour
+ ced #ShmorAI\n\n━━ X post ━━\nPaying freelancers and contractors 
+ in the US: W-9\, 1099-NEC and records\n\nW-9\, 1099-NEC\, the 2026 thresh
+ old and backup withholding: the paperwork when a US business pays freelan
+ cers.\n\nhttps://prosourced.shmor.ai/blog/paying-freelancers-w9-1099-nec/
+ ?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#W9ForFreelancer
+ s #ProSourced
+URL:https://prosourced.shmor.ai/blog/paying-freelancers-w9-1099-nec/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261210T080000Z
 DTEND:20261210T081500Z
-SUMMARY:📝 Facebook + X: SillyBaby: Bronchiolitis in babies: what to loo
- k for\, and when to get help
+SUMMARY:📝 Facebook + X: SillyBaby: Sleeping away from home with a baby:
+  travel cots\, car seats and Christmas stays
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Thu\, 10 Dec 2026\, 0
  8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- SillyBaby (sillybaby.shmor.ai)\nArticle: Bronchiolitis in babies: what to
-  look for\, and when to get help\nLink: https://sillybaby.shmor.ai/blog/b
- ronchiolitis-in-babies-rsv-signs/\nKeywords: bronchiolitis in babies\, rs
- v in babies\, baby breathing fast\, rsv symptoms baby\, rsv vaccine pregn
- ancy\, baby cold or bronchiolitis\nHashtags:\n  Facebook: #BronchiolitisI
- nBabies #RsvInBabies #BabyBreathingFast #SillyBaby #ShmorAI\n  X: #Bronch
- iolitisInBabies #SillyBaby\n\n━━ Facebook post ━━\nBronchiolitis 
- in babies: what to look for\, and when to get help\n\nBronchiolitis and R
- SV in babies: early signs\, the red flags and how RSV protection works.\n
- \nRead it on SillyBaby 👇\n\n#BronchiolitisInBabies #RsvInBabies #BabyB
- reathingFast #SillyBaby #ShmorAI\n\n━━ X post ━━\nBronchiolitis i
- n babies: what to look for\, and when to get help\n\nBronchiolitis and RS
- V in babies: early signs\, the red flags and how RSV protection works.\n\
- nhttps://sillybaby.shmor.ai/blog/bronchiolitis-in-babies-rsv-signs/?utm_s
- ource=x&utm_medium=social&utm_campaign=autopost\n\n#BronchiolitisInBabies
-  #SillyBaby
-URL:https://sillybaby.shmor.ai/blog/bronchiolitis-in-babies-rsv-signs/
+ SillyBaby (sillybaby.shmor.ai)\nArticle: Sleeping away from home with a b
+ aby: travel cots\, car seats and Christmas stays\nLink: https://sillybaby
+ .shmor.ai/blog/sleeping-away-from-home-with-a-baby/\nKeywords: baby sleep
+  away from home\, travel cot safety\, hotel cot baby safe sleep\, baby sl
+ eep on holiday\, can baby sleep in car seat overnight\, baby sleep at gra
+ ndparents\nHashtags:\n  Facebook: #TravelCotSafety #SillyBaby #ShmorAI\n 
+  X: #TravelCotSafety #SillyBaby\n\n━━ Facebook post ━━\nSleeping 
+ away from home with a baby: travel cots\, car seats and Christmas stays\n
+ \nLullaby Trust advice on travel cots\, hotel cots\, car seats and prams 
+ for sleep away from home.\n\nRead it on SillyBaby 👇\n\n#TravelCotSafet
+ y #SillyBaby #ShmorAI\n\n━━ X post ━━\nSleeping away from home wi
+ th a baby: travel cots\, car seats and Christmas stays\n\nLullaby Trust a
+ dvice on travel cots\, hotel cots\, car seats and prams for sleep away fr
+ om home.\n\nhttps://sillybaby.shmor.ai/blog/sleeping-away-from-home-with-
+ a-baby/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#TravelCo
+ tSafety #SillyBaby
+URL:https://sillybaby.shmor.ai/blog/sleeping-away-from-home-with-a-baby/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261210T120000Z
 DTEND:20261210T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: StorageSavings: How long to keep bus
- iness records before you stop paying to store them
+SUMMARY:📝 Facebook + X + LinkedIn: StorageSavings: Store\, sell\, donat
+ e or dispose? Sort your stuff before you rent a unit
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Thu\, 10 Dec 2026\, 1
  2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
  dIn (Alex F Morgan)\nSite: StorageSavings (storagesavings.shmor.ai)\nArti
- cle: How long to keep business records before you stop paying to store th
- em\nLink: https://storagesavings.shmor.ai/blog/how-long-to-keep-business-
- records-storage/\nKeywords: how long to keep business records\, how long 
- to keep tax records uk\, business document storage\, hmrc record keeping 
- 6 years\, irs how long to keep records\, archive storage for business\nHa
- shtags:\n  Facebook: #BusinessDocumentStorage #StorageSavings #ShmorAI\n 
-  X: #BusinessDocumentStorage #StorageSavings\n  LinkedIn: #BusinessDocume
- ntStorage #StorageSavings #ShmorAI\n\n━━ Facebook post ━━\nHow lo
- ng to keep business records before you stop paying to store them\n\nHMRC 
- and IRS minimum retention periods\, when to keep records longer\, and how
-  to cut archive storage costs.\n\nRead it on StorageSavings 👇\n\n#Busi
- nessDocumentStorage #StorageSavings #ShmorAI\n\n━━ X post ━━\nHow
-  long to keep business records before you stop paying to store them\n\nHM
- RC and IRS minimum retention periods\, when to keep records longer\, and 
- how to cut archive storage costs.\n\nhttps://storagesavings.shmor.ai/blog
- /how-long-to-keep-business-records-storage/?utm_source=x&utm_medium=socia
- l&utm_campaign=autopost\n\n#BusinessDocumentStorage #StorageSavings\n\n
- ━━ LinkedIn post ━━\nHow long to keep business records before you
-  stop paying to store them\n\nHMRC and IRS minimum retention periods\, wh
- en to keep records longer\, and how to cut archive storage costs.\n\nRead
-  it on StorageSavings: https://storagesavings.shmor.ai/blog/how-long-to-k
- eep-business-records-storage/?utm_source=linkedin&utm_medium=social&utm_c
- ampaign=autopost\n\n#BusinessDocumentStorage #StorageSavings #ShmorAI
-URL:https://storagesavings.shmor.ai/blog/how-long-to-keep-business-records
- -storage/
+ cle: Store\, sell\, donate or dispose? Sort your stuff before you rent a 
+ unit\nLink: https://storagesavings.shmor.ai/blog/store-sell-donate-or-dis
+ pose/\nKeywords: declutter before storage\, what to put in storage\, what
+  to store or sell\, how to downsize before moving\, storage unit declutte
+ r checklist\, is it worth paying for storage\nHashtags:\n  Facebook: #Dec
+ lutterBeforeStorage #StorageSavings #ShmorAI\n  X: #DeclutterBeforeStorag
+ e #StorageSavings\n  LinkedIn: #DeclutterBeforeStorage #StorageSavings #S
+ hmorAI\n\n━━ Facebook post ━━\nStore\, sell\, donate or dispose? 
+ Sort your stuff before you rent a unit\n\nA four-pile method to cut what 
+ you store\, plus how to dispose of waste legally.\n\nRead it on StorageSa
+ vings 👇\n\n#DeclutterBeforeStorage #StorageSavings #ShmorAI\n\n━━ 
+ X post ━━\nStore\, sell\, donate or dispose? Sort your stuff before y
+ ou rent a unit\n\nA four-pile method to cut what you store\, plus how to 
+ dispose of waste legally.\n\nhttps://storagesavings.shmor.ai/blog/store-s
+ ell-donate-or-dispose/?utm_source=x&utm_medium=social&utm_campaign=autopo
+ st\n\n#DeclutterBeforeStorage #StorageSavings\n\n━━ LinkedIn post ━
+ ━\nStore\, sell\, donate or dispose? Sort your stuff before you rent a 
+ unit\n\nA four-pile method to cut what you store\, plus how to dispose of
+  waste legally.\n\nRead it on StorageSavings: https://storagesavings.shmo
+ r.ai/blog/store-sell-donate-or-dispose/?utm_source=linkedin&utm_medium=so
+ cial&utm_campaign=autopost\n\n#DeclutterBeforeStorage #StorageSavings #Sh
+ morAI
+URL:https://storagesavings.shmor.ai/blog/store-sell-donate-or-dispose/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261210T170000Z
 DTEND:20261210T171500Z
-SUMMARY:📝 Facebook + X: TapTill: PCI DSS and your card machine: what sm
- all UK businesses need to know
+SUMMARY:📝 Facebook + X: TapTill: Can a UK shop go card-only and refuse 
+ cash?
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Thu\, 10 Dec 2026\, 1
  7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- TapTill (taptill.shmor.ai)\nArticle: PCI DSS and your card machine: what 
- small UK businesses need to know\nLink: https://taptill.shmor.ai/blog/pci
- -dss-card-machine-small-business/\nKeywords: pci dss small business uk\, 
- pci compliance card machine\, pci fee card machine\, what is pci dss\, pc
- i non compliance fee\, pci self assessment questionnaire\nHashtags:\n  Fa
- cebook: #CardMachine #CardReader #TapTill #ShmorAI\n  X: #CardMachine #Ta
- pTill\n\n━━ Facebook post ━━\nPCI DSS and your card machine: what
-  small UK businesses need to know\n\nWhat PCI DSS is\, who enforces it\, 
- why some providers charge a PCI fee\, and what to ask before you sign.\n\
- nRead it on TapTill 👇\n\n#CardMachine #CardReader #TapTill #ShmorAI\n\
- n━━ X post ━━\nPCI DSS and your card machine: what small UK busin
- esses need to know\n\nWhat PCI DSS is\, who enforces it\, why some provid
- ers charge a PCI fee\, and what to ask before you sign.\n\nhttps://taptil
- l.shmor.ai/blog/pci-dss-card-machine-small-business/?utm_source=x&utm_med
- ium=social&utm_campaign=autopost\n\n#CardMachine #TapTill
-URL:https://taptill.shmor.ai/blog/pci-dss-card-machine-small-business/
+ TapTill (taptill.shmor.ai)\nArticle: Can a UK shop go card-only and refus
+ e cash?\nLink: https://taptill.shmor.ai/blog/can-shops-go-card-only-refus
+ e-cash/\nKeywords: can shops refuse cash uk\, card only business uk\, is 
+ it legal to refuse cash\, cashless shop rules uk\, legal tender meaning\,
+  going cashless business uk\nHashtags:\n  Facebook: #LegalTenderMeaning #
+ TapTill #ShmorAI\n  X: #LegalTenderMeaning #TapTill\n\n━━ Facebook po
+ st ━━\nCan a UK shop go card-only and refuse cash?\n\nIs it legal to 
+ refuse cash? What legal tender means in the UK\, what the FCA says and wh
+ at to weigh before going card-only.\n\nRead it on TapTill 👇\n\n#LegalT
+ enderMeaning #TapTill #ShmorAI\n\n━━ X post ━━\nCan a UK shop go 
+ card-only and refuse cash?\n\nIs it legal to refuse cash? What legal tend
+ er means in the UK\, what the FCA says and what to weigh before going car
+ d-only.\n\nhttps://taptill.shmor.ai/blog/can-shops-go-card-only-refuse-ca
+ sh/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#LegalTenderM
+ eaning #TapTill
+URL:https://taptill.shmor.ai/blog/can-shops-go-card-only-refuse-cash/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261211T080000Z
 DTEND:20261211T081500Z
-SUMMARY:📝 Facebook + X: TradesStation: Air source heat pump planning pe
- rmission: what England's rules say
+SUMMARY:📝 Facebook + X: TradesStation: Conservatory planning permission
+  and Building Regulations: what applies in England
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Fri\, 11 Dec 2026\, 0
  8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- TradesStation (tradesstation.shmor.ai)\nArticle: Air source heat pump pla
- nning permission: what England's rules say\nLink: https://tradesstation.s
- hmor.ai/blog/air-source-heat-pump-planning-permission/\nKeywords: air sou
- rce heat pump planning permission\, heat pump permitted development\, do 
- i need planning permission for a heat pump\, heat pump planning rules eng
- land\, heat pump conservation area\, heat pump listed building\nHashtags:
- \n  Facebook: #Builder #Tradesman #TradesStation #ShmorAI\n  X: #Builder 
- #TradesStation\n\n━━ Facebook post ━━\nAir source heat pump plann
- ing permission: what England's rules say\n\nPermitted development limits 
- for air source heat pumps in England\, and what to check first.\n\nRead i
- t on TradesStation 👇\n\n#Builder #Tradesman #TradesStation #ShmorAI\n\
- n━━ X post ━━\nAir source heat pump planning permission: what Eng
- land's rules say\n\nPermitted development limits for air source heat pump
- s in England\, and what to check first.\n\nhttps://tradesstation.shmor.ai
- /blog/air-source-heat-pump-planning-permission/?utm_source=x&utm_medium=s
- ocial&utm_campaign=autopost\n\n#Builder #TradesStation
-URL:https://tradesstation.shmor.ai/blog/air-source-heat-pump-planning-perm
- ission/
+ TradesStation (tradesstation.shmor.ai)\nArticle: Conservatory planning pe
+ rmission and Building Regulations: what applies in England\nLink: https:/
+ /tradesstation.shmor.ai/blog/conservatory-planning-permission-building-re
+ gulations/\nKeywords: conservatory planning permission\, do i need planni
+ ng permission for a conservatory\, conservatory building regulations\, co
+ nservatory permitted development\, conservatory 30 square metres exemptio
+ n\, conservatory rules england\nHashtags:\n  Facebook: #ConservatoryRules
+ England #TradesStation #ShmorAI\n  X: #ConservatoryRulesEngland #TradesSt
+ ation\n\n━━ Facebook post ━━\nConservatory planning permission an
+ d Building Regulations: what applies in England\n\nWhen a conservatory in
+  England needs planning permission\, when it is exempt from Building Regu
+ lations\, and what to ask a builder.\n\nRead it on TradesStation 👇\n\n
+ #ConservatoryRulesEngland #TradesStation #ShmorAI\n\n━━ X post ━━
+ \nConservatory planning permission and Building Regulations: what applies
+  in England\n\nWhen a conservatory in England needs planning permission\,
+  when it is exempt from Building Regulations\, and what to ask a builder.
+ \n\nhttps://tradesstation.shmor.ai/blog/conservatory-planning-permission-
+ building-regulations/?utm_source=x&utm_medium=social&utm_campaign=autopos
+ t\n\n#ConservatoryRulesEngland #TradesStation
+URL:https://tradesstation.shmor.ai/blog/conservatory-planning-permission-b
+ uilding-regulations/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261211T120000Z
 DTEND:20261211T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: TravelDeals: Flight delay compensati
- on: what you can claim under UK and EU rules
+SUMMARY:📝 Facebook + X + LinkedIn: TravelDeals: ESTA for UK travellers:
+  how to apply for the USA
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Fri\, 11 Dec 2026\, 1
  2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
- dIn (Alex F Morgan)\nSite: TravelDeals (traveldeals.shmor.ai)\nArticle: F
- light delay compensation: what you can claim under UK and EU rules\nLink:
-  https://traveldeals.shmor.ai/blog/flight-delay-compensation-uk261-eu261/
- \nKeywords: flight delay compensation\, flight delay compensation uk\, uk
- 261 compensation\, eu261 compensation\, flight delayed 3 hours compensati
- on\, how to claim flight delay compensation\nHashtags:\n  Facebook: #Flig
- htDelayCompensation #Uk261Compensation #Eu261Compensation #TravelDeals #S
- hmorAI\n  X: #FlightDelayCompensation #TravelDeals\n  LinkedIn: #FlightDe
- layCompensation #Uk261Compensation #TravelDeals #ShmorAI\n\n━━ Facebo
- ok post ━━\nFlight delay compensation: what you can claim under UK an
- d EU rules\n\nHow much you could claim for a delayed flight under UK and 
- EU rules\, what airlines must provide\, and how to claim.\n\nRead it on T
- ravelDeals 👇\n\n#FlightDelayCompensation #Uk261Compensation #Eu261Comp
- ensation #TravelDeals #ShmorAI\n\n━━ X post ━━\nFlight delay comp
- ensation: what you can claim under UK and EU rules\n\nHow much you could 
- claim for a delayed flight under UK and EU rules\, what airlines must pro
- vide\, and how to claim.\n\nhttps://traveldeals.shmor.ai/blog/flight-dela
- y-compensation-uk261-eu261/?utm_source=x&utm_medium=social&utm_campaign=a
- utopost\n\n#FlightDelayCompensation #TravelDeals\n\n━━ LinkedIn post 
- ━━\nFlight delay compensation: what you can claim under UK and EU rul
- es\n\nHow much you could claim for a delayed flight under UK and EU rules
- \, what airlines must provide\, and how to claim.\n\nRead it on TravelDea
- ls: https://traveldeals.shmor.ai/blog/flight-delay-compensation-uk261-eu2
- 61/?utm_source=linkedin&utm_medium=social&utm_campaign=autopost\n\n#Fligh
- tDelayCompensation #Uk261Compensation #TravelDeals #ShmorAI
-URL:https://traveldeals.shmor.ai/blog/flight-delay-compensation-uk261-eu26
- 1/
+ dIn (Alex F Morgan)\nSite: TravelDeals (traveldeals.shmor.ai)\nArticle: E
+ STA for UK travellers: how to apply for the USA\nLink: https://traveldeal
+ s.shmor.ai/blog/esta-usa-uk-travellers-how-to-apply/\nKeywords: esta for 
+ uk citizens\, esta usa uk travellers\, how to apply for esta\, esta appli
+ cation official website\, esta selfie photo requirement\, do i need an es
+ ta for the usa\nHashtags:\n  Facebook: #Holiday #Vacation #TravelDeals #S
+ hmorAI\n  X: #Holiday #TravelDeals\n  LinkedIn: #Holiday #Vacation #Trave
+ lDeals #ShmorAI\n\n━━ Facebook post ━━\nESTA for UK travellers: h
+ ow to apply for the USA\n\nWho needs an ESTA for the USA\, how to apply o
+ n the official site\, the selfie rule and passport checks before you book
+ .\n\nRead it on TravelDeals 👇\n\n#Holiday #Vacation #TravelDeals #Shmo
+ rAI\n\n━━ X post ━━\nESTA for UK travellers: how to apply for the
+  USA\n\nWho needs an ESTA for the USA\, how to apply on the official site
+ \, the selfie rule and passport checks before you book.\n\nhttps://travel
+ deals.shmor.ai/blog/esta-usa-uk-travellers-how-to-apply/?utm_source=x&utm
+ _medium=social&utm_campaign=autopost\n\n#Holiday #TravelDeals\n\n━━ L
+ inkedIn post ━━\nESTA for UK travellers: how to apply for the USA\n\n
+ Who needs an ESTA for the USA\, how to apply on the official site\, the s
+ elfie rule and passport checks before you book.\n\nRead it on TravelDeals
+ : https://traveldeals.shmor.ai/blog/esta-usa-uk-travellers-how-to-apply/?
+ utm_source=linkedin&utm_medium=social&utm_campaign=autopost\n\n#Holiday #
+ Vacation #TravelDeals #ShmorAI
+URL:https://traveldeals.shmor.ai/blog/esta-usa-uk-travellers-how-to-apply/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261211T170000Z
 DTEND:20261211T171500Z
-SUMMARY:📝 Facebook + X: UK SEW: What to do with an old sewing machine: 
- repair\, sell\, donate or recycle
+SUMMARY:📝 Facebook + X: UK SEW: Sewing machine electrical safety: the c
+ hecks every UK sewer should make
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Fri\, 11 Dec 2026\, 1
  7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- UK SEW (uksew.shmor.ai)\nArticle: What to do with an old sewing machine: 
- repair\, sell\, donate or recycle\nLink: https://uksew.shmor.ai/blog/what
- -to-do-with-an-old-sewing-machine/\nKeywords: old sewing machine what to 
- do\, recycle sewing machine uk\, dispose of sewing machine\, donate sewin
- g machine uk\, broken sewing machine\, sell old sewing machine\nHashtags:
- \n  Facebook: #BrokenSewingMachine #UKSEW #ShmorAI\n  X: #BrokenSewingMac
- hine #UKSEW\n\n━━ Facebook post ━━\nWhat to do with an old sewing
-  machine: repair\, sell\, donate or recycle\n\nRepair\, sell\, donate or 
- recycle: the best routes for an old or broken sewing machine in the UK.\n
- \nRead it on UK SEW 👇\n\n#BrokenSewingMachine #UKSEW #ShmorAI\n\n━
- ━ X post ━━\nWhat to do with an old sewing machine: repair\, sell\,
-  donate or recycle\n\nRepair\, sell\, donate or recycle: the best routes 
- for an old or broken sewing machine in the UK.\n\nhttps://uksew.shmor.ai/
- blog/what-to-do-with-an-old-sewing-machine/?utm_source=x&utm_medium=socia
- l&utm_campaign=autopost\n\n#BrokenSewingMachine #UKSEW
-URL:https://uksew.shmor.ai/blog/what-to-do-with-an-old-sewing-machine/
+ UK SEW (uksew.shmor.ai)\nArticle: Sewing machine electrical safety: the c
+ hecks every UK sewer should make\nLink: https://uksew.shmor.ai/blog/sewin
+ g-machine-electrical-safety/\nKeywords: sewing machine electrical safety\
+ , sewing machine plug and fuse\, is my sewing machine safe\, sewing machi
+ ne burning smell\, sewing machine recall check\, rcd for sewing machine\n
+ Hashtags:\n  Facebook: #SewingMachine #Overlocker #UKSEW #ShmorAI\n  X: #
+ SewingMachine #UKSEW\n\n━━ Facebook post ━━\nSewing machine elect
+ rical safety: the checks every UK sewer should make\n\nPlug\, cord\, RCD 
+ and recall checks for electric sewing machines in UK homes\, and the warn
+ ing signs to act on.\n\nRead it on UK SEW 👇\n\n#SewingMachine #Overloc
+ ker #UKSEW #ShmorAI\n\n━━ X post ━━\nSewing machine electrical sa
+ fety: the checks every UK sewer should make\n\nPlug\, cord\, RCD and reca
+ ll checks for electric sewing machines in UK homes\, and the warning sign
+ s to act on.\n\nhttps://uksew.shmor.ai/blog/sewing-machine-electrical-saf
+ ety/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#SewingMachi
+ ne #UKSEW
+URL:https://uksew.shmor.ai/blog/sewing-machine-electrical-safety/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261212T080000Z
 DTEND:20261212T081500Z
-SUMMARY:📝 Facebook + X: ViralGadgets: Smart plugs: do they actually sav
- e energy\, or just add convenience?
+SUMMARY:📝 Facebook + X: ViralGadgets: Smart gadget gifts: a quick secur
+ ity checklist before you buy or unwrap
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sat\, 12 Dec 2026\, 0
  8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- ViralGadgets (viralgadgets.shmor.ai)\nArticle: Smart plugs: do they actua
- lly save energy\, or just add convenience?\nLink: https://viralgadgets.sh
- mor.ai/blog/smart-plugs-do-they-save-energy/\nKeywords: do smart plugs sa
- ve energy\, smart plug energy saving\, smart plug standby power\, smart p
- lug with energy monitor\, are smart plugs worth it\, smart plug payback\n
- Hashtags:\n  Facebook: #SmartPlugPayback #ViralGadgets #ShmorAI\n  X: #Sm
- artPlugPayback #ViralGadgets\n\n━━ Facebook post ━━\nSmart plugs:
-  do they actually save energy\, or just add convenience?\n\nWhat testing 
- says about standby costs\, payback and when a smart plug is worth buying.
- \n\nRead it on ViralGadgets 👇\n\n#SmartPlugPayback #ViralGadgets #Shmo
- rAI\n\n━━ X post ━━\nSmart plugs: do they actually save energy\, 
- or just add convenience?\n\nWhat testing says about standby costs\, payba
- ck and when a smart plug is worth buying.\n\nhttps://viralgadgets.shmor.a
- i/blog/smart-plugs-do-they-save-energy/?utm_source=x&utm_medium=social&ut
- m_campaign=autopost\n\n#SmartPlugPayback #ViralGadgets
-URL:https://viralgadgets.shmor.ai/blog/smart-plugs-do-they-save-energy/
+ ViralGadgets (viralgadgets.shmor.ai)\nArticle: Smart gadget gifts: a quic
+ k security checklist before you buy or unwrap\nLink: https://viralgadgets
+ .shmor.ai/blog/smart-gadget-gifts-security-checklist/\nKeywords: smart ga
+ dget gifts security\, are smart devices safe\, smart device security chec
+ klist\, psti act smart devices\, smart device support period\, change def
+ ault password smart device\nHashtags:\n  Facebook: #Gadget #AmazonFinds #
+ ViralGadgets #ShmorAI\n  X: #Gadget #ViralGadgets\n\n━━ Facebook post
+  ━━\nSmart gadget gifts: a quick security checklist before you buy or
+  unwrap\n\nWhat to check before buying a connected gadget\, and the setup
+  steps that matter most.\n\nRead it on ViralGadgets 👇\n\n#Gadget #Amaz
+ onFinds #ViralGadgets #ShmorAI\n\n━━ X post ━━\nSmart gadget gift
+ s: a quick security checklist before you buy or unwrap\n\nWhat to check b
+ efore buying a connected gadget\, and the setup steps that matter most.\n
+ \nhttps://viralgadgets.shmor.ai/blog/smart-gadget-gifts-security-checklis
+ t/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Gadget #Viral
+ Gadgets
+URL:https://viralgadgets.shmor.ai/blog/smart-gadget-gifts-security-checkli
+ st/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261212T120000Z
 DTEND:20261212T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: VoucherVault: Fake coupons and disco
- unt scams: how to spot them before you pay
+SUMMARY:📝 Facebook + X + LinkedIn: VoucherVault: Cyber Monday 2026: how
+  to use promo codes without wasting them
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sat\, 12 Dec 2026\, 1
  2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
  dIn (Alex F Morgan)\nSite: VoucherVault (vouchervault.shmor.ai)\nArticle:
-  Fake coupons and discount scams: how to spot them before you pay\nLink: 
- https://vouchervault.shmor.ai/blog/how-to-spot-fake-coupon-scams/\nKeywor
- ds: fake coupon scams\, fake discount code scam\, how to spot fake vouche
- r codes\, online shopping scams black friday\, fake sale website\, coupon
-  text message scam\nHashtags:\n  Facebook: #FakeCouponScams #FakeSaleWebs
- ite #VoucherVault #ShmorAI\n  X: #FakeCouponScams #VoucherVault\n  Linked
- In: #FakeCouponScams #FakeSaleWebsite #VoucherVault #ShmorAI\n\n━━ Fa
- cebook post ━━\nFake coupons and discount scams: how to spot them bef
- ore you pay\n\nWarning signs in ads and texts\, payment red flags and a s
- afe way to check any code.\n\nRead it on VoucherVault 👇\n\n#FakeCoupon
- Scams #FakeSaleWebsite #VoucherVault #ShmorAI\n\n━━ X post ━━\nFa
- ke coupons and discount scams: how to spot them before you pay\n\nWarning
-  signs in ads and texts\, payment red flags and a safe way to check any c
- ode.\n\nhttps://vouchervault.shmor.ai/blog/how-to-spot-fake-coupon-scams/
- ?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#FakeCouponScams
-  #VoucherVault\n\n━━ LinkedIn post ━━\nFake coupons and discount 
- scams: how to spot them before you pay\n\nWarning signs in ads and texts\
- , payment red flags and a safe way to check any code.\n\nRead it on Vouch
- erVault: https://vouchervault.shmor.ai/blog/how-to-spot-fake-coupon-scams
- /?utm_source=linkedin&utm_medium=social&utm_campaign=autopost\n\n#FakeCou
- ponScams #FakeSaleWebsite #VoucherVault #ShmorAI
-URL:https://vouchervault.shmor.ai/blog/how-to-spot-fake-coupon-scams/
+  Cyber Monday 2026: how to use promo codes without wasting them\nLink: ht
+ tps://vouchervault.shmor.ai/blog/cyber-monday-2026-promo-code-checklist/\
+ nKeywords: cyber monday 2026\, cyber monday promo codes\, cyber monday di
+ scount codes\, when is cyber monday 2026\, cyber monday vs black friday\,
+  how to use promo codes\nHashtags:\n  Facebook: #Voucher #DiscountCode #V
+ oucherVault #ShmorAI\n  X: #Voucher #VoucherVault\n  LinkedIn: #Voucher #
+ DiscountCode #VoucherVault #ShmorAI\n\n━━ Facebook post ━━\nCyber
+  Monday 2026: how to use promo codes without wasting them\n\nA short chec
+ klist for Cyber Monday: terms\, expiry\, stacking\, price checks and canc
+ ellation rights.\n\nRead it on VoucherVault 👇\n\n#Voucher #DiscountCod
+ e #VoucherVault #ShmorAI\n\n━━ X post ━━\nCyber Monday 2026: how 
+ to use promo codes without wasting them\n\nA short checklist for Cyber Mo
+ nday: terms\, expiry\, stacking\, price checks and cancellation rights.\n
+ \nhttps://vouchervault.shmor.ai/blog/cyber-monday-2026-promo-code-checkli
+ st/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Voucher #Vou
+ cherVault\n\n━━ LinkedIn post ━━\nCyber Monday 2026: how to use p
+ romo codes without wasting them\n\nA short checklist for Cyber Monday: te
+ rms\, expiry\, stacking\, price checks and cancellation rights.\n\nRead i
+ t on VoucherVault: https://vouchervault.shmor.ai/blog/cyber-monday-2026-p
+ romo-code-checklist/?utm_source=linkedin&utm_medium=social&utm_campaign=a
+ utopost\n\n#Voucher #DiscountCode #VoucherVault #ShmorAI
+URL:https://vouchervault.shmor.ai/blog/cyber-monday-2026-promo-code-checkl
+ ist/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261212T170000Z
 DTEND:20261212T171500Z
 SUMMARY:📝 Facebook + X: BestVPNs: VPN app permissions and privacy polic
@@ -2370,195 +2362,295 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261213T080000Z
 DTEND:20261213T081500Z
-SUMMARY:📝 Facebook + X: BuildLaw: Pay when paid clauses: what the Const
- ruction Act says
+SUMMARY:📝 Facebook + X: BuildLaw: Does the Construction Act apply to yo
+ ur job?
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sun\, 13 Dec 2026\, 0
  8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- BuildLaw (buildlaw.shmor.ai)\nArticle: Pay when paid clauses: what the Co
- nstruction Act says\nLink: https://buildlaw.shmor.ai/blog/pay-when-paid-c
- lauses-construction/\nKeywords: pay when paid clause\, pay when paid cons
- truction uk\, pay if paid clause\, section 113 construction act\, conditi
- onal payment provisions construction\, subcontractor waiting for payment 
- from client\nHashtags:\n  Facebook: #ConstructionLaw #BuildingLaw #BuildL
- aw #ShmorAI\n  X: #ConstructionLaw #BuildLaw\n\n━━ Facebook post ━
- ━\nPay when paid clauses: what the Construction Act says\n\nPay when pa
- id and pay if paid clauses: when they are ineffective\, the insolvency ex
- ception\, and what subcontractors can do.\n\nRead it on BuildLaw 👇\n\n
- #ConstructionLaw #BuildingLaw #BuildLaw #ShmorAI\n\n━━ X post ━━\
- nPay when paid clauses: what the Construction Act says\n\nPay when paid a
- nd pay if paid clauses: when they are ineffective\, the insolvency except
- ion\, and what subcontractors can do.\n\nhttps://buildlaw.shmor.ai/blog/p
- ay-when-paid-clauses-construction/?utm_source=x&utm_medium=social&utm_cam
- paign=autopost\n\n#ConstructionLaw #BuildLaw
-URL:https://buildlaw.shmor.ai/blog/pay-when-paid-clauses-construction/
+ BuildLaw (buildlaw.shmor.ai)\nArticle: Does the Construction Act apply to
+  your job?\nLink: https://buildlaw.shmor.ai/blog/does-the-construction-ac
+ t-apply-to-my-job/\nKeywords: does the construction act apply\, construct
+ ion act 1996 what is covered\, construction operations definition\, const
+ ruction contract definition uk\, residential occupier exemption construct
+ ion act\, hgcra section 105\nHashtags:\n  Facebook: #HgcraSection105 #Bui
+ ldLaw #ShmorAI\n  X: #HgcraSection105 #BuildLaw\n\n━━ Facebook post 
+ ━━\nDoes the Construction Act apply to your job?\n\nWhat counts as a 
+ construction contract\, what the Act excludes\, and why work for a homeow
+ ner living in the property is usually outside it.\n\nRead it on BuildLaw 
+ 👇\n\n#HgcraSection105 #BuildLaw #ShmorAI\n\n━━ X post ━━\nDoes
+  the Construction Act apply to your job?\n\nWhat counts as a construction
+  contract\, what the Act excludes\, and why work for a homeowner living i
+ n the property is usually outside it.\n\nhttps://buildlaw.shmor.ai/blog/d
+ oes-the-construction-act-apply-to-my-job/?utm_source=x&utm_medium=social&
+ utm_campaign=autopost\n\n#HgcraSection105 #BuildLaw
+URL:https://buildlaw.shmor.ai/blog/does-the-construction-act-apply-to-my-j
+ ob/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261213T120000Z
 DTEND:20261213T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: CareCompass: Medicare costs in 2027:
-  the Part B premium\, deductibles and what to check
+SUMMARY:📝 Facebook + X + LinkedIn: CareCompass: In-network vs out-of-ne
+ twork dentist: what you will actually pay
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sun\, 13 Dec 2026\, 1
  2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
- dIn (Alex F Morgan)\nSite: CareCompass (carecompass.shmor.ai)\nArticle: M
- edicare costs in 2027: the Part B premium\, deductibles and what to check
- \nLink: https://carecompass.shmor.ai/blog/medicare-costs-2027-part-b-prem
- ium/\nKeywords: medicare part b premium 2027\, medicare 2027 costs\, part
-  b deductible 2027\, medicare part a deductible 2027\, irmaa 2027\, medic
- are premium increase 2027\nHashtags:\n  Facebook: #Dentist #Dental #CareC
- ompass #ShmorAI\n  X: #Dentist #CareCompass\n  LinkedIn: #Dentist #Dental
-  #CareCompass #ShmorAI\n\n━━ Facebook post ━━\nMedicare costs in 
- 2027: the Part B premium\, deductibles and what to check\n\nThe 2027 Medi
- care Part A and B premiums\, deductibles and income-related amounts\, as 
- announced by CMS.\n\nRead it on CareCompass 👇\n\n#Dentist #Dental #Car
- eCompass #ShmorAI\n\n━━ X post ━━\nMedicare costs in 2027: the Pa
- rt B premium\, deductibles and what to check\n\nThe 2027 Medicare Part A 
- and B premiums\, deductibles and income-related amounts\, as announced by
-  CMS.\n\nhttps://carecompass.shmor.ai/blog/medicare-costs-2027-part-b-pre
- mium/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Dentist #C
- areCompass\n\n━━ LinkedIn post ━━\nMedicare costs in 2027: the Pa
- rt B premium\, deductibles and what to check\n\nThe 2027 Medicare Part A 
- and B premiums\, deductibles and income-related amounts\, as announced by
-  CMS.\n\nRead it on CareCompass: https://carecompass.shmor.ai/blog/medica
- re-costs-2027-part-b-premium/?utm_source=linkedin&utm_medium=social&utm_c
- ampaign=autopost\n\n#Dentist #Dental #CareCompass #ShmorAI
-URL:https://carecompass.shmor.ai/blog/medicare-costs-2027-part-b-premium/
+ dIn (Alex F Morgan)\nSite: CareCompass (carecompass.shmor.ai)\nArticle: I
+ n-network vs out-of-network dentist: what you will actually pay\nLink: ht
+ tps://carecompass.shmor.ai/blog/in-network-vs-out-of-network-dentist/\nKe
+ ywords: in network vs out of network dentist\, out of network dentist cos
+ t\, does dental insurance cover out of network\, dental balance billing\,
+  ppo vs epo dental\, find dentist that accepts my insurance\nHashtags:\n 
+  Facebook: #DentalBalanceBilling #CareCompass #ShmorAI\n  X: #DentalBalan
+ ceBilling #CareCompass\n  LinkedIn: #DentalBalanceBilling #CareCompass #S
+ hmorAI\n\n━━ Facebook post ━━\nIn-network vs out-of-network denti
+ st: what you will actually pay\n\nHow network status changes your dental 
+ bill\, and how to check before you book.\n\nRead it on CareCompass 👇\n
+ \n#DentalBalanceBilling #CareCompass #ShmorAI\n\n━━ X post ━━\nIn
+ -network vs out-of-network dentist: what you will actually pay\n\nHow net
+ work status changes your dental bill\, and how to check before you book.\
+ n\nhttps://carecompass.shmor.ai/blog/in-network-vs-out-of-network-dentist
+ /?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#DentalBalanceB
+ illing #CareCompass\n\n━━ LinkedIn post ━━\nIn-network vs out-of-
+ network dentist: what you will actually pay\n\nHow network status changes
+  your dental bill\, and how to check before you book.\n\nRead it on CareC
+ ompass: https://carecompass.shmor.ai/blog/in-network-vs-out-of-network-de
+ ntist/?utm_source=linkedin&utm_medium=social&utm_campaign=autopost\n\n#De
+ ntalBalanceBilling #CareCompass #ShmorAI
+URL:https://carecompass.shmor.ai/blog/in-network-vs-out-of-network-dentist
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261213T170000Z
 DTEND:20261213T171500Z
-SUMMARY:📝 Facebook + X: CarHireDeals: Austria's digital vignette for 20
- 27: what hire car drivers need to know
+SUMMARY:📝 Facebook + X: CarHireDeals: Hiring a car in the USA with a UK
+  licence: what you need
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sun\, 13 Dec 2026\, 1
  7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- CarHireDeals (carhiredeals.shmor.ai)\nArticle: Austria's digital vignette
-  for 2027: what hire car drivers need to know\nLink: https://carhiredeals
- .shmor.ai/blog/austria-digital-vignette-2027-hire-car/\nKeywords: austria
-  vignette 2027\, austria digital vignette\, austria motorway vignette hir
- e car\, do i need a vignette in austria\, austria vignette rental car\, a
- ustria toll sticker abolished\nHashtags:\n  Facebook: #AustriaDigitalVign
- ette #CarHireDeals #ShmorAI\n  X: #AustriaDigitalVignette #CarHireDeals\n
- \n━━ Facebook post ━━\nAustria's digital vignette for 2027: what 
- hire car drivers need to know\n\nAustria's vignette goes digital-only for
-  2027: what to check on a hire car\, prices\, how to buy and the fines.\n
- \nRead it on CarHireDeals 👇\n\n#AustriaDigitalVignette #CarHireDeals #
- ShmorAI\n\n━━ X post ━━\nAustria's digital vignette for 2027: wha
- t hire car drivers need to know\n\nAustria's vignette goes digital-only f
- or 2027: what to check on a hire car\, prices\, how to buy and the fines.
- \n\nhttps://carhiredeals.shmor.ai/blog/austria-digital-vignette-2027-hire
- -car/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#AustriaDig
- italVignette #CarHireDeals
-URL:https://carhiredeals.shmor.ai/blog/austria-digital-vignette-2027-hire-
- car/
+ CarHireDeals (carhiredeals.shmor.ai)\nArticle: Hiring a car in the USA wi
+ th a UK licence: what you need\nLink: https://carhiredeals.shmor.ai/blog/
+ hire-car-usa-uk-licence-idp-what-you-need/\nKeywords: hire a car in usa w
+ ith uk licence\, do i need an idp in usa\, international driving permit u
+ sa uk\, car hire usa uk driver\, driving in america with uk licence\, 194
+ 9 idp usa\nHashtags:\n  Facebook: #CarHire #CarRental #CarHireDeals #Shmo
+ rAI\n  X: #CarHire #CarHireDeals\n\n━━ Facebook post ━━\nHiring a
+  car in the USA with a UK licence: what you need\n\nUK licence\, 1949 IDP
+  and hire company rules for collecting a car in the USA\, based on GOV.UK
+  advice.\n\nRead it on CarHireDeals 👇\n\n#CarHire #CarRental #CarHireD
+ eals #ShmorAI\n\n━━ X post ━━\nHiring a car in the USA with a UK 
+ licence: what you need\n\nUK licence\, 1949 IDP and hire company rules fo
+ r collecting a car in the USA\, based on GOV.UK advice.\n\nhttps://carhir
+ edeals.shmor.ai/blog/hire-car-usa-uk-licence-idp-what-you-need/?utm_sourc
+ e=x&utm_medium=social&utm_campaign=autopost\n\n#CarHire #CarHireDeals
+URL:https://carhiredeals.shmor.ai/blog/hire-car-usa-uk-licence-idp-what-yo
+ u-need/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214080000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261214T080000Z
 DTEND:20261214T081500Z
-SUMMARY:📝 Facebook + X: CruiseDeals: Juneau's cruise passenger limit: w
- hat it means for your Alaska cruise
+SUMMARY:📝 Facebook + X: CruiseDeals: Norovirus on cruise ships: how to 
+ stay well on board
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Mon\, 14 Dec 2026\, 0
  8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- CruiseDeals (cruisedeals.shmor.ai)\nArticle: Juneau's cruise passenger li
- mit: what it means for your Alaska cruise\nLink: https://cruisedeals.shmo
- r.ai/blog/juneau-cruise-passenger-limit-alaska-cruises/\nKeywords: juneau
-  cruise passenger limit\, juneau cruise ship limit\, alaska cruise passen
- ger cap\, juneau cruise ship cap 16\,000\, alaska cruise overtourism\, ju
- neau saturday cruise limit\nHashtags:\n  Facebook: #AlaskaCruiseOvertouri
- sm #CruiseDeals #ShmorAI\n  X: #AlaskaCruiseOvertourism #CruiseDeals\n\n
- ━━ Facebook post ━━\nJuneau's cruise passenger limit: what it mea
- ns for your Alaska cruise\n\nJuneau's agreed daily cruise limits\, what t
- hey cover\, and how to plan an Alaska cruise around busy port days.\n\nRe
- ad it on CruiseDeals 👇\n\n#AlaskaCruiseOvertourism #CruiseDeals #Shmor
- AI\n\n━━ X post ━━\nJuneau's cruise passenger limit: what it mean
- s for your Alaska cruise\n\nJuneau's agreed daily cruise limits\, what th
- ey cover\, and how to plan an Alaska cruise around busy port days.\n\nhtt
- ps://cruisedeals.shmor.ai/blog/juneau-cruise-passenger-limit-alaska-cruis
- es/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#AlaskaCruise
- Overtourism #CruiseDeals
-URL:https://cruisedeals.shmor.ai/blog/juneau-cruise-passenger-limit-alaska
- -cruises/
+ CruiseDeals (cruisedeals.shmor.ai)\nArticle: Norovirus on cruise ships: h
+ ow to stay well on board\nLink: https://cruisedeals.shmor.ai/blog/norovir
+ us-on-cruise-ships-how-to-stay-well/\nKeywords: norovirus on cruise ships
+ \, cruise ship norovirus\, how to avoid norovirus on a cruise\, cruise sh
+ ip stomach bug\, cruise sickness vomiting\, cdc cruise ship illness\nHash
+ tags:\n  Facebook: #CruiseShipNorovirus #CruiseSicknessVomiting #CruiseDe
+ als #ShmorAI\n  X: #CruiseShipNorovirus #CruiseDeals\n\n━━ Facebook p
+ ost ━━\nNorovirus on cruise ships: how to stay well on board\n\nWhat 
+ the CDC says about stomach bugs at sea: how they spread\, simple habits t
+ hat help and what to do if you are ill.\n\nRead it on CruiseDeals 👇\n\
+ n#CruiseShipNorovirus #CruiseSicknessVomiting #CruiseDeals #ShmorAI\n\n
+ ━━ X post ━━\nNorovirus on cruise ships: how to stay well on boar
+ d\n\nWhat the CDC says about stomach bugs at sea: how they spread\, simpl
+ e habits that help and what to do if you are ill.\n\nhttps://cruisedeals.
+ shmor.ai/blog/norovirus-on-cruise-ships-how-to-stay-well/?utm_source=x&ut
+ m_medium=social&utm_campaign=autopost\n\n#CruiseShipNorovirus #CruiseDeal
+ s
+URL:https://cruisedeals.shmor.ai/blog/norovirus-on-cruise-ships-how-to-sta
+ y-well/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214120000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261214T120000Z
 DTEND:20261214T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: DevisArtisans: Détecteur de fumée
-  : qui doit l’installer\, qui doit l’entretenir ?
+SUMMARY:📝 Facebook + X + LinkedIn: DevisArtisans: Poêle à bois ou che
+ minée : les règles à connaître avant d’allumer cet hiver
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Mon\, 14 Dec 2026\, 1
  2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
  dIn (Alex F Morgan)\nSite: DevisArtisans (devisartisans.shmor.ai)\nArticl
- e: Détecteur de fumée : qui doit l’installer\, qui doit l’entreten
- ir ?\nLink: https://devisartisans.shmor.ai/blog/detecteur-de-fumee-qui-i
- nstalle-qui-entretient/\nKeywords: détecteur de fumée obligatoire\, daa
- f obligatoire\, détecteur de fumée locataire ou propriétaire\, qui ins
- talle le détecteur de fumée\, qui change la pile du détecteur de fumé
- e\, norme nf en 14604\nHashtags:\n  Facebook: #DaafObligatoire #DevisArti
- sans #ShmorAI\n  X: #DaafObligatoire #DevisArtisans\n  LinkedIn: #DaafObl
- igatoire #DevisArtisans #ShmorAI\n\n━━ Facebook post ━━\nDétecte
- ur de fumée : qui doit l’installer\, qui doit l’entretenir ?\n\nPr
- opriétaire ou locataire : qui pose\, qui entretient\, et ce que dit l
- ’assurance.\n\nÀ lire sur DevisArtisans 👇\n\n#DaafObligatoire #Devi
- sArtisans #ShmorAI\n\n━━ X post ━━\nDétecteur de fumée : qui d
- oit l’installer\, qui doit l’entretenir ?\n\nPropriétaire ou locata
- ire : qui pose\, qui entretient\, et ce que dit l’assurance.\n\nhttps:
- //devisartisans.shmor.ai/blog/detecteur-de-fumee-qui-installe-qui-entreti
- ent/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#DaafObligat
- oire #DevisArtisans\n\n━━ LinkedIn post ━━\nDétecteur de fumée
-  : qui doit l’installer\, qui doit l’entretenir ?\n\nPropriétaire 
- ou locataire : qui pose\, qui entretient\, et ce que dit l’assurance.\
- n\nÀ lire sur DevisArtisans: https://devisartisans.shmor.ai/blog/detecte
- ur-de-fumee-qui-installe-qui-entretient/?utm_source=linkedin&utm_medium=s
- ocial&utm_campaign=autopost\n\n#DaafObligatoire #DevisArtisans #ShmorAI
-URL:https://devisartisans.shmor.ai/blog/detecteur-de-fumee-qui-installe-qu
- i-entretient/
+ e: Poêle à bois ou cheminée : les règles à connaître avant d’all
+ umer cet hiver\nLink: https://devisartisans.shmor.ai/blog/poele-a-bois-ch
+ eminee-regles-a-connaitre/\nKeywords: poêle à bois règles\, cheminée 
+ foyer ouvert interdit\, cheminée en copropriété\, poêle à bois copro
+ priété autorisation\, foyer ouvert interdit paris\, remplacer cheminée
+  par poêle\nHashtags:\n  Facebook: #CheminéeEnCopropriété #DevisArtis
+ ans #ShmorAI\n  X: #CheminéeEnCopropriété #DevisArtisans\n  LinkedIn: 
+ #CheminéeEnCopropriété #DevisArtisans #ShmorAI\n\n━━ Facebook post
+  ━━\nPoêle à bois ou cheminée : les règles à connaître avant d
+ ’allumer cet hiver\n\nCopropriété\, foyer ouvert\, ramonage\, aides 
+ : ce qu’il faut vérifier avant d’allumer.\n\nÀ lire sur DevisArtisa
+ ns 👇\n\n#CheminéeEnCopropriété #DevisArtisans #ShmorAI\n\n━━ X 
+ post ━━\nPoêle à bois ou cheminée : les règles à connaître ava
+ nt d’allumer cet hiver\n\nCopropriété\, foyer ouvert\, ramonage\, aid
+ es : ce qu’il faut vérifier avant d’allumer.\n\nhttps://devisartisa
+ ns.shmor.ai/blog/poele-a-bois-cheminee-regles-a-connaitre/?utm_source=x&u
+ tm_medium=social&utm_campaign=autopost\n\n#CheminéeEnCopropriété #Devi
+ sArtisans\n\n━━ LinkedIn post ━━\nPoêle à bois ou cheminée : 
+ les règles à connaître avant d’allumer cet hiver\n\nCopropriété\, 
+ foyer ouvert\, ramonage\, aides : ce qu’il faut vérifier avant d’al
+ lumer.\n\nÀ lire sur DevisArtisans: https://devisartisans.shmor.ai/blog/
+ poele-a-bois-cheminee-regles-a-connaitre/?utm_source=linkedin&utm_medium=
+ social&utm_campaign=autopost\n\n#CheminéeEnCopropriété #DevisArtisans 
+ #ShmorAI
+URL:https://devisartisans.shmor.ai/blog/poele-a-bois-cheminee-regles-a-con
+ naitre/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214170000000@shmor.ai
-DTSTAMP:20261130T193803Z
+DTSTAMP:20261202T031952Z
 DTSTART:20261214T170000Z
 DTEND:20261214T171500Z
-SUMMARY:📝 Facebook + X: DomCom Insure: Frozen and burst pipes: what hom
- e insurance usually covers and what to do first
+SUMMARY:📝 Facebook + X: DomCom Insure: Alternative accommodation cover:
+  what happens if you cannot live in your home
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Mon\, 14 Dec 2026\, 1
  7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- DomCom Insure (domcominsure.shmor.ai)\nArticle: Frozen and burst pipes: w
- hat home insurance usually covers and what to do first\nLink: https://dom
- cominsure.shmor.ai/blog/frozen-and-burst-pipes-home-insurance/\nKeywords:
-  burst pipe home insurance\, frozen pipes insurance claim\, escape of wat
- er claim\, does home insurance cover burst pipes\, frozen pipe damage cov
- er\, burst pipe what to do\nHashtags:\n  Facebook: #Insurance #DomComInsu
- re #ShmorAI\n  X: #Insurance #DomComInsure\n\n━━ Facebook post ━━
- \nFrozen and burst pipes: what home insurance usually covers and what to 
- do first\n\nWhat to do when a pipe freezes or bursts\, and how home insur
- ance normally responds.\n\nRead it on DomCom Insure 👇\n\n#Insurance #D
- omComInsure #ShmorAI\n\n━━ X post ━━\nFrozen and burst pipes: wha
- t home insurance usually covers and what to do first\n\nWhat to do when a
-  pipe freezes or bursts\, and how home insurance normally responds.\n\nht
- tps://domcominsure.shmor.ai/blog/frozen-and-burst-pipes-home-insurance/?u
- tm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Insurance #DomCom
- Insure
-URL:https://domcominsure.shmor.ai/blog/frozen-and-burst-pipes-home-insuran
- ce/
+ DomCom Insure (domcominsure.shmor.ai)\nArticle: Alternative accommodation
+  cover: what happens if you cannot live in your home\nLink: https://domco
+ minsure.shmor.ai/blog/alternative-accommodation-cover-explained/\nKeyword
+ s: alternative accommodation cover\, alternative accommodation home insur
+ ance\, loss of use home insurance\, additional living expenses\, home ins
+ urance hotel cost after fire\, house flooded where to stay insurance\nHas
+ htags:\n  Facebook: #AdditionalLivingExpenses #DomComInsure #ShmorAI\n  X
+ : #AdditionalLivingExpenses #DomComInsure\n\n━━ Facebook post ━━\
+ nAlternative accommodation cover: what happens if you cannot live in your
+  home\n\nWhat home insurance pays for temporary housing after fire\, floo
+ d or storm damage.\n\nRead it on DomCom Insure 👇\n\n#AdditionalLivingE
+ xpenses #DomComInsure #ShmorAI\n\n━━ X post ━━\nAlternative accom
+ modation cover: what happens if you cannot live in your home\n\nWhat home
+  insurance pays for temporary housing after fire\, flood or storm damage.
+ \n\nhttps://domcominsure.shmor.ai/blog/alternative-accommodation-cover-ex
+ plained/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Additio
+ nalLivingExpenses #DomComInsure
+URL:https://domcominsure.shmor.ai/blog/alternative-accommodation-cover-exp
+ lained/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261215080000000@shmor.ai
+DTSTAMP:20261202T031952Z
+DTSTART:20261215T080000Z
+DTEND:20261215T081500Z
+SUMMARY:📝 Facebook + X: EnergySavers: How to complain to your energy su
+ pplier\, step by step
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Tue\, 15 Dec 2026\, 0
+ 8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
+ EnergySavers (energysavers.shmor.ai)\nArticle: How to complain to your en
+ ergy supplier\, step by step\nLink: https://energysavers.shmor.ai/blog/ho
+ w-to-complain-energy-supplier/\nKeywords: how to complain to energy suppl
+ ier\, energy supplier complaint uk\, energy ombudsman\, energy complaint 
+ 8 weeks\, deadlock letter energy\, wrong energy bill complaint\nHashtags:
+ \n  Facebook: #EnergyOmbudsman #DeadlockLetterEnergy #EnergySavers #Shmor
+ AI\n  X: #EnergyOmbudsman #EnergySavers\n\n━━ Facebook post ━━\nH
+ ow to complain to your energy supplier\, step by step\n\nThe 8-week rule\
+ , deadlock letters and when the free Energy Ombudsman can step in.\n\nRea
+ d it on EnergySavers 👇\n\n#EnergyOmbudsman #DeadlockLetterEnergy #Ener
+ gySavers #ShmorAI\n\n━━ X post ━━\nHow to complain to your energy
+  supplier\, step by step\n\nThe 8-week rule\, deadlock letters and when t
+ he free Energy Ombudsman can step in.\n\nhttps://energysavers.shmor.ai/bl
+ og/how-to-complain-energy-supplier/?utm_source=x&utm_medium=social&utm_ca
+ mpaign=autopost\n\n#EnergyOmbudsman #EnergySavers
+URL:https://energysavers.shmor.ai/blog/how-to-complain-energy-supplier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261215120000000@shmor.ai
+DTSTAMP:20261202T031952Z
+DTSTART:20261215T120000Z
+DTEND:20261215T121500Z
+SUMMARY:📝 Facebook + X + LinkedIn: FullBars: Black Friday SIM-only and 
+ broadband deals: what to check before you sign
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Tue\, 15 Dec 2026\, 1
+ 2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
+ dIn (Alex F Morgan)\nSite: FullBars (fullbars.shmor.ai)\nArticle: Black F
+ riday SIM-only and broadband deals: what to check before you sign\nLink: 
+ https://fullbars.shmor.ai/blog/black-friday-sim-only-broadband-deals-chec
+ klist/\nKeywords: black friday sim only deals\, black friday broadband de
+ als\, cyber monday sim deals\, black friday broadband uk\, what to check 
+ before signing broadband contract\, sim only contract length\nHashtags:\n
+   Facebook: #Broadband #FullFibre #FullBars #ShmorAI\n  X: #Broadband #Fu
+ llBars\n  LinkedIn: #Broadband #FullFibre #FullBars #ShmorAI\n\n━━ Fa
+ cebook post ━━\nBlack Friday SIM-only and broadband deals: what to ch
+ eck before you sign\n\nContract length\, price rises\, speeds and switchi
+ ng rights to check before you take a Black Friday deal.\n\nRead it on Ful
+ lBars 👇\n\n#Broadband #FullFibre #FullBars #ShmorAI\n\n━━ X post 
+ ━━\nBlack Friday SIM-only and broadband deals: what to check before y
+ ou sign\n\nContract length\, price rises\, speeds and switching rights to
+  check before you take a Black Friday deal.\n\nhttps://fullbars.shmor.ai/
+ blog/black-friday-sim-only-broadband-deals-checklist/?utm_source=x&utm_me
+ dium=social&utm_campaign=autopost\n\n#Broadband #FullBars\n\n━━ Linke
+ dIn post ━━\nBlack Friday SIM-only and broadband deals: what to check
+  before you sign\n\nContract length\, price rises\, speeds and switching 
+ rights to check before you take a Black Friday deal.\n\nRead it on FullBa
+ rs: https://fullbars.shmor.ai/blog/black-friday-sim-only-broadband-deals-
+ checklist/?utm_source=linkedin&utm_medium=social&utm_campaign=autopost\n\
+ n#Broadband #FullFibre #FullBars #ShmorAI
+URL:https://fullbars.shmor.ai/blog/black-friday-sim-only-broadband-deals-c
+ hecklist/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261215170000000@shmor.ai
+DTSTAMP:20261202T031952Z
+DTSTART:20261215T170000Z
+DTEND:20261215T171500Z
+SUMMARY:📝 Facebook + X: HandwerkerFinder: Winterdienst: Wer Schnee räu
+ men und streuen muss und wann sich eine Firma lohnt
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Tue\, 15 Dec 2026\, 1
+ 7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
+ HandwerkerFinder (handwerkerfinder.shmor.ai)\nArticle: Winterdienst: Wer 
+ Schnee räumen und streuen muss und wann sich eine Firma lohnt\nLink: htt
+ ps://handwerkerfinder.shmor.ai/blog/winterdienst-raeumpflicht-streupflich
+ t/\nKeywords: winterdienst pflicht\, räumpflicht streupflicht\, wer muss
+  schnee räumen mieter\, winterdienst mietvertrag\, streupflicht eigentü
+ mer\, winterdienst beauftragen\nHashtags:\n  Facebook: #WinterdienstPflic
+ ht #RäumpflichtStreupflicht #WinterdienstMietvertrag #HandwerkerFinder #
+ ShmorAI\n  X: #WinterdienstPflicht #HandwerkerFinder\n\n━━ Facebook p
+ ost ━━\nWinterdienst: Wer Schnee räumen und streuen muss und wann si
+ ch eine Firma lohnt\n\nWer räumen muss\, was im Mietvertrag stehen muss 
+ und worauf Sie bei einer Firma achten.\n\nJetzt lesen auf HandwerkerFinde
+ r 👇\n\n#WinterdienstPflicht #RäumpflichtStreupflicht #WinterdienstMie
+ tvertrag #HandwerkerFinder #ShmorAI\n\n━━ X post ━━\nWinterdienst
+ : Wer Schnee räumen und streuen muss und wann sich eine Firma lohnt\n\nW
+ er räumen muss\, was im Mietvertrag stehen muss und worauf Sie bei einer
+  Firma achten.\n\nhttps://handwerkerfinder.shmor.ai/blog/winterdienst-rae
+ umpflicht-streupflicht/?utm_source=x&utm_medium=social&utm_campaign=autop
+ ost\n\n#WinterdienstPflicht #HandwerkerFinder
+URL:https://handwerkerfinder.shmor.ai/blog/winterdienst-raeumpflicht-streu
+ pflicht/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
