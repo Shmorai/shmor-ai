@@ -128,6 +128,40 @@
       "network": "cj",
       "url": "https://www.tkqlhce.com/click-101926879-17267163",
       "blurb": "Unique and novelty gifts from Abracadabra NYC."
+    },
+    "rk815-home": {
+      "merchant": "Sharper Image®",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=fvkT6ICx174&offerid=1429613.10000931&subid=0&type=4&LSNSUBSITE=LSNSUBSITE",
+      "blurb": "Home electronics, air purifiers and other lifestyle gadgets (US store)."
+    },
+    "rk815-b-728": {
+      "merchant": "Sharper Image®",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=fvkT6ICx174&offerid=1429613.10000931&subid=0&type=4&LSNSUBSITE=LSNSUBSITE",
+      "banner": {
+        "src": "/assets/img/partners/rk815-b-728.jpg",
+        "width": 728,
+        "height": 90,
+        "alt": "Sharper Image"
+      }
+    },
+    "rk815-b-300": {
+      "merchant": "Sharper Image®",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=fvkT6ICx174&offerid=1429613.10000928&subid=0&type=4&LSNSUBSITE=LSNSUBSITE",
+      "banner": {
+        "src": "/assets/img/partners/rk815-b-300.jpg",
+        "width": 300,
+        "height": 250,
+        "alt": "Sharper Image"
+      }
+    },
+    "rk54014-home": {
+      "merchant": "Taobao",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=fvkT6ICx174&offerid=2095036.18&type=3&subid=0",
+      "blurb": "Taobao, China’s giant marketplace, for international shoppers: clothing, home and electronics. Expect long delivery times and check each seller."
     }
   },
   "seo": {
