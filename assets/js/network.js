@@ -2853,6 +2853,85 @@ Object.assign(AFFILIATE_LINKS, {
     "blurb": "AliExpress new US users: $12 off $80 with code 12NEWUSOFF.",
     "sector": "vouchervault"
   },
+  "rk38733-home": {
+    "merchant": "Sam's Club",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189288&type=3&subid=0",
+    "sector": "vouchervault"
+  },
+  "rk38733-benefits": {
+    "merchant": "Sam's Club",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189312&type=3&subid=0",
+    "sector": "vouchervault"
+  },
+  "rk38733-club": {
+    "merchant": "Sam's Club",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189463&type=3&subid=0",
+    "expires": "2027-01-31",
+    "then": "rk38733-home",
+    "sector": "vouchervault"
+  },
+  "rk38733-plus": {
+    "merchant": "Sam's Club",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189464&type=3&subid=0",
+    "expires": "2027-01-31",
+    "then": "rk38733-home",
+    "sector": "vouchervault"
+  },
+  "rk38733-isb": {
+    "merchant": "Sam's Club",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189532&type=3&subid=0",
+    "expires": "2026-12-29",
+    "then": "rk38733-home",
+    "sector": "vouchervault"
+  },
+  "rk38733-b-wide": {
+    "merchant": "Sam's Club",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.2573&subid=0&type=4",
+    "banner": {
+      "src": "/assets/img/partners/rk38733-b-wide.png",
+      "width": 908,
+      "height": 153,
+      "alt": "Sam's Club"
+    },
+    "sector": "vouchervault"
+  },
+  "rk38733-b-sq": {
+    "merchant": "Sam's Club",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.2575&subid=0&type=4",
+    "banner": {
+      "src": "/assets/img/partners/rk38733-b-sq.png",
+      "width": 596,
+      "height": 604,
+      "alt": "Sam's Club"
+    },
+    "sector": "vouchervault"
+  },
+  "rk45460-home": {
+    "merchant": "Oxygen Clothing",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=1068147.6&type=3&subid=0",
+    "sector": "vouchervault"
+  },
+  "rk45460-aff15": {
+    "merchant": "Oxygen Clothing",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=1068147.3&type=3&subid=0",
+    "sector": "vouchervault"
+  },
+  "rk54014-vv": {
+    "merchant": "Taobao",
+    "network": "rakuten",
+    "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2095036.18&type=3&subid=0",
+    "expires": "2026-12-16",
+    "sector": "vouchervault"
+  },
   "rk53552-home": {
     "merchant": "Anker SOLIX",
     "network": "rakuten",
