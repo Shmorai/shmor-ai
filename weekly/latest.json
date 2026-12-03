@@ -1,6 +1,6 @@
 {
   "issue": "2026-W49",
-  "generated": "2026-12-02T06:43:37.367Z",
+  "generated": "2026-12-03T06:42:38.318Z",
   "subject": "The Shmor Weekly: Child car seats in a hire car: UK rules and tips",
   "preheader": "This week: CarHireDeals, CruiseDeals, HotelHero and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
@@ -39,6 +39,17 @@
       "imageAlt": "Bedside lamp beside a white hotel pillow"
     },
     {
+      "site": "PetSavings",
+      "siteId": "petsavings",
+      "accent": "#12263F",
+      "date": "2026-12-02",
+      "title": "Feeding raw dog food: the hygiene and safety basics every owner should know",
+      "blurb": "What FDA testing found in raw pet food, plus the hand-washing, storage and vet checks to follow if you feed it.",
+      "url": "https://petsavings.shmor.ai/blog/feeding-raw-dog-food-safely/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1714068691210-073dc52c6c1d?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "A brown and white dog eating from a food bowl"
+    },
+    {
       "site": "TravelDeals",
       "siteId": "traveldeals",
       "accent": "#0A6CD6",
@@ -48,6 +59,17 @@
       "url": "https://traveldeals.shmor.ai/blog/fcdo-travel-advice-check-before-you-book/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1558413203-528a11565bf4?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Traveller pulling a suitcase on the way to a trip"
+    },
+    {
+      "site": "VoucherVault",
+      "siteId": "vouchervault",
+      "accent": "#E5136F",
+      "date": "2026-12-02",
+      "title": "Buy now, pay later and promo codes: what to check before you split a payment",
+      "blurb": "What the FCA and CFPB say about BNPL, late fees and refunds, plus a checkout checklist for using it with promo codes.",
+      "url": "https://vouchervault.shmor.ai/blog/buy-now-pay-later-promo-codes-what-to-know/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Wrapped gift boxes"
     },
     {
       "site": "BuildLaw",
@@ -70,28 +92,6 @@
       "url": "https://happydaysout.shmor.ai/blog/first-day-hikes-new-year-family-walk/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1756982477676-420df08af67c?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "A family walking together on a grassy hill"
-    },
-    {
-      "site": "LocalPlumbers",
-      "siteId": "localplumbers",
-      "accent": "#C35F25",
-      "date": "2026-12-01",
-      "title": "Boiler pressure low: what the gauge should read and what to do next",
-      "blurb": "What normal boiler pressure looks like, how to repressurise safely, and when low pressure needs a Gas Safe engineer.",
-      "url": "https://localplumbers.shmor.ai/blog/boiler-pressure-low-what-to-do/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Black and grey metal heating pipes"
-    },
-    {
-      "site": "OnBusLaw",
-      "siteId": "onbuslaw",
-      "accent": "#0F1E3A",
-      "date": "2026-12-01",
-      "title": "Your online order never arrived: what the law says in the UK, US and EU",
-      "blurb": "Delivery deadlines and refund rights when an online order does not arrive, in the UK, US and EU, plus the steps to take.",
-      "url": "https://onbuslaw.shmor.ai/blog/online-order-never-arrived/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1449247666642-264389f5f5b1?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Person holding a cardboard parcel box on a table"
     }
   ],
   "cta": {
