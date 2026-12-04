@@ -1,10 +1,65 @@
 {
   "issue": "2026-W49",
-  "generated": "2026-12-03T06:42:38.318Z",
-  "subject": "The Shmor Weekly: Child car seats in a hire car: UK rules and tips",
-  "preheader": "This week: CarHireDeals, CruiseDeals, HotelHero and more, all in one place.",
+  "generated": "2026-12-04T06:42:56.507Z",
+  "subject": "The Shmor Weekly: Radiator cold at the top? How to bleed a radiator and when it is not air",
+  "preheader": "This week: LocalPlumbers, ProFinders, TradesStation and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
+    {
+      "site": "LocalPlumbers",
+      "siteId": "localplumbers",
+      "accent": "#C35F25",
+      "date": "2026-12-03",
+      "title": "Radiator cold at the top? How to bleed a radiator and when it is not air",
+      "blurb": "Cold at the top usually means trapped air. How to bleed a radiator, top up boiler pressure and spot sludge or leaks.",
+      "url": "https://localplumbers.shmor.ai/blog/radiators-cold-at-top-how-to-bleed/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Black and grey metal heating pipes"
+    },
+    {
+      "site": "ProFinders",
+      "siteId": "profinders",
+      "accent": "#0F9B77",
+      "date": "2026-12-03",
+      "title": "HR consultant or employment lawyer: which does your business need?",
+      "blurb": "HR consultant or employment lawyer? When each fits, what Acas offers for free, and the new six-month tribunal limit.",
+      "url": "https://profinders.shmor.ai/blog/hr-consultant-or-employment-lawyer/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "HR consultant meeting a candidate at an office desk"
+    },
+    {
+      "site": "TradesStation",
+      "siteId": "tradesstation",
+      "accent": "#FFB300",
+      "date": "2026-12-03",
+      "title": "How to compare builders' quotes: what to check before you choose",
+      "blurb": "Get three written quotes, line them up like for like, and check scope, payments and registration before you pick a builder.",
+      "url": "https://tradesstation.shmor.ai/blog/compare-builders-quotes-what-to-check/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1587582423116-ec07293f0395?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Builder in a hard hat working on a timber house frame"
+    },
+    {
+      "site": "UK SEW",
+      "siteId": "uksew",
+      "accent": "#14213D",
+      "date": "2026-12-03",
+      "title": "How to wash a wool jumper or hand-knit without shrinking it",
+      "blurb": "Lukewarm water, a wool wash, no wringing and flat drying: how to wash wool jumpers and hand-knits without shrinking them.",
+      "url": "https://uksew.shmor.ai/blog/how-to-wash-wool-jumpers-hand-knits/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1585499583264-491df5142e83?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Blue, white and yellow knitted socks"
+    },
+    {
+      "site": "CareCompass",
+      "siteId": "carecompass",
+      "accent": "#13213F",
+      "date": "2026-12-02",
+      "title": "Medicare Advantage Open Enrollment Period: your January to March second chance",
+      "blurb": "If you have a Medicare Advantage plan you get one change between Jan 1 and Mar 31. Here is who qualifies and what's allowed.",
+      "url": "https://carecompass.shmor.ai/blog/medicare-advantage-open-enrollment-jan-mar/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Clinician using a laptop with a stethoscope on the desk"
+    },
     {
       "site": "CarHireDeals",
       "siteId": "carhiredeals",
@@ -28,70 +83,15 @@
       "imageAlt": "Cruise ship sailing across the open sea at sunset"
     },
     {
-      "site": "HotelHero",
-      "siteId": "hotelhero",
-      "accent": "#0F1A3C",
+      "site": "DomCom Insure",
+      "siteId": "domcominsure",
+      "accent": "#8B7CFF",
       "date": "2026-12-02",
-      "title": "Hotel complaint in the UK: how to claim compensation",
-      "blurb": "How to complain about a hotel and what Citizens Advice says you can claim.",
-      "url": "https://hotelhero.shmor.ai/blog/hotel-complaint-compensation-uk-how-to-claim/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Bedside lamp beside a white hotel pillow"
-    },
-    {
-      "site": "PetSavings",
-      "siteId": "petsavings",
-      "accent": "#12263F",
-      "date": "2026-12-02",
-      "title": "Feeding raw dog food: the hygiene and safety basics every owner should know",
-      "blurb": "What FDA testing found in raw pet food, plus the hand-washing, storage and vet checks to follow if you feed it.",
-      "url": "https://petsavings.shmor.ai/blog/feeding-raw-dog-food-safely/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1714068691210-073dc52c6c1d?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "A brown and white dog eating from a food bowl"
-    },
-    {
-      "site": "TravelDeals",
-      "siteId": "traveldeals",
-      "accent": "#0A6CD6",
-      "date": "2026-12-02",
-      "title": "FCDO travel advice: what to check before you book",
-      "blurb": "How to read FCDO travel advice before you book, and why it matters for your insurance.",
-      "url": "https://traveldeals.shmor.ai/blog/fcdo-travel-advice-check-before-you-book/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1558413203-528a11565bf4?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Traveller pulling a suitcase on the way to a trip"
-    },
-    {
-      "site": "VoucherVault",
-      "siteId": "vouchervault",
-      "accent": "#E5136F",
-      "date": "2026-12-02",
-      "title": "Buy now, pay later and promo codes: what to check before you split a payment",
-      "blurb": "What the FCA and CFPB say about BNPL, late fees and refunds, plus a checkout checklist for using it with promo codes.",
-      "url": "https://vouchervault.shmor.ai/blog/buy-now-pay-later-promo-codes-what-to-know/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Wrapped gift boxes"
-    },
-    {
-      "site": "BuildLaw",
-      "siteId": "buildlaw",
-      "accent": "#0A1A33",
-      "date": "2026-12-01",
-      "title": "How to enforce an adjudicator's decision when the other side won't pay",
-      "blurb": "Won your adjudication but not been paid? How enforcement works: binding effect, the TCC, summary judgment and the limited defences.",
-      "url": "https://buildlaw.shmor.ai/blog/enforce-adjudicators-decision/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1551120239-3d20b45dcda7?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Shelves of assorted books"
-    },
-    {
-      "site": "HappyDaysOut",
-      "siteId": "happydaysout",
-      "accent": "#FF7A1A",
-      "date": "2026-12-01",
-      "title": "First Day Hikes: how to start the new year with a family walk",
-      "blurb": "How First Day Hikes work, how to find one and how to plan a family walk on 1 January.",
-      "url": "https://happydaysout.shmor.ai/blog/first-day-hikes-new-year-family-walk/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1756982477676-420df08af67c?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "A family walking together on a grassy hill"
+      "title": "Buying a house: when buildings insurance must start (it's exchange, not completion)",
+      "blurb": "In England and Wales, buyers are normally responsible for insuring the property from exchange of contracts. Check this before you exchange.",
+      "url": "https://domcominsure.shmor.ai/blog/buildings-insurance-when-buying-a-house-exchange/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Two-storey house with a dark roof and a covered front porch"
     }
   ],
   "cta": {
