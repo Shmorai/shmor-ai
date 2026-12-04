@@ -1,10 +1,76 @@
 {
   "issue": "2026-W49",
-  "generated": "2026-12-04T06:42:56.507Z",
-  "subject": "The Shmor Weekly: Radiator cold at the top? How to bleed a radiator and when it is not air",
-  "preheader": "This week: LocalPlumbers, ProFinders, TradesStation and more, all in one place.",
+  "generated": "2026-12-04T06:49:46.852Z",
+  "subject": "The Shmor Weekly: Italy ZTL zones in a hire car: how to avoid a fine in the historic centre",
+  "preheader": "This week: CarHireDeals, CruiseDeals, HotelHero and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
+    {
+      "site": "CarHireDeals",
+      "siteId": "carhiredeals",
+      "accent": "#2F6BFF",
+      "date": "2026-12-04",
+      "title": "Italy ZTL zones in a hire car: how to avoid a fine in the historic centre",
+      "blurb": "Cameras fine cars that enter Italy's historic centres without a permit. How to spot a ZTL and what to check with your hire company.",
+      "url": "https://carhiredeals.shmor.ai/blog/italy-ztl-hire-car-limited-traffic-zones-fines/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Florence_from_the_Duomo_terrace_%2861408p%29.jpg/1920px-Florence_from_the_Duomo_terrace_%2861408p%29.jpg",
+      "imageAlt": "Rooftops and narrow streets of Florence's historic centre seen from the cathedral terrace"
+    },
+    {
+      "site": "CruiseDeals",
+      "siteId": "cruisedeals",
+      "accent": "#0E2A4D",
+      "date": "2026-12-04",
+      "title": "Cruise delayed or cancelled: what rights do cruise passengers have?",
+      "blurb": "What the EU says cruise passengers can expect when a sailing is delayed or cancelled, and what is not covered.",
+      "url": "https://cruisedeals.shmor.ai/blog/cruise-delayed-or-cancelled-passenger-rights/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Celestyal_Discovery_Stern_Port_of_Rhodes_28_August_2024.jpg/1920px-Celestyal_Discovery_Stern_Port_of_Rhodes_28_August_2024.jpg",
+      "imageAlt": "A cruise ship moored in the port of Rhodes, Greece, seen from the stern"
+    },
+    {
+      "site": "HotelHero",
+      "siteId": "hotelhero",
+      "accent": "#0F1A3C",
+      "date": "2026-12-04",
+      "title": "Accessible hotel rooms in the UK: your rights and how to book with confidence",
+      "blurb": "What UK equality law expects from hotels, which questions to ask before you book an accessible room and where to turn if it goes wrong.",
+      "url": "https://hotelhero.shmor.ai/blog/accessible-hotel-rooms-uk-your-rights-how-to-book/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Bedroom_at_Town_Hall_Hotel%2C_London_2026-06-06.jpg/1920px-Bedroom_at_Town_Hall_Hotel%2C_London_2026-06-06.jpg",
+      "imageAlt": "A double bedroom in a London hotel with a large bed, wooden floor and a window with curtains"
+    },
+    {
+      "site": "TravelDeals",
+      "siteId": "traveldeals",
+      "accent": "#0A6CD6",
+      "date": "2026-12-04",
+      "title": "The Schengen 90/180 day rule explained: how to count your days in Europe",
+      "blurb": "You can spend 90 days in any 180 in the Schengen area without a visa. How the rolling count works and how to plan a longer trip.",
+      "url": "https://traveldeals.shmor.ai/blog/schengen-90-180-day-rule-explained/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Passport_control%2C_Nice_%28LRM_20260621_095757%29.jpg/1920px-Passport_control%2C_Nice_%28LRM_20260621_095757%29.jpg",
+      "imageAlt": "Passport control desks in terminal 1 at Nice Côte d'Azur Airport"
+    },
+    {
+      "site": "BuildLaw",
+      "siteId": "buildlaw",
+      "accent": "#0A1A33",
+      "date": "2026-12-03",
+      "title": "Construction payment deadlines over Christmas 2026: how the days are counted",
+      "blurb": "Which days count over Christmas 2026? How section 116 of the Construction Act works, with a worked payment-notice example.",
+      "url": "https://buildlaw.shmor.ai/blog/construction-payment-deadlines-christmas/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2020.11.20_Construction_Site.jpg/1920px-2020.11.20_Construction_Site.jpg",
+      "imageAlt": "A building site with a crane and part-built structures"
+    },
+    {
+      "site": "HappyDaysOut",
+      "siteId": "happydaysout",
+      "accent": "#FF7A1A",
+      "date": "2026-12-03",
+      "title": "Historic Scotland family membership: is it worth it for a day out with kids?",
+      "blurb": "How HES family membership, the Explorer Pass and Historic Sundays work, and how to decide.",
+      "url": "https://happydaysout.shmor.ai/blog/historic-scotland-family-membership-worth-it/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Stirling_Castle%2C_Wallace_Monument%2C_Stirling.jpg/1920px-Stirling_Castle%2C_Wallace_Monument%2C_Stirling.jpg",
+      "imageAlt": "Stirling Castle on its rocky hill with the Wallace Monument in the distance"
+    },
     {
       "site": "LocalPlumbers",
       "siteId": "localplumbers",
@@ -17,81 +83,15 @@
       "imageAlt": "Black and grey metal heating pipes"
     },
     {
-      "site": "ProFinders",
-      "siteId": "profinders",
-      "accent": "#0F9B77",
+      "site": "OnBusLaw",
+      "siteId": "onbuslaw",
+      "accent": "#0F1E3A",
       "date": "2026-12-03",
-      "title": "HR consultant or employment lawyer: which does your business need?",
-      "blurb": "HR consultant or employment lawyer? When each fits, what Acas offers for free, and the new six-month tribunal limit.",
-      "url": "https://profinders.shmor.ai/blog/hr-consultant-or-employment-lawyer/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "HR consultant meeting a candidate at an office desk"
-    },
-    {
-      "site": "TradesStation",
-      "siteId": "tradesstation",
-      "accent": "#FFB300",
-      "date": "2026-12-03",
-      "title": "How to compare builders' quotes: what to check before you choose",
-      "blurb": "Get three written quotes, line them up like for like, and check scope, payments and registration before you pick a builder.",
-      "url": "https://tradesstation.shmor.ai/blog/compare-builders-quotes-what-to-check/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1587582423116-ec07293f0395?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Builder in a hard hat working on a timber house frame"
-    },
-    {
-      "site": "UK SEW",
-      "siteId": "uksew",
-      "accent": "#14213D",
-      "date": "2026-12-03",
-      "title": "How to wash a wool jumper or hand-knit without shrinking it",
-      "blurb": "Lukewarm water, a wool wash, no wringing and flat drying: how to wash wool jumpers and hand-knits without shrinking them.",
-      "url": "https://uksew.shmor.ai/blog/how-to-wash-wool-jumpers-hand-knits/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1585499583264-491df5142e83?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Blue, white and yellow knitted socks"
-    },
-    {
-      "site": "CareCompass",
-      "siteId": "carecompass",
-      "accent": "#13213F",
-      "date": "2026-12-02",
-      "title": "Medicare Advantage Open Enrollment Period: your January to March second chance",
-      "blurb": "If you have a Medicare Advantage plan you get one change between Jan 1 and Mar 31. Here is who qualifies and what's allowed.",
-      "url": "https://carecompass.shmor.ai/blog/medicare-advantage-open-enrollment-jan-mar/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Clinician using a laptop with a stethoscope on the desk"
-    },
-    {
-      "site": "CarHireDeals",
-      "siteId": "carhiredeals",
-      "accent": "#2F6BFF",
-      "date": "2026-12-02",
-      "title": "Child car seats in a hire car: UK rules and tips",
-      "blurb": "UK child car seat rules and what to ask your hire company before you book a seat.",
-      "url": "https://carhiredeals.shmor.ai/blog/child-car-seats-hire-car-uk-rules/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1572401611152-cf63d874b019?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Red hatchback driving on an open asphalt road"
-    },
-    {
-      "site": "CruiseDeals",
-      "siteId": "cruisedeals",
-      "accent": "#0E2A4D",
-      "date": "2026-12-02",
-      "title": "Seasickness on a cruise: how to prevent and ease it",
-      "blurb": "NHS-based tips to prevent and ease seasickness on a cruise, from cabin choice to pharmacy remedies.",
-      "url": "https://cruisedeals.shmor.ai/blog/seasickness-on-a-cruise-how-to-prevent-it/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1554254648-2d58a1bc3fd5?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Cruise ship sailing across the open sea at sunset"
-    },
-    {
-      "site": "DomCom Insure",
-      "siteId": "domcominsure",
-      "accent": "#8B7CFF",
-      "date": "2026-12-02",
-      "title": "Buying a house: when buildings insurance must start (it's exchange, not completion)",
-      "blurb": "In England and Wales, buyers are normally responsible for insuring the property from exchange of contracts. Check this before you exchange.",
-      "url": "https://domcominsure.shmor.ai/blog/buildings-insurance-when-buying-a-house-exchange/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Two-storey house with a dark roof and a covered front porch"
+      "title": "Buy now pay later rules: what changed in the UK, EU and US",
+      "blurb": "Is buy now pay later regulated? What changed in the UK in July 2026, in the EU from November 2026, and the US position.",
+      "url": "https://onbuslaw.shmor.ai/blog/buy-now-pay-later-rules-uk-us-eu/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/A_range_of_shopping_bags_-_geograph.org.uk_-_8164428.jpg/1280px-A_range_of_shopping_bags_-_geograph.org.uk_-_8164428.jpg",
+      "imageAlt": "A range of shopping bags hanging in a shop"
     }
   ],
   "cta": {
