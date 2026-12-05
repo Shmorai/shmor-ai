@@ -1071,6 +1071,62 @@
    "title": "Buying a house: when buildings insurance must start (it's exchange, not completion)",
    "site": "DomCom Insure",
    "buffer": "6b12d8a497aa6e49f07ba1e8"
+  },
+  {
+   "at": "2026-12-06T17:00:00.000Z",
+   "service": "facebook",
+   "url": "https://energysavers.shmor.ai/blog/cold-weather-payment-2026-27/",
+   "title": "Cold Weather Payment 2026/27: who gets £25 and how it is triggered",
+   "site": "EnergySavers",
+   "buffer": "6b14331413cbf22499015761"
+  },
+  {
+   "at": "2026-12-06T17:00:00.000Z",
+   "service": "twitter",
+   "url": "https://energysavers.shmor.ai/blog/cold-weather-payment-2026-27/",
+   "title": "Cold Weather Payment 2026/27: who gets £25 and how it is triggered",
+   "site": "EnergySavers",
+   "buffer": "6b143314b72dcf877c468b72"
+  },
+  {
+   "at": "2026-12-07T08:00:00.000Z",
+   "service": "facebook",
+   "url": "https://fullbars.shmor.ai/blog/contract-ending-ofcom-notification-best-deal/",
+   "title": "Phone or broadband contract ending? What your provider must tell you",
+   "site": "FullBars",
+   "buffer": "6b143314d6128a66acbb0367"
+  },
+  {
+   "at": "2026-12-07T08:00:00.000Z",
+   "service": "twitter",
+   "url": "https://fullbars.shmor.ai/blog/contract-ending-ofcom-notification-best-deal/",
+   "title": "Phone or broadband contract ending? What your provider must tell you",
+   "site": "FullBars",
+   "buffer": "6b143315a0f36ef161f025f7"
+  },
+  {
+   "at": "2026-12-07T12:00:00.000Z",
+   "service": "facebook",
+   "url": "https://handwerkerfinder.shmor.ai/blog/abnahme-handwerker-checkliste/",
+   "title": "Abnahme beim Handwerker: Ablauf, Protokoll und Mängel richtig vermerken",
+   "site": "HandwerkerFinder",
+   "buffer": "6b143315a0f36ef161f02621"
+  },
+  {
+   "at": "2026-12-07T12:00:00.000Z",
+   "service": "twitter",
+   "url": "https://handwerkerfinder.shmor.ai/blog/abnahme-handwerker-checkliste/",
+   "title": "Abnahme beim Handwerker: Ablauf, Protokoll und Mängel richtig vermerken",
+   "site": "HandwerkerFinder",
+   "buffer": "6b14331513cbf224990157e8"
+  },
+  {
+   "at": "2026-12-07T12:00:00.000Z",
+   "service": "linkedin",
+   "url": "https://handwerkerfinder.shmor.ai/blog/abnahme-handwerker-checkliste/",
+   "title": "Abnahme beim Handwerker: Ablauf, Protokoll und Mängel richtig vermerken",
+   "site": "HandwerkerFinder",
+   "buffer": "6b1433156eec0b01ffb0a066"
   }
  ]
 }
