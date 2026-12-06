@@ -1,10 +1,32 @@
 {
   "issue": "2026-W49",
-  "generated": "2026-12-06T06:42:50.565Z",
-  "subject": "The Shmor Weekly: Frozen condensate pipe: how to thaw it safely and stop it happening again",
-  "preheader": "This week: LocalPlumbers, ProFinders, TradesStation and more, all in one place.",
+  "generated": "2026-12-06T06:47:16.173Z",
+  "subject": "The Shmor Weekly: The Scheme for Construction Contracts: what applies when your contract is silent",
+  "preheader": "This week: BuildLaw, HappyDaysOut, LocalPlumbers and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
+    {
+      "site": "BuildLaw",
+      "siteId": "buildlaw",
+      "accent": "#0A1A33",
+      "date": "2026-12-05",
+      "title": "The Scheme for Construction Contracts: what applies when your contract is silent",
+      "blurb": "When the Scheme for Construction Contracts applies, and the default due dates, notices and final date for payment it sets.",
+      "url": "https://buildlaw.shmor.ai/blog/scheme-for-construction-contracts-payment-rules/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Construction_Site_-_geograph.org.uk_-_5415045.jpg/1920px-Construction_Site_-_geograph.org.uk_-_5415045.jpg",
+      "imageAlt": "A building site with partly built walls and scaffolding"
+    },
+    {
+      "site": "HappyDaysOut",
+      "siteId": "happydaysout",
+      "accent": "#FF7A1A",
+      "date": "2026-12-05",
+      "title": "Seal pups at Donna Nook: how to plan a family visit",
+      "blurb": "When, where and how to visit the Donna Nook grey seal colony with children, and what to check first.",
+      "url": "https://happydaysout.shmor.ai/blog/donna-nook-seal-pups-family-visit/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://images.unsplash.com/photo-1695425812104-8a9963d58887?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "A family walking on the beach holding hands"
+    },
     {
       "site": "LocalPlumbers",
       "siteId": "localplumbers",
@@ -15,6 +37,17 @@
       "url": "https://localplumbers.shmor.ai/blog/frozen-condensate-pipe-boiler-not-working/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Black and grey metal heating pipes"
+    },
+    {
+      "site": "OnBusLaw",
+      "siteId": "onbuslaw",
+      "accent": "#0F1E3A",
+      "date": "2026-12-05",
+      "title": "How to check a trademark before you name your business or shop",
+      "blurb": "Free official trademark searches in the UK, US and EU, what to look for, and why a clear result is not a guarantee.",
+      "url": "https://onbuslaw.shmor.ai/blog/check-trademark-before-naming-your-business/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Storefront_-_panoramio.jpg/1920px-Storefront_-_panoramio.jpg",
+      "imageAlt": "A shopfront with a painted name above an orange-framed window, in a heavily stylised photo"
     },
     {
       "site": "ProFinders",
@@ -28,6 +61,28 @@
       "imageAlt": "HR consultant meeting a candidate at an office desk"
     },
     {
+      "site": "ProSourced",
+      "siteId": "prosourced",
+      "accent": "#1A1233",
+      "date": "2026-12-05",
+      "title": "UK VAT registration threshold: when to register and when to get help",
+      "blurb": "The £90,000 UK VAT threshold, what counts as taxable turnover, the 30-day rules and when to bring in an accountant.",
+      "url": "https://prosourced.shmor.ai/blog/uk-vat-registration-threshold-90000/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Cambridge%2C_Market_trader%27s_stall_-_geograph.org.uk_-_7534015.jpg/1920px-Cambridge%2C_Market_trader%27s_stall_-_geograph.org.uk_-_7534015.jpg",
+      "imageAlt": "A market trader's stall with rows of bagged dried fruit, nuts and loose-leaf tea under a green banner"
+    },
+    {
+      "site": "TapTill",
+      "siteId": "taptill",
+      "accent": "#1C1A6E",
+      "date": "2026-12-05",
+      "title": "When does the money from a card machine reach your bank account?",
+      "blurb": "Authorisation, settlement and payout explained, what SumUp and Square state about timing, and questions to ask before you sign.",
+      "url": "https://taptill.shmor.ai/blog/when-do-card-machine-payments-reach-your-bank/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kontaktfeld.Kreditkarte.EMV-Standard.jpg/1920px-Kontaktfeld.Kreditkarte.EMV-Standard.jpg",
+      "imageAlt": "Close-up of the contact area of a chip on a bank card"
+    },
+    {
       "site": "TradesStation",
       "siteId": "tradesstation",
       "accent": "#FFB300",
@@ -37,61 +92,6 @@
       "url": "https://tradesstation.shmor.ai/blog/missing-building-regulations-completion-certificate/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
       "image": "https://images.unsplash.com/photo-1634586648651-f1fb9ec10d90?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Room under renovation with metal support props and building debris"
-    },
-    {
-      "site": "UK SEW",
-      "siteId": "uksew",
-      "accent": "#14213D",
-      "date": "2026-12-05",
-      "title": "Sewing children's nightwear: the UK flammability and labelling rules",
-      "blurb": "Making pyjamas or a nightdress for a child? Know the flammability and labelling rules before you sew or sell.",
-      "url": "https://uksew.shmor.ai/blog/sewing-childrens-nightwear-uk-safety-rules/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://images.unsplash.com/photo-1602706294170-1fed8eecd9f9?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "White and grey knitted textile"
-    },
-    {
-      "site": "BestVPNs",
-      "siteId": "bestvpns",
-      "accent": "#141A24",
-      "date": "2026-12-04",
-      "title": "VPN split tunneling: what it does, the risks and when to use it",
-      "blurb": "Choose which apps use your VPN and which don't. How split tunneling works, and what you give up.",
-      "url": "https://bestvpns.shmor.ai/blog/vpn-split-tunneling-explained/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ethernet_cable_closeup.JPG/1920px-Ethernet_cable_closeup.JPG",
-      "imageAlt": "Close-up of an ethernet network cable"
-    },
-    {
-      "site": "CareCompass",
-      "siteId": "carecompass",
-      "accent": "#13213F",
-      "date": "2026-12-04",
-      "title": "Two dental plans: how coordination of benefits decides who pays first",
-      "blurb": "Covered by two dental plans? How COB works: primary vs secondary, the birthday rule and what to ask before treatment.",
-      "url": "https://carecompass.shmor.ai/blog/two-dental-plans-coordination-of-benefits/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dental_Office_in_Barrow.jpg/1920px-Dental_Office_in_Barrow.jpg",
-      "imageAlt": "Inside a dental office"
-    },
-    {
-      "site": "CarHireDeals",
-      "siteId": "carhiredeals",
-      "accent": "#2F6BFF",
-      "date": "2026-12-04",
-      "title": "Italy ZTL zones in a hire car: how to avoid a fine in the historic centre",
-      "blurb": "Cameras fine cars that enter Italy's historic centres without a permit. How to spot a ZTL and what to check with your hire company.",
-      "url": "https://carhiredeals.shmor.ai/blog/italy-ztl-hire-car-limited-traffic-zones-fines/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Florence_from_the_Duomo_terrace_%2861408p%29.jpg/1920px-Florence_from_the_Duomo_terrace_%2861408p%29.jpg",
-      "imageAlt": "Rooftops and narrow streets of Florence's historic centre seen from the cathedral terrace"
-    },
-    {
-      "site": "CruiseDeals",
-      "siteId": "cruisedeals",
-      "accent": "#0E2A4D",
-      "date": "2026-12-04",
-      "title": "Cruise delayed or cancelled: what rights do cruise passengers have?",
-      "blurb": "What the EU says cruise passengers can expect when a sailing is delayed or cancelled, and what is not covered.",
-      "url": "https://cruisedeals.shmor.ai/blog/cruise-delayed-or-cancelled-passenger-rights/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W49",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Celestyal_Discovery_Stern_Port_of_Rhodes_28_August_2024.jpg/1920px-Celestyal_Discovery_Stern_Port_of_Rhodes_28_August_2024.jpg",
-      "imageAlt": "A cruise ship moored in the port of Rhodes, Greece, seen from the stern"
     }
   ],
   "cta": {
