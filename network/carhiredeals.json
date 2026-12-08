@@ -294,6 +294,19 @@
       "merchant": "Green Motion",
       "network": "rakuten",
       "url": "https://click.linksynergy.com/deeplink?id=NgCfHZ1ySuk&mid=44683&murl=https%3A%2F%2Fgreenmotion.com%2Flocations%2Funited-arab-emirates%2Fdubai-airport"
+    },
+    "cj5288967-carhire": {
+      "merchant": "Expedia",
+      "network": "cj",
+      "url": "https://www.tkqlhce.com/click-101926924-13852783",
+      "featured": true,
+      "blurb": "Compare car hire from major brands at Expedia UK."
+    },
+    "cj5275597-carhire": {
+      "merchant": "Hotels.com",
+      "network": "cj",
+      "url": "https://www.tkqlhce.com/click-101926924-17031964",
+      "blurb": "Car hire search at Hotels.com UK."
     }
   },
   "seo": {

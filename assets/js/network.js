@@ -2758,6 +2758,55 @@ Object.assign(AFFILIATE_LINKS, {
     },
     "sector": "traveldeals"
   },
+  "cj5288967-home-td": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926854-13852770",
+    "deep": [
+      "www.expedia.co.uk"
+    ],
+    "blurb": "Flights, hotels and flight + hotel packages at Expedia UK.",
+    "sector": "traveldeals"
+  },
+  "cj5288967-packages-td": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926854-13852778",
+    "featured": true,
+    "blurb": "Flight + hotel packages at Expedia UK, often cheaper than booking separately.",
+    "sector": "traveldeals"
+  },
+  "cj5288967-flights": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926854-13852774",
+    "blurb": "Compare flights at Expedia UK.",
+    "sector": "traveldeals"
+  },
+  "cj5288967-citybreaks": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926854-14569339",
+    "blurb": "City break packages at Expedia UK.",
+    "sector": "traveldeals"
+  },
+  "cj5288967-lastminute-td": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926854-14078541",
+    "blurb": "Last-minute holiday deals at Expedia UK.",
+    "sector": "traveldeals"
+  },
+  "cj5275597-home-td": {
+    "merchant": "Hotels.com",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926854-13831060",
+    "deep": [
+      "uk.hotels.com"
+    ],
+    "blurb": "Hotels worldwide at Hotels.com, with One Key rewards for members.",
+    "sector": "traveldeals"
+  },
   "cj5113136-home-pf": {
     "merchant": "FlexJobs",
     "network": "cj",
@@ -3904,6 +3953,21 @@ Object.assign(AFFILIATE_LINKS, {
     "merchant": "Green Motion",
     "network": "rakuten",
     "url": "https://click.linksynergy.com/deeplink?id=NgCfHZ1ySuk&mid=44683&murl=https%3A%2F%2Fgreenmotion.com%2Flocations%2Funited-arab-emirates%2Fdubai-airport",
+    "sector": "carhiredeals"
+  },
+  "cj5288967-carhire": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926924-13852783",
+    "featured": true,
+    "blurb": "Compare car hire from major brands at Expedia UK.",
+    "sector": "carhiredeals"
+  },
+  "cj5275597-carhire": {
+    "merchant": "Hotels.com",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926924-17031964",
+    "blurb": "Car hire search at Hotels.com UK.",
     "sector": "carhiredeals"
   },
   "cj998086-home": {
