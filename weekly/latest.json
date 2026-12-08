@@ -1,10 +1,54 @@
 {
   "issue": "2026-W50",
-  "generated": "2026-12-07T06:43:07.201Z",
-  "subject": "The Shmor Weekly: The Scheme for Construction Contracts: what applies when your contract is silent",
-  "preheader": "This week: BuildLaw, HappyDaysOut, LocalPlumbers and more, all in one place.",
+  "generated": "2026-12-08T18:21:59.990Z",
+  "subject": "The Shmor Weekly: Driving in the UK in a hire car: a visitor’s guide",
+  "preheader": "This week: CarHireDeals, CruiseDeals, HotelHero and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
+    {
+      "site": "CarHireDeals",
+      "siteId": "carhiredeals",
+      "accent": "#2F6BFF",
+      "date": "2026-12-07",
+      "title": "Driving in the UK in a hire car: a visitor’s guide",
+      "blurb": "Licence rules, speed limits and pick-up tips for visitors driving a UK hire car.",
+      "url": "https://carhiredeals.shmor.ai/blog/driving-uk-hire-car-visitor-guide-licence-speed-limits/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Lane_to_St_Mabyn_-_geograph.org.uk_-_5421688.jpg/1920px-Lane_to_St_Mabyn_-_geograph.org.uk_-_5421688.jpg",
+      "imageAlt": "Narrow country lane between hedges near St Mabyn, Cornwall"
+    },
+    {
+      "site": "CruiseDeals",
+      "siteId": "cruisedeals",
+      "accent": "#0E2A4D",
+      "date": "2026-12-07",
+      "title": "Cruising while pregnant: cut-offs, insurance and what to check",
+      "blurb": "Cruise line cut-offs, NHS advice and insurance checks if you are expecting.",
+      "url": "https://cruisedeals.shmor.ai/blog/cruising-while-pregnant-cut-offs-insurance-checks/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_02.jpg/1920px-2014-_MV_Arcadia_Cruise_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_02.jpg",
+      "imageAlt": "Cruise ship berthed in the Port of Barcelona"
+    },
+    {
+      "site": "HotelHero",
+      "siteId": "hotelhero",
+      "accent": "#0F1A3C",
+      "date": "2026-12-07",
+      "title": "Hotel theft in the UK: are hotels liable for your belongings?",
+      "blurb": "What the Hotel Proprietors Act 1956 says about stolen or lost guest property.",
+      "url": "https://hotelhero.shmor.ai/blog/hotel-theft-lost-property-uk-law-liability/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Challenger_Hotel_Safe.jpg/1920px-Challenger_Hotel_Safe.jpg",
+      "imageAlt": "Electronic safe inside a hotel room wardrobe"
+    },
+    {
+      "site": "TravelDeals",
+      "siteId": "traveldeals",
+      "accent": "#0A6CD6",
+      "date": "2026-12-07",
+      "title": "Travel insurance abroad: what to check before you go",
+      "blurb": "What GOV.UK says travel insurance should cover, and the exclusions to look for.",
+      "url": "https://traveldeals.shmor.ai/blog/travel-insurance-abroad-what-to-check-before-you-go/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Alicante_Airport_Departures_June_2024.jpg/1920px-Alicante_Airport_Departures_June_2024.jpg",
+      "imageAlt": "Departures hall at Alicante airport with travellers and check-in desks"
+    },
     {
       "site": "BuildLaw",
       "siteId": "buildlaw",
@@ -48,50 +92,6 @@
       "url": "https://onbuslaw.shmor.ai/blog/check-trademark-before-naming-your-business/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Storefront_-_panoramio.jpg/1920px-Storefront_-_panoramio.jpg",
       "imageAlt": "A shopfront with a painted name above an orange-framed window, in a heavily stylised photo"
-    },
-    {
-      "site": "ProFinders",
-      "siteId": "profinders",
-      "accent": "#0F9B77",
-      "date": "2026-12-05",
-      "title": "Disciplinary procedure step by step: what UK employers should do",
-      "blurb": "Investigate, write, hold a meeting, decide, allow an appeal: the Acas Code steps for a fair disciplinary process.",
-      "url": "https://profinders.shmor.ai/blog/disciplinary-procedure-step-by-step-uk-employers/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "HR consultant meeting a candidate at an office desk"
-    },
-    {
-      "site": "ProSourced",
-      "siteId": "prosourced",
-      "accent": "#1A1233",
-      "date": "2026-12-05",
-      "title": "UK VAT registration threshold: when to register and when to get help",
-      "blurb": "The £90,000 UK VAT threshold, what counts as taxable turnover, the 30-day rules and when to bring in an accountant.",
-      "url": "https://prosourced.shmor.ai/blog/uk-vat-registration-threshold-90000/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Cambridge%2C_Market_trader%27s_stall_-_geograph.org.uk_-_7534015.jpg/1920px-Cambridge%2C_Market_trader%27s_stall_-_geograph.org.uk_-_7534015.jpg",
-      "imageAlt": "A market trader's stall with rows of bagged dried fruit, nuts and loose-leaf tea under a green banner"
-    },
-    {
-      "site": "TapTill",
-      "siteId": "taptill",
-      "accent": "#1C1A6E",
-      "date": "2026-12-05",
-      "title": "When does the money from a card machine reach your bank account?",
-      "blurb": "Authorisation, settlement and payout explained, what SumUp and Square state about timing, and questions to ask before you sign.",
-      "url": "https://taptill.shmor.ai/blog/when-do-card-machine-payments-reach-your-bank/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kontaktfeld.Kreditkarte.EMV-Standard.jpg/1920px-Kontaktfeld.Kreditkarte.EMV-Standard.jpg",
-      "imageAlt": "Close-up of the contact area of a chip on a bank card"
-    },
-    {
-      "site": "TradesStation",
-      "siteId": "tradesstation",
-      "accent": "#FFB300",
-      "date": "2026-12-05",
-      "title": "Missing Building Regulations completion certificate: what to do",
-      "blurb": "Can't find a completion certificate for past building work? Trace it, or apply to the council for a regularisation certificate.",
-      "url": "https://tradesstation.shmor.ai/blog/missing-building-regulations-completion-certificate/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1634586648651-f1fb9ec10d90?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Room under renovation with metal support props and building debris"
     }
   ],
   "cta": {
