@@ -1255,6 +1255,62 @@
    "title": "UK VAT registration threshold: when to register and when to get help",
    "site": "ProSourced",
    "buffer": "6b171119fc17b7cf80cb3797"
+  },
+  {
+   "at": "2026-12-10T08:00:00.000Z",
+   "service": "facebook",
+   "url": "https://sillybaby.shmor.ai/blog/christmas-visitors-and-newborns-germs/",
+   "title": "Christmas visitors and your newborn: handwashing, colds and kind but firm boundaries",
+   "site": "SillyBaby",
+   "buffer": "6b1852c756c11c3c1a4208fc"
+  },
+  {
+   "at": "2026-12-10T08:00:00.000Z",
+   "service": "twitter",
+   "url": "https://sillybaby.shmor.ai/blog/christmas-visitors-and-newborns-germs/",
+   "title": "Christmas visitors and your newborn: handwashing, colds and kind but firm boundaries",
+   "site": "SillyBaby",
+   "buffer": "6b1852c75c20a29e3c5b05a9"
+  },
+  {
+   "at": "2026-12-10T12:00:00.000Z",
+   "service": "facebook",
+   "url": "https://storagesavings.shmor.ai/blog/storing-e-bike-battery-safely/",
+   "title": "Storing an e-bike or e-scooter battery safely: what UK fire and government advice says",
+   "site": "StorageSavings",
+   "buffer": "6b1852c892559be292931fc7"
+  },
+  {
+   "at": "2026-12-10T12:00:00.000Z",
+   "service": "twitter",
+   "url": "https://storagesavings.shmor.ai/blog/storing-e-bike-battery-safely/",
+   "title": "Storing an e-bike or e-scooter battery safely: what UK fire and government advice says",
+   "site": "StorageSavings",
+   "buffer": "6b1852c8a80e1f4a25cfa2db"
+  },
+  {
+   "at": "2026-12-10T12:00:00.000Z",
+   "service": "linkedin",
+   "url": "https://storagesavings.shmor.ai/blog/storing-e-bike-battery-safely/",
+   "title": "Storing an e-bike or e-scooter battery safely: what UK fire and government advice says",
+   "site": "StorageSavings",
+   "buffer": "6b1852c87c0d254cb12427a1"
+  },
+  {
+   "at": "2026-12-10T17:00:00.000Z",
+   "service": "facebook",
+   "url": "https://taptill.shmor.ai/blog/card-machine-offline-mode/",
+   "title": "Card machine offline mode: what happens when the signal drops?",
+   "site": "TapTill",
+   "buffer": "6b1852c9a80e1f4a25cfa35c"
+  },
+  {
+   "at": "2026-12-10T17:00:00.000Z",
+   "service": "twitter",
+   "url": "https://taptill.shmor.ai/blog/card-machine-offline-mode/",
+   "title": "Card machine offline mode: what happens when the signal drops?",
+   "site": "TapTill",
+   "buffer": "6b1852c992559be292932016"
   }
  ]
 }
