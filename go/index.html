@@ -52,6 +52,15 @@
   }
 
   var url = link.url;
+  // Deep links: "dest" (a page on the merchant's own site, e.g. a prefilled hotel search) is allowed only
+  // when the link lists that host in "deep" (CJ deep-link-enabled links); it replaces any "?url=" target.
+  var dest = p.get('dest') || '';
+  if (dest && entry.deep && /^https:\/\//i.test(dest)) {
+    try {
+      var host = new URL(dest).hostname;
+      if ([].concat(entry.deep).indexOf(host) > -1) url = url.split('?url=')[0].split('&url=')[0] + (url.indexOf('?') > -1 && url.indexOf('?url=') === -1 ? '&' : '?') + 'url=' + encodeURIComponent(dest);
+    } catch (e) {}
+  }
   var param = SUBID[(link.network || '').toLowerCase()];
   if (param && url.indexOf(param + '=') === -1) {
     var sub = param + '=' + encodeURIComponent('shmor-' + region + '-' + src);

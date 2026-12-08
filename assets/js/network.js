@@ -3589,6 +3589,77 @@ Object.assign(AFFILIATE_LINKS, {
     },
     "sector": "onbuslaw"
   },
+  "cj5275597-home": {
+    "merchant": "Hotels.com",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-13831060",
+    "deep": [
+      "uk.hotels.com"
+    ],
+    "featured": true,
+    "blurb": "Hotels, B&Bs and apartments across the UK and worldwide, with One Key rewards for members.",
+    "sector": "hotelhero"
+  },
+  "cj5275597-deals": {
+    "merchant": "Hotels.com",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-14537679",
+    "blurb": "Hotel deals at Hotels.com, many with free cancellation. Check the cancellation terms on each rate.",
+    "sector": "hotelhero"
+  },
+  "cj5275597-pets": {
+    "merchant": "Hotels.com",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-14474707",
+    "blurb": "Pet-friendly hotels at Hotels.com. Check each hotel’s pet policy and fees before you book.",
+    "sector": "hotelhero"
+  },
+  "cj5275597-rentals": {
+    "merchant": "Hotels.com",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-14086471",
+    "blurb": "Holiday homes and apartments at Hotels.com.",
+    "sector": "hotelhero"
+  },
+  "cj5275597-luxury": {
+    "merchant": "Hotels.com",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-15326896",
+    "blurb": "Upmarket hotels at Hotels.com.",
+    "sector": "hotelhero"
+  },
+  "cj5288967-home": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-13852770",
+    "deep": [
+      "www.expedia.co.uk"
+    ],
+    "featured": true,
+    "blurb": "Hotels, flights and flight + hotel packages at Expedia UK.",
+    "sector": "hotelhero"
+  },
+  "cj5288967-packages": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-13852778",
+    "blurb": "Flight + hotel packages at Expedia UK.",
+    "sector": "hotelhero"
+  },
+  "cj5288967-lastminute": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-14078541",
+    "blurb": "Last-minute hotel and holiday deals at Expedia UK.",
+    "sector": "hotelhero"
+  },
+  "cj5288967-cancellation": {
+    "merchant": "Expedia",
+    "network": "cj",
+    "url": "https://www.tkqlhce.com/click-101926916-14078653",
+    "blurb": "Hotels with free cancellation at Expedia UK. Check the terms on each rate.",
+    "sector": "hotelhero"
+  },
   "cj7466061-home": {
     "merchant": "Carla Car Rental",
     "network": "cj",
