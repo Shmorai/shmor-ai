@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:shmor-20261117184500000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261117T184500Z
 DTEND:20261117T190000Z
 SUMMARY:✅ Facebook + X + LinkedIn: BestVPNs: How to test your VPN for IP
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261118T080000Z
 DTEND:20261118T081500Z
 SUMMARY:✅ Facebook + X: BuildLaw: Are construction retentions being bann
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261118T120000Z
 DTEND:20261118T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: CareCompass: Medicare open enrollment
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261118T170000Z
 DTEND:20261118T171500Z
 SUMMARY:✅ Facebook + X: CarHireDeals: Dubai car rental
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261119T080000Z
 DTEND:20261119T081500Z
 SUMMARY:✅ Facebook + X: CruiseDeals: Christmas and New Year cruises: fes
@@ -149,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261119T120000Z
 DTEND:20261119T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: DevisArtisans: Audit énergétique :
@@ -185,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261119T170000Z
 DTEND:20261119T171500Z
 SUMMARY:✅ Facebook + X: DomCom Insure: Christmas gifts and your contents
@@ -213,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261120T080000Z
 DTEND:20261120T081500Z
 SUMMARY:✅ Facebook + X: EnergySavers: Energy price cap January 2027: whe
@@ -241,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261120T120000Z
 DTEND:20261120T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: FullBars: How to switch mobile provid
@@ -274,7 +274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261120T170000Z
 DTEND:20261120T171500Z
 SUMMARY:✅ Facebook + X: HandwerkerFinder: Drei Angebote einholen und fai
@@ -300,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261121T080000Z
 DTEND:20261121T081500Z
 SUMMARY:✅ Facebook + X: HappyDaysOut: An advent calendar of days out
@@ -325,7 +325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261121T120000Z
 DTEND:20261121T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: HotelHero: UK visitor levy: what Edin
@@ -362,7 +362,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261121T170000Z
 DTEND:20261121T171500Z
 SUMMARY:✅ Facebook + X: LocalPlumbers: Frozen pipes: what to do\, and wh
@@ -388,7 +388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261122T080000Z
 DTEND:20261122T081500Z
 SUMMARY:✅ Facebook + X: OnBusLaw: Selling on Vinted or eBay: when platfo
@@ -418,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261122T120000Z
 DTEND:20261122T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: PetSavings: Pet insurance: pre-existi
@@ -454,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261122T170000Z
 DTEND:20261122T171500Z
 SUMMARY:✅ Facebook + X: ProFinders: Employment Rights Act 2025: the date
@@ -482,7 +482,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261123T080000Z
 DTEND:20261123T081500Z
 SUMMARY:✅ Facebook + X: ProSourced: Making Tax Digital for Income Tax: d
@@ -510,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261123T120000Z
 DTEND:20261123T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: SillyBaby: Winter baby care: cosy\, s
@@ -540,7 +540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261123T170000Z
 DTEND:20261123T171500Z
 SUMMARY:✅ Facebook + X: StorageSavings: Storing a car for winter: SORN\,
@@ -568,7 +568,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261124T080000Z
 DTEND:20261124T081500Z
 SUMMARY:✅ Facebook + X: TapTill: Card chargebacks: how they work and wha
@@ -596,7 +596,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261124T120000Z
 DTEND:20261124T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: TradesStation: Replacement windows an
@@ -633,7 +633,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261124T170000Z
 DTEND:20261124T171500Z
 SUMMARY:✅ Facebook + X: TravelDeals: Black Friday travel deals: how to t
@@ -663,7 +663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261125T080000Z
 DTEND:20261125T081500Z
 SUMMARY:✅ Facebook + X: UK SEW: How to mend clothes: simple sewing repai
@@ -689,7 +689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261125T120000Z
 DTEND:20261125T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: ViralGadgets: Cheap chargers and powe
@@ -724,7 +724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261125T170000Z
 DTEND:20261125T171500Z
 SUMMARY:✅ Facebook + X: VoucherVault: Black Friday fake discounts: how t
@@ -752,7 +752,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261126T080000Z
 DTEND:20261126T081500Z
 SUMMARY:✅ Facebook + X: BestVPNs: Black Friday and Cyber Monday VPN deal
@@ -779,7 +779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261126T120000Z
 DTEND:20261126T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: BuildLaw: Late payment interest on co
@@ -816,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261126T170000Z
 DTEND:20261126T171500Z
 SUMMARY:✅ Facebook + X: CareCompass: Using FSA and HSA money for dental 
@@ -842,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261127T080000Z
 DTEND:20261127T081500Z
 SUMMARY:✅ Facebook + X: CarHireDeals: Car hire excess and collision dama
@@ -873,7 +873,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261127T120000Z
 DTEND:20261127T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: CruiseDeals: Barcelona's cruise passe
@@ -912,7 +912,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261127T170000Z
 DTEND:20261127T171500Z
 SUMMARY:✅ Facebook + X: DevisArtisans: Monoxyde de carbone : comment é
@@ -942,7 +942,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261128T080000Z
 DTEND:20261128T081500Z
 SUMMARY:✅ Facebook + X: DomCom Insure: Home emergency cover explained: w
@@ -970,7 +970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261128T120000Z
 DTEND:20261128T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: EnergySavers: Winter Fuel Payment 202
@@ -1005,7 +1005,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261128T170000Z
 DTEND:20261128T171500Z
 SUMMARY:✅ Facebook + X: FullBars: Slow broadband: how to use Ofcom’s s
@@ -1033,7 +1033,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261129T080000Z
 DTEND:20261129T081500Z
 SUMMARY:✅ Facebook + X: HandwerkerFinder: Rauchmelderpflicht: Welche Rä
@@ -1063,7 +1063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261129T120000Z
 DTEND:20261129T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: HappyDaysOut: Christmas light trails 
@@ -1097,7 +1097,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261129T170000Z
 DTEND:20261129T171500Z
 SUMMARY:✅ Facebook + X: HotelHero: Hotel booking scams: how to spot fake
@@ -1127,7 +1127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261130T080000Z
 DTEND:20261130T081500Z
 SUMMARY:✅ Facebook + X: LocalPlumbers: How to find your stop tap or main
@@ -1156,7 +1156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261130T120000Z
 DTEND:20261130T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: OnBusLaw: Drip pricing and hidden fee
@@ -1190,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261130T170000Z
 DTEND:20261130T171500Z
 SUMMARY:✅ Facebook + X: PetSavings: Is my dog or cat overweight? A simpl
@@ -1217,7 +1217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261201T080000Z
 DTEND:20261201T081500Z
 SUMMARY:✅ Facebook + X: ProFinders: Making Tax Digital for Income Tax: w
@@ -1247,7 +1247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261201T120000Z
 DTEND:20261201T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: ProSourced: The UK Employment Rights 
@@ -1284,7 +1284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261201T170000Z
 DTEND:20261201T171500Z
 SUMMARY:✅ Facebook + X: SillyBaby: Baby-led weaning: gagging vs choking\
@@ -1311,7 +1311,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261202T080000Z
 DTEND:20261202T081500Z
 SUMMARY:✅ Facebook + X: StorageSavings: Self storage contract: what to c
@@ -1341,7 +1341,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261202T120000Z
 DTEND:20261202T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: TapTill: Card machine contract length
@@ -1378,7 +1378,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261202T170000Z
 DTEND:20261202T171500Z
 SUMMARY:✅ Facebook + X: TradesStation: Porch planning permission: the 3m
@@ -1409,7 +1409,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261203T080000Z
 DTEND:20261203T081500Z
 SUMMARY:✅ Facebook + X: TravelDeals: FCDO travel advice: what to check b
@@ -1437,7 +1437,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261203T120000Z
 DTEND:20261203T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: UK SEW: How to protect wool and yarn 
@@ -1471,7 +1471,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261203T170000Z
 DTEND:20261203T171500Z
 SUMMARY:✅ Facebook + X: ViralGadgets: How to get rid of old gadget batte
@@ -1500,7 +1500,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261204T080000Z
 DTEND:20261204T081500Z
 SUMMARY:✅ Facebook + X: VoucherVault: Buy now\, pay later and promo code
@@ -1530,7 +1530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261204T120000Z
 DTEND:20261204T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: BestVPNs: New devices for Christmas: 
@@ -1563,7 +1563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261204T170000Z
 DTEND:20261204T171500Z
 SUMMARY:✅ Facebook + X: BuildLaw: How to enforce an adjudicator's decisi
@@ -1592,7 +1592,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261205T080000Z
 DTEND:20261205T081500Z
 SUMMARY:✅ Facebook + X: CareCompass: Dental X-rays: how often you need t
@@ -1621,7 +1621,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261205T120000Z
 DTEND:20261205T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: CarHireDeals: Italy ZTL zones in a hi
@@ -1658,7 +1658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261205T170000Z
 DTEND:20261205T171500Z
 SUMMARY:✅ Facebook + X: CruiseDeals: Cruise delayed or cancelled: what r
@@ -1689,7 +1689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261206T080000Z
 DTEND:20261206T081500Z
 SUMMARY:✅ Facebook + X: DevisArtisans: Isolation des murs par l’intér
@@ -1719,7 +1719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261206T120000Z
 DTEND:20261206T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: DomCom Insure: Buying a house: when b
@@ -1758,20 +1758,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261206T170000Z
 DTEND:20261206T171500Z
-SUMMARY:🗓 Facebook + X: EnergySavers: Cold Weather Payment 2026/27: who
-  gets £25 and how it is triggered
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Sun\, 6 Dec 2026\, 17:00 (U
- K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: EnergyS
- avers (energysavers.shmor.ai)\nArticle: Cold Weather Payment 2026/27: who
-  gets £25 and how it is triggered\nLink: https://energysavers.shmor.ai/b
- log/cold-weather-payment-2026-27/\nKeywords: cold weather payment 2026\, 
- cold weather payment 2026/27\, cold weather payment £25\, who gets cold 
- weather payment\, cold weather payment postcode checker\, cold weather pa
- yment when is it paid\nHashtags:\n  Facebook: #Energy #Electricity #Energ
- ySavers #ShmorAI\n  X: #Energy #EnergySavers\n\n━━ Facebook post ━
+SUMMARY:✅ Facebook + X: EnergySavers: Cold Weather Payment 2026/27: who 
+ gets £25 and how it is triggered
+DESCRIPTION:Status: Published via Buffer\nWhen: Sun\, 6 Dec 2026\, 17:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: Energy
+ Savers (energysavers.shmor.ai)\nArticle: Cold Weather Payment 2026/27: wh
+ o gets £25 and how it is triggered\nLink: https://energysavers.shmor.ai/
+ blog/cold-weather-payment-2026-27/\nKeywords: cold weather payment 2026\,
+  cold weather payment 2026/27\, cold weather payment £25\, who gets cold
+  weather payment\, cold weather payment postcode checker\, cold weather p
+ ayment when is it paid\nHashtags:\n  Facebook: #Energy #Electricity #Ener
+ gySavers #ShmorAI\n  X: #Energy #EnergySavers\n\n━━ Facebook post ━
  ━\nCold Weather Payment 2026/27: who gets £25 and how it is triggered\
  n\nWho qualifies for the £25 payment\, the 0°C trigger\, when it is pai
  d and how to check your postcode.\n\nRead it on EnergySavers 👇\n\n#Ene
@@ -1786,50 +1786,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261207T080000Z
 DTEND:20261207T081500Z
-SUMMARY:🗓 Facebook + X: FullBars: Phone or broadband contract ending? W
- hat your provider must tell you
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Mon\, 7 Dec 2026\, 08:00 (U
- K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: FullBar
- s (fullbars.shmor.ai)\nArticle: Phone or broadband contract ending? What 
- your provider must tell you\nLink: https://fullbars.shmor.ai/blog/contrac
- t-ending-ofcom-notification-best-deal/\nKeywords: end of contract notific
- ation ofcom\, broadband contract ending\, mobile contract ending what to 
- do\, out of contract broadband price\, out of contract mobile phone uk\, 
- ofcom best tariff notification\nHashtags:\n  Facebook: #BroadbandContract
- Ending #FullBars #ShmorAI\n  X: #BroadbandContractEnding #FullBars\n\n━
- ━ Facebook post ━━\nPhone or broadband contract ending? What your p
- rovider must tell you\n\nOfcom rules: the 10 to 40 day end-of-contract al
- ert\, the yearly best-deal reminder and how to use them.\n\nRead it on Fu
- llBars 👇\n\n#BroadbandContractEnding #FullBars #ShmorAI\n\n━━ X po
- st ━━\nPhone or broadband contract ending? What your provider must te
- ll you\n\nOfcom rules: the 10 to 40 day end-of-contract alert\, the yearl
- y best-deal reminder and how to use them.\n\nhttps://fullbars.shmor.ai/bl
- og/contract-ending-ofcom-notification-best-deal/?utm_source=x&utm_medium=
- social&utm_campaign=autopost\n\n#BroadbandContractEnding #FullBars
+SUMMARY:✅ Facebook + X: FullBars: Phone or broadband contract ending? Wh
+ at your provider must tell you
+DESCRIPTION:Status: Published via Buffer\nWhen: Mon\, 7 Dec 2026\, 08:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: FullBa
+ rs (fullbars.shmor.ai)\nArticle: Phone or broadband contract ending? What
+  your provider must tell you\nLink: https://fullbars.shmor.ai/blog/contra
+ ct-ending-ofcom-notification-best-deal/\nKeywords: end of contract notifi
+ cation ofcom\, broadband contract ending\, mobile contract ending what to
+  do\, out of contract broadband price\, out of contract mobile phone uk\,
+  ofcom best tariff notification\nHashtags:\n  Facebook: #BroadbandContrac
+ tEnding #FullBars #ShmorAI\n  X: #BroadbandContractEnding #FullBars\n\n
+ ━━ Facebook post ━━\nPhone or broadband contract ending? What you
+ r provider must tell you\n\nOfcom rules: the 10 to 40 day end-of-contract
+  alert\, the yearly best-deal reminder and how to use them.\n\nRead it on
+  FullBars 👇\n\n#BroadbandContractEnding #FullBars #ShmorAI\n\n━━ X
+  post ━━\nPhone or broadband contract ending? What your provider must
+  tell you\n\nOfcom rules: the 10 to 40 day end-of-contract alert\, the ye
+ arly best-deal reminder and how to use them.\n\nhttps://fullbars.shmor.ai
+ /blog/contract-ending-ofcom-notification-best-deal/?utm_source=x&utm_medi
+ um=social&utm_campaign=autopost\n\n#BroadbandContractEnding #FullBars
 URL:https://fullbars.shmor.ai/blog/contract-ending-ofcom-notification-best
  -deal/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261207T120000Z
 DTEND:20261207T121500Z
-SUMMARY:🗓 Facebook + X + LinkedIn: HandwerkerFinder: Abnahme beim Handw
- erker: Ablauf\, Protokoll und Mängel richtig vermerken
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Mon\, 7 Dec 2026\, 12:00 (U
- K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (Al
- ex F Morgan)\nSite: HandwerkerFinder (handwerkerfinder.shmor.ai)\nArticle
- : Abnahme beim Handwerker: Ablauf\, Protokoll und Mängel richtig vermerk
- en\nLink: https://handwerkerfinder.shmor.ai/blog/abnahme-handwerker-check
- liste/\nKeywords: abnahme handwerker\, abnahme bauleistung verbraucher\, 
- abnahmeprotokoll handwerker\, abnahme § 640 bgb\, mängel bei abnahme vo
- rbehalten\, fiktive abnahme handwerker\nHashtags:\n  Facebook: #AbnahmeHa
- ndwerker #HandwerkerFinder #ShmorAI\n  X: #AbnahmeHandwerker #HandwerkerF
- inder\n  LinkedIn: #AbnahmeHandwerker #HandwerkerFinder #ShmorAI\n\n━
+SUMMARY:✅ Facebook + X + LinkedIn: HandwerkerFinder: Abnahme beim Handwe
+ rker: Ablauf\, Protokoll und Mängel richtig vermerken
+DESCRIPTION:Status: Published via Buffer\nWhen: Mon\, 7 Dec 2026\, 12:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (A
+ lex F Morgan)\nSite: HandwerkerFinder (handwerkerfinder.shmor.ai)\nArticl
+ e: Abnahme beim Handwerker: Ablauf\, Protokoll und Mängel richtig vermer
+ ken\nLink: https://handwerkerfinder.shmor.ai/blog/abnahme-handwerker-chec
+ kliste/\nKeywords: abnahme handwerker\, abnahme bauleistung verbraucher\,
+  abnahmeprotokoll handwerker\, abnahme § 640 bgb\, mängel bei abnahme v
+ orbehalten\, fiktive abnahme handwerker\nHashtags:\n  Facebook: #AbnahmeH
+ andwerker #HandwerkerFinder #ShmorAI\n  X: #AbnahmeHandwerker #Handwerker
+ Finder\n  LinkedIn: #AbnahmeHandwerker #HandwerkerFinder #ShmorAI\n\n━
  ━ Facebook post ━━\nAbnahme beim Handwerker: Ablauf\, Protokoll und
   Mängel richtig vermerken\n\nWas die Abnahme bedeutet\, wie Sie ein Prot
  okoll führen und Mängel sichern.\n\nJetzt lesen auf HandwerkerFinder 
@@ -1850,35 +1850,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261207T170000Z
 DTEND:20261207T171500Z
-SUMMARY:🗓 Facebook + X: HappyDaysOut: Seal pups at Donna Nook: how to p
- lan a family visit
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Mon\, 7 Dec 2026\, 17:00 (U
- K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: HappyDa
- ysOut (happydaysout.shmor.ai)\nArticle: Seal pups at Donna Nook: how to p
- lan a family visit\nLink: https://happydaysout.shmor.ai/blog/donna-nook-s
- eal-pups-family-visit/\nKeywords: donna nook seals\, donna nook seal pups
-  with kids\, donna nook seal season\, donna nook parking\, donna nook sea
- ls 2026\, seal pups lincolnshire\nHashtags:\n  Facebook: #DonnaNookSeals 
- #DonnaNookParking #SealPupsLincolnshire #HappyDaysOut #ShmorAI\n  X: #Don
- naNookSeals #HappyDaysOut\n\n━━ Facebook post ━━\nSeal pups at Do
- nna Nook: how to plan a family visit\n\nWhen\, where and how to visit the
-  Donna Nook grey seal colony with children\, and what to check first.\n\n
- Read it on HappyDaysOut 👇\n\n#DonnaNookSeals #DonnaNookParking #SealPu
- psLincolnshire #HappyDaysOut #ShmorAI\n\n━━ X post ━━\nSeal pups 
- at Donna Nook: how to plan a family visit\n\nWhen\, where and how to visi
- t the Donna Nook grey seal colony with children\, and what to check first
- .\n\nhttps://happydaysout.shmor.ai/blog/donna-nook-seal-pups-family-visit
- /?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#DonnaNookSeals
-  #HappyDaysOut
+SUMMARY:✅ Facebook + X: HappyDaysOut: Seal pups at Donna Nook: how to pl
+ an a family visit
+DESCRIPTION:Status: Published via Buffer\nWhen: Mon\, 7 Dec 2026\, 17:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: HappyD
+ aysOut (happydaysout.shmor.ai)\nArticle: Seal pups at Donna Nook: how to 
+ plan a family visit\nLink: https://happydaysout.shmor.ai/blog/donna-nook-
+ seal-pups-family-visit/\nKeywords: donna nook seals\, donna nook seal pup
+ s with kids\, donna nook seal season\, donna nook parking\, donna nook se
+ als 2026\, seal pups lincolnshire\nHashtags:\n  Facebook: #DonnaNookSeals
+  #DonnaNookParking #SealPupsLincolnshire #HappyDaysOut #ShmorAI\n  X: #Do
+ nnaNookSeals #HappyDaysOut\n\n━━ Facebook post ━━\nSeal pups at D
+ onna Nook: how to plan a family visit\n\nWhen\, where and how to visit th
+ e Donna Nook grey seal colony with children\, and what to check first.\n\
+ nRead it on HappyDaysOut 👇\n\n#DonnaNookSeals #DonnaNookParking #SealP
+ upsLincolnshire #HappyDaysOut #ShmorAI\n\n━━ X post ━━\nSeal pups
+  at Donna Nook: how to plan a family visit\n\nWhen\, where and how to vis
+ it the Donna Nook grey seal colony with children\, and what to check firs
+ t.\n\nhttps://happydaysout.shmor.ai/blog/donna-nook-seal-pups-family-visi
+ t/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#DonnaNookSeal
+ s #HappyDaysOut
 URL:https://happydaysout.shmor.ai/blog/donna-nook-seal-pups-family-visit/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261208T080000Z
 DTEND:20261208T081500Z
 SUMMARY:🗓 Facebook + X: HotelHero: Accessible hotel rooms in the UK: yo
@@ -1908,7 +1908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261208T120000Z
 DTEND:20261208T121500Z
 SUMMARY:🗓 Facebook + X + LinkedIn: LocalPlumbers: Frozen condensate pip
@@ -1946,136 +1946,132 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261208T170000Z
 DTEND:20261208T171500Z
-SUMMARY:📝 Facebook + X: OnBusLaw: How to check a trademark before you n
+SUMMARY:🗓 Facebook + X: OnBusLaw: How to check a trademark before you n
  ame your business or shop
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Tue\, 8 Dec 2026\, 17
- :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: O
- nBusLaw (onbuslaw.shmor.ai)\nArticle: How to check a trademark before you
-  name your business or shop\nLink: https://onbuslaw.shmor.ai/blog/check-t
- rademark-before-naming-your-business/\nKeywords: check trademark before n
- aming business\, trademark search free\, how to search for a trademark\, 
- is my business name trademarked\, uk trade mark search ipo\, uspto tradem
- ark search\nHashtags:\n  Facebook: #TrademarkSearchFree #UsptoTrademarkSe
- arch #OnBusLaw #ShmorAI\n  X: #TrademarkSearchFree #OnBusLaw\n\n━━ Fa
- cebook post ━━\nHow to check a trademark before you name your busines
- s or shop\n\nFree official trademark searches in the UK\, US and EU\, wha
- t to look for\, and why a clear result is not a guarantee.\n\nRead it on 
- OnBusLaw 👇\n\n#TrademarkSearchFree #UsptoTrademarkSearch #OnBusLaw #Sh
- morAI\n\n━━ X post ━━\nHow to check a trademark before you name y
- our business or shop\n\nFree official trademark searches in the UK\, US a
- nd EU\, what to look for\, and why a clear result is not a guarantee.\n\n
- https://onbuslaw.shmor.ai/blog/check-trademark-before-naming-your-busines
- s/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#TrademarkSear
- chFree #OnBusLaw
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Tue\, 8 Dec 2026\, 17:00 (U
+ K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: OnBusLa
+ w (onbuslaw.shmor.ai)\nArticle: How to check a trademark before you name 
+ your business or shop\nLink: https://onbuslaw.shmor.ai/blog/check-tradema
+ rk-before-naming-your-business/\nKeywords: check trademark before naming 
+ business\, trademark search free\, how to search for a trademark\, is my 
+ business name trademarked\, uk trade mark search ipo\, uspto trademark se
+ arch\nHashtags:\n  Facebook: #TrademarkSearchFree #UsptoTrademarkSearch #
+ OnBusLaw #ShmorAI\n  X: #TrademarkSearchFree #OnBusLaw\n\n━━ Facebook
+  post ━━\nHow to check a trademark before you name your business or s
+ hop\n\nFree official trademark searches in the UK\, US and EU\, what to l
+ ook for\, and why a clear result is not a guarantee.\n\nRead it on OnBusL
+ aw 👇\n\n#TrademarkSearchFree #UsptoTrademarkSearch #OnBusLaw #ShmorAI\
+ n\n━━ X post ━━\nHow to check a trademark before you name your bu
+ siness or shop\n\nFree official trademark searches in the UK\, US and EU\
+ , what to look for\, and why a clear result is not a guarantee.\n\nhttps:
+ //onbuslaw.shmor.ai/blog/check-trademark-before-naming-your-business/?utm
+ _source=x&utm_medium=social&utm_campaign=autopost\n\n#TrademarkSearchFree
+  #OnBusLaw
 URL:https://onbuslaw.shmor.ai/blog/check-trademark-before-naming-your-busi
  ness/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261209T080000Z
 DTEND:20261209T081500Z
-SUMMARY:📝 Facebook + X: PetSavings: Looking after rabbits in winter: hu
+SUMMARY:🗓 Facebook + X: PetSavings: Looking after rabbits in winter: hu
  tch\, water\, bedding and when to bring them in
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Wed\, 9 Dec 2026\, 08
- :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: P
- etSavings (petsavings.shmor.ai)\nArticle: Looking after rabbits in winter
- : hutch\, water\, bedding and when to bring them in\nLink: https://petsav
- ings.shmor.ai/blog/rabbits-in-winter-hutch-water-bedding/\nKeywords: rabb
- its in winter\, rabbit winter care\, how to keep rabbits warm in winter\,
-  outdoor rabbit hutch winter\, rabbit hutch insulation\, can rabbits live
-  outside in winter\nHashtags:\n  Facebook: #RabbitsInWinter #RabbitWinter
- Care #RabbitHutchInsulation #PetSavings #ShmorAI\n  X: #RabbitsInWinter #
- PetSavings\n\n━━ Facebook post ━━\nLooking after rabbits in winte
- r: hutch\, water\, bedding and when to bring them in\n\nFrozen water\, we
- t bedding and draughty hutches: winter rabbit care\, based on RSPCA advic
- e.\n\nRead it on PetSavings 👇\n\n#RabbitsInWinter #RabbitWinterCare #R
- abbitHutchInsulation #PetSavings #ShmorAI\n\n━━ X post ━━\nLookin
- g after rabbits in winter: hutch\, water\, bedding and when to bring them
-  in\n\nFrozen water\, wet bedding and draughty hutches: winter rabbit car
- e\, based on RSPCA advice.\n\nhttps://petsavings.shmor.ai/blog/rabbits-in
- -winter-hutch-water-bedding/?utm_source=x&utm_medium=social&utm_campaign=
- autopost\n\n#RabbitsInWinter #PetSavings
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Wed\, 9 Dec 2026\, 08:00 (U
+ K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: PetSavi
+ ngs (petsavings.shmor.ai)\nArticle: Looking after rabbits in winter: hutc
+ h\, water\, bedding and when to bring them in\nLink: https://petsavings.s
+ hmor.ai/blog/rabbits-in-winter-hutch-water-bedding/\nKeywords: rabbits in
+  winter\, rabbit winter care\, how to keep rabbits warm in winter\, outdo
+ or rabbit hutch winter\, rabbit hutch insulation\, can rabbits live outsi
+ de in winter\nHashtags:\n  Facebook: #RabbitsInWinter #RabbitWinterCare #
+ RabbitHutchInsulation #PetSavings #ShmorAI\n  X: #RabbitsInWinter #PetSav
+ ings\n\n━━ Facebook post ━━\nLooking after rabbits in winter: hut
+ ch\, water\, bedding and when to bring them in\n\nFrozen water\, wet bedd
+ ing and draughty hutches: winter rabbit care\, based on RSPCA advice.\n\n
+ Read it on PetSavings 👇\n\n#RabbitsInWinter #RabbitWinterCare #RabbitH
+ utchInsulation #PetSavings #ShmorAI\n\n━━ X post ━━\nLooking afte
+ r rabbits in winter: hutch\, water\, bedding and when to bring them in\n\
+ nFrozen water\, wet bedding and draughty hutches: winter rabbit care\, ba
+ sed on RSPCA advice.\n\nhttps://petsavings.shmor.ai/blog/rabbits-in-winte
+ r-hutch-water-bedding/?utm_source=x&utm_medium=social&utm_campaign=autopo
+ st\n\n#RabbitsInWinter #PetSavings
 URL:https://petsavings.shmor.ai/blog/rabbits-in-winter-hutch-water-bedding
  /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261209T120000Z
 DTEND:20261209T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: ProFinders: Disciplinary procedure s
+SUMMARY:🗓 Facebook + X + LinkedIn: ProFinders: Disciplinary procedure s
  tep by step: what UK employers should do
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Wed\, 9 Dec 2026\, 12
- :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linked
- In (Alex F Morgan)\nSite: ProFinders (profinders.shmor.ai)\nArticle: Disc
- iplinary procedure step by step: what UK employers should do\nLink: https
- ://profinders.shmor.ai/blog/disciplinary-procedure-step-by-step-uk-employ
- ers/\nKeywords: disciplinary procedure uk\, acas disciplinary procedure s
- teps\, how to run a disciplinary hearing\, disciplinary meeting right to 
- be accompanied\, acas code of practice disciplinary\, disciplinary letter
-  employer\nHashtags:\n  Facebook: #DisciplinaryProcedureUK #ProFinders #S
- hmorAI\n  X: #DisciplinaryProcedureUK #ProFinders\n  LinkedIn: #Disciplin
- aryProcedureUK #ProFinders #ShmorAI\n\n━━ Facebook post ━━\nDisci
- plinary procedure step by step: what UK employers should do\n\nInvestigat
- e\, write\, hold a meeting\, decide\, allow an appeal: the Acas Code step
- s for a fair disciplinary process.\n\nRead it on ProFinders 👇\n\n#Disc
- iplinaryProcedureUK #ProFinders #ShmorAI\n\n━━ X post ━━\nDiscipl
- inary procedure step by step: what UK employers should do\n\nInvestigate\
- , write\, hold a meeting\, decide\, allow an appeal: the Acas Code steps 
- for a fair disciplinary process.\n\nhttps://profinders.shmor.ai/blog/disc
- iplinary-procedure-step-by-step-uk-employers/?utm_source=x&utm_medium=soc
- ial&utm_campaign=autopost\n\n#DisciplinaryProcedureUK #ProFinders\n\n━
- ━ LinkedIn post ━━\nDisciplinary procedure step by step: what UK em
- ployers should do\n\nInvestigate\, write\, hold a meeting\, decide\, allo
- w an appeal: the Acas Code steps for a fair disciplinary process.\n\nRead
-  it on ProFinders: https://profinders.shmor.ai/blog/disciplinary-procedur
- e-step-by-step-uk-employers/?utm_source=linkedin&utm_medium=social&utm_ca
- mpaign=autopost\n\n#DisciplinaryProcedureUK #ProFinders #ShmorAI
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Wed\, 9 Dec 2026\, 12:00 (U
+ K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (Al
+ ex F Morgan)\nSite: ProFinders (profinders.shmor.ai)\nArticle: Disciplina
+ ry procedure step by step: what UK employers should do\nLink: https://pro
+ finders.shmor.ai/blog/disciplinary-procedure-step-by-step-uk-employers/\n
+ Keywords: disciplinary procedure uk\, acas disciplinary procedure steps\,
+  how to run a disciplinary hearing\, disciplinary meeting right to be acc
+ ompanied\, acas code of practice disciplinary\, disciplinary letter emplo
+ yer\nHashtags:\n  Facebook: #DisciplinaryProcedureUK #ProFinders #ShmorAI
+ \n  X: #DisciplinaryProcedureUK #ProFinders\n  LinkedIn: #DisciplinaryPro
+ cedureUK #ProFinders #ShmorAI\n\n━━ Facebook post ━━\nDisciplinar
+ y procedure step by step: what UK employers should do\n\nInvestigate\, wr
+ ite\, hold a meeting\, decide\, allow an appeal: the Acas Code steps for 
+ a fair disciplinary process.\n\nRead it on ProFinders 👇\n\n#Disciplina
+ ryProcedureUK #ProFinders #ShmorAI\n\n━━ X post ━━\nDisciplinary 
+ procedure step by step: what UK employers should do\n\nInvestigate\, writ
+ e\, hold a meeting\, decide\, allow an appeal: the Acas Code steps for a 
+ fair disciplinary process.\n\nhttps://profinders.shmor.ai/blog/disciplina
+ ry-procedure-step-by-step-uk-employers/?utm_source=x&utm_medium=social&ut
+ m_campaign=autopost\n\n#DisciplinaryProcedureUK #ProFinders\n\n━━ Lin
+ kedIn post ━━\nDisciplinary procedure step by step: what UK employers
+  should do\n\nInvestigate\, write\, hold a meeting\, decide\, allow an ap
+ peal: the Acas Code steps for a fair disciplinary process.\n\nRead it on 
+ ProFinders: https://profinders.shmor.ai/blog/disciplinary-procedure-step-
+ by-step-uk-employers/?utm_source=linkedin&utm_medium=social&utm_campaign=
+ autopost\n\n#DisciplinaryProcedureUK #ProFinders #ShmorAI
 URL:https://profinders.shmor.ai/blog/disciplinary-procedure-step-by-step-u
  k-employers/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261209T170000Z
 DTEND:20261209T171500Z
-SUMMARY:📝 Facebook + X: ProSourced: UK VAT registration threshold: when
+SUMMARY:🗓 Facebook + X: ProSourced: UK VAT registration threshold: when
   to register and when to get help
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Wed\, 9 Dec 2026\, 17
- :00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: P
- roSourced (prosourced.shmor.ai)\nArticle: UK VAT registration threshold: 
- when to register and when to get help\nLink: https://prosourced.shmor.ai/
- blog/uk-vat-registration-threshold-90000/\nKeywords: vat registration thr
- eshold uk\, vat threshold 90000\, when to register for vat\, uk vat thres
- hold 2026\, vat taxable turnover\, register for vat 30 days\nHashtags:\n 
-  Facebook: #VATTaxableTurnover #ProSourced #ShmorAI\n  X: #VATTaxableTurn
- over #ProSourced\n\n━━ Facebook post ━━\nUK VAT registration thre
- shold: when to register and when to get help\n\nThe £90\,000 UK VAT thre
- shold\, what counts as taxable turnover\, the 30-day rules and when to br
- ing in an accountant.\n\nRead it on ProSourced 👇\n\n#VATTaxableTurnove
- r #ProSourced #ShmorAI\n\n━━ X post ━━\nUK VAT registration thres
- hold: when to register and when to get help\n\nThe £90\,000 UK VAT thres
- hold\, what counts as taxable turnover\, the 30-day rules and when to bri
- ng in an accountant.\n\nhttps://prosourced.shmor.ai/blog/uk-vat-registrat
- ion-threshold-90000/?utm_source=x&utm_medium=social&utm_campaign=autopost
- \n\n#VATTaxableTurnover #ProSourced
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Wed\, 9 Dec 2026\, 17:00 (U
+ K time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: ProSour
+ ced (prosourced.shmor.ai)\nArticle: UK VAT registration threshold: when t
+ o register and when to get help\nLink: https://prosourced.shmor.ai/blog/u
+ k-vat-registration-threshold-90000/\nKeywords: vat registration threshold
+  uk\, vat threshold 90000\, when to register for vat\, uk vat threshold 2
+ 026\, vat taxable turnover\, register for vat 30 days\nHashtags:\n  Faceb
+ ook: #VATTaxableTurnover #ProSourced #ShmorAI\n  X: #VATTaxableTurnover #
+ ProSourced\n\n━━ Facebook post ━━\nUK VAT registration threshold:
+  when to register and when to get help\n\nThe £90\,000 UK VAT threshold\
+ , what counts as taxable turnover\, the 30-day rules and when to bring in
+  an accountant.\n\nRead it on ProSourced 👇\n\n#VATTaxableTurnover #Pro
+ Sourced #ShmorAI\n\n━━ X post ━━\nUK VAT registration threshold: 
+ when to register and when to get help\n\nThe £90\,000 UK VAT threshold\,
+  what counts as taxable turnover\, the 30-day rules and when to bring in 
+ an accountant.\n\nhttps://prosourced.shmor.ai/blog/uk-vat-registration-th
+ reshold-90000/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#V
+ ATTaxableTurnover #ProSourced
 URL:https://prosourced.shmor.ai/blog/uk-vat-registration-threshold-90000/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261210T080000Z
 DTEND:20261210T081500Z
 SUMMARY:📝 Facebook + X: SillyBaby: Vitamin D for babies: who needs drop
@@ -2104,7 +2100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261210T120000Z
 DTEND:20261210T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: StorageSavings: Fallen behind on sel
@@ -2142,7 +2138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261210T170000Z
 DTEND:20261210T171500Z
 SUMMARY:📝 Facebook + X: TapTill: When does the money from a card machin
@@ -2173,7 +2169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261211T080000Z
 DTEND:20261211T081500Z
 SUMMARY:📝 Facebook + X: TradesStation: Missing Building Regulations com
@@ -2205,7 +2201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261211T120000Z
 DTEND:20261211T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: TravelDeals: The Schengen 90/180 day
@@ -2242,7 +2238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261211T170000Z
 DTEND:20261211T171500Z
 SUMMARY:📝 Facebook + X: UK SEW: Sewing children's nightwear: the UK fla
@@ -2272,7 +2268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261212T080000Z
 DTEND:20261212T081500Z
 SUMMARY:📝 Facebook + X: ViralGadgets: Qi2 wireless charging explained: 
@@ -2301,7 +2297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261212T120000Z
 DTEND:20261212T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: VoucherVault: Can you stack promo co
@@ -2337,7 +2333,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261212T170000Z
 DTEND:20261212T171500Z
 SUMMARY:📝 Facebook + X: BestVPNs: VPN split tunneling: what it does\, t
@@ -2366,7 +2362,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261213T080000Z
 DTEND:20261213T081500Z
 SUMMARY:📝 Facebook + X: BuildLaw: The Scheme for Construction Contracts
@@ -2398,7 +2394,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261213T120000Z
 DTEND:20261213T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: CareCompass: Two dental plans: how c
@@ -2436,7 +2432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261213T170000Z
 DTEND:20261213T171500Z
 SUMMARY:📝 Facebook + X: CarHireDeals: Child car seats in a hire car: UK
@@ -2463,7 +2459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261214T080000Z
 DTEND:20261214T081500Z
 SUMMARY:📝 Facebook + X: CruiseDeals: Seasickness on a cruise: how to pr
@@ -2493,7 +2489,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261214T120000Z
 DTEND:20261214T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: DevisArtisans: Affichage du permis d
@@ -2531,7 +2527,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261214T170000Z
 DTEND:20261214T171500Z
 SUMMARY:📝 Facebook + X: DomCom Insure: How to complain about your insur
@@ -2561,7 +2557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261215080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261215T080000Z
 DTEND:20261215T081500Z
 SUMMARY:📝 Facebook + X: EnergySavers: Boiler Upgrade Scheme: how the £
@@ -2592,7 +2588,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261215120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261215T120000Z
 DTEND:20261215T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: FullBars: Broadband automatic compen
@@ -2628,7 +2624,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261215170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261215T170000Z
 DTEND:20261215T171500Z
 SUMMARY:📝 Facebook + X: HandwerkerFinder: Wasserleitungen und Außenwas
@@ -2658,7 +2654,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261216080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261216T080000Z
 DTEND:20261216T081500Z
 SUMMARY:📝 Facebook + X: HappyDaysOut: Historic Scotland family membersh
@@ -2689,7 +2685,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261216120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261216T120000Z
 DTEND:20261216T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: HotelHero: Hotel complaint in the UK
@@ -2724,7 +2720,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261216170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261216T170000Z
 DTEND:20261216T171500Z
 SUMMARY:📝 Facebook + X: LocalPlumbers: Radiator cold at the top? How to
@@ -2755,7 +2751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261217080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261217T080000Z
 DTEND:20261217T081500Z
 SUMMARY:📝 Facebook + X: OnBusLaw: Buy now pay later rules: what changed
@@ -2784,7 +2780,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261217120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261217T120000Z
 DTEND:20261217T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: PetSavings: Feeding raw dog food: th
@@ -2819,7 +2815,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261217170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261217T170000Z
 DTEND:20261217T171500Z
 SUMMARY:📝 Facebook + X: ProFinders: HR consultant or employment lawyer:
@@ -2849,7 +2845,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261218080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261218T080000Z
 DTEND:20261218T081500Z
 SUMMARY:📝 Facebook + X: ProSourced: Self Assessment deadline 31 January
@@ -2880,7 +2876,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261218120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261218T120000Z
 DTEND:20261218T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: SillyBaby: Nappy rash: what causes i
@@ -2915,7 +2911,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261218170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261218T170000Z
 DTEND:20261218T171500Z
 SUMMARY:📝 Facebook + X: StorageSavings: Self storage VAT: do you pay VA
@@ -2944,7 +2940,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261219080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261219T080000Z
 DTEND:20261219T081500Z
 SUMMARY:📝 Facebook + X: TapTill: The PSR's card scheme fees decision: w
@@ -2974,7 +2970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261219120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261219T120000Z
 DTEND:20261219T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: TradesStation: How to compare builde
@@ -3012,7 +3008,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261219170000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261219T170000Z
 DTEND:20261219T171500Z
 SUMMARY:📝 Facebook + X: TravelDeals: ESTA for UK travellers: how to app
@@ -3040,7 +3036,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261220080000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261220T080000Z
 DTEND:20261220T081500Z
 SUMMARY:📝 Facebook + X: UK SEW: How to wash a wool jumper or hand-knit 
@@ -3068,7 +3064,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261220120000000@shmor.ai
-DTSTAMP:20261206T155250Z
+DTSTAMP:20261207T200337Z
 DTSTART:20261220T120000Z
 DTEND:20261220T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: ViralGadgets: Hoverboards and e-scoo
@@ -3102,6 +3098,134 @@ DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
  alGadgets #ShmorAI
 URL:https://viralgadgets.shmor.ai/blog/hoverboard-e-scooter-gifts-safety-c
  heck/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261220170000000@shmor.ai
+DTSTAMP:20261207T200337Z
+DTSTART:20261220T170000Z
+DTEND:20261220T171500Z
+SUMMARY:📝 Facebook + X: VoucherVault: Gift card rules: expiry dates\, f
+ ees and how to get full value
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Sun\, 20 Dec 2026\, 1
+ 7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
+ VoucherVault (vouchervault.shmor.ai)\nArticle: Gift card rules: expiry da
+ tes\, fees and how to get full value\nLink: https://vouchervault.shmor.ai
+ /blog/gift-card-rules-expiry-fees-use-them/\nKeywords: gift card rules\, 
+ gift card expiration law\, do gift cards expire\, gift card fees\, gift c
+ ard inactivity fee\, five year gift card law\nHashtags:\n  Facebook: #Gif
+ tCardRules #GiftCardFees #VoucherVault #ShmorAI\n  X: #GiftCardRules #Vou
+ cherVault\n\n━━ Facebook post ━━\nGift card rules: expiry dates\,
+  fees and how to get full value\n\nFederal US gift card rules on expiry a
+ nd fees\, plus tips to avoid losing value.\n\nRead it on VoucherVault 
+ 👇\n\n#GiftCardRules #GiftCardFees #VoucherVault #ShmorAI\n\n━━ X p
+ ost ━━\nGift card rules: expiry dates\, fees and how to get full valu
+ e\n\nFederal US gift card rules on expiry and fees\, plus tips to avoid l
+ osing value.\n\nhttps://vouchervault.shmor.ai/blog/gift-card-rules-expiry
+ -fees-use-them/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#
+ GiftCardRules #VoucherVault
+URL:https://vouchervault.shmor.ai/blog/gift-card-rules-expiry-fees-use-the
+ m/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261221080000000@shmor.ai
+DTSTAMP:20261207T200337Z
+DTSTART:20261221T080000Z
+DTEND:20261221T081500Z
+SUMMARY:📝 Facebook + X: BestVPNs: VPN app permissions and privacy polic
+ ies: what to check before you install
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Mon\, 21 Dec 2026\, 0
+ 8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
+ BestVPNs (bestvpns.shmor.ai)\nArticle: VPN app permissions and privacy po
+ licies: what to check before you install\nLink: https://bestvpns.shmor.ai
+ /blog/vpn-app-permissions-privacy-policy-checklist/\nKeywords: vpn app pe
+ rmissions\, vpn privacy policy\, is my vpn safe\, how to choose a vpn app
+ \, check vpn before installing\, vpn data sharing\nHashtags:\n  Facebook:
+  #VPNAppPermissions #VPNPrivacyPolicy #VPNDataSharing #BestVPNs #ShmorAI\
+ n  X: #VPNAppPermissions #BestVPNs\n\n━━ Facebook post ━━\nVPN ap
+ p permissions and privacy policies: what to check before you install\n\nA
+  plain-English checklist for judging a VPN app's permissions\, privacy po
+ licy and encryption.\n\nRead it on BestVPNs 👇\n\n#VPNAppPermissions #V
+ PNPrivacyPolicy #VPNDataSharing #BestVPNs #ShmorAI\n\n━━ X post ━
+ ━\nVPN app permissions and privacy policies: what to check before you i
+ nstall\n\nA plain-English checklist for judging a VPN app's permissions\,
+  privacy policy and encryption.\n\nhttps://bestvpns.shmor.ai/blog/vpn-app
+ -permissions-privacy-policy-checklist/?utm_source=x&utm_medium=social&utm
+ _campaign=autopost\n\n#VPNAppPermissions #BestVPNs
+URL:https://bestvpns.shmor.ai/blog/vpn-app-permissions-privacy-policy-chec
+ klist/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261221120000000@shmor.ai
+DTSTAMP:20261207T200337Z
+DTSTART:20261221T120000Z
+DTEND:20261221T121500Z
+SUMMARY:📝 Facebook + X + LinkedIn: BuildLaw: Construction payment deadl
+ ines over Christmas 2026: how the days are counted
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Mon\, 21 Dec 2026\, 1
+ 2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
+ dIn (Alex F Morgan)\nSite: BuildLaw (buildlaw.shmor.ai)\nArticle: Constru
+ ction payment deadlines over Christmas 2026: how the days are counted\nLi
+ nk: https://buildlaw.shmor.ai/blog/construction-payment-deadlines-christm
+ as/\nKeywords: construction payment deadlines christmas\, payment notice 
+ christmas\, pay less notice bank holiday\, construction act section 116\,
+  how to count days construction act\, construction act bank holidays\nHas
+ htags:\n  Facebook: #PaymentNoticeChristmas #BuildLaw #ShmorAI\n  X: #Pay
+ mentNoticeChristmas #BuildLaw\n  LinkedIn: #PaymentNoticeChristmas #Build
+ Law #ShmorAI\n\n━━ Facebook post ━━\nConstruction payment deadlin
+ es over Christmas 2026: how the days are counted\n\nWhich days count over
+  Christmas 2026? How section 116 of the Construction Act works\, with a w
+ orked payment-notice example.\n\nRead it on BuildLaw 👇\n\n#PaymentNoti
+ ceChristmas #BuildLaw #ShmorAI\n\n━━ X post ━━\nConstruction paym
+ ent deadlines over Christmas 2026: how the days are counted\n\nWhich days
+  count over Christmas 2026? How section 116 of the Construction Act works
+ \, with a worked payment-notice example.\n\nhttps://buildlaw.shmor.ai/blo
+ g/construction-payment-deadlines-christmas/?utm_source=x&utm_medium=socia
+ l&utm_campaign=autopost\n\n#PaymentNoticeChristmas #BuildLaw\n\n━━ Li
+ nkedIn post ━━\nConstruction payment deadlines over Christmas 2026: h
+ ow the days are counted\n\nWhich days count over Christmas 2026? How sect
+ ion 116 of the Construction Act works\, with a worked payment-notice exam
+ ple.\n\nRead it on BuildLaw: https://buildlaw.shmor.ai/blog/construction-
+ payment-deadlines-christmas/?utm_source=linkedin&utm_medium=social&utm_ca
+ mpaign=autopost\n\n#PaymentNoticeChristmas #BuildLaw #ShmorAI
+URL:https://buildlaw.shmor.ai/blog/construction-payment-deadlines-christma
+ s/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261221170000000@shmor.ai
+DTSTAMP:20261207T200337Z
+DTSTART:20261221T170000Z
+DTEND:20261221T171500Z
+SUMMARY:📝 Facebook + X: CareCompass: Medicare Advantage Open Enrollment
+  Period: your January to March second chance
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Mon\, 21 Dec 2026\, 1
+ 7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
+ CareCompass (carecompass.shmor.ai)\nArticle: Medicare Advantage Open Enro
+ llment Period: your January to March second chance\nLink: https://carecom
+ pass.shmor.ai/blog/medicare-advantage-open-enrollment-jan-mar/\nKeywords:
+  medicare advantage open enrollment period\, medicare advantage open enro
+ llment 2027\, medicare open enrollment january to march\, switch medicare
+  advantage plan after december 7\, leave medicare advantage return to ori
+ ginal medicare\, ma oep\nHashtags:\n  Facebook: #MaOep #CareCompass #Shmo
+ rAI\n  X: #MaOep #CareCompass\n\n━━ Facebook post ━━\nMedicare Ad
+ vantage Open Enrollment Period: your January to March second chance\n\nIf
+  you have a Medicare Advantage plan you get one change between Jan 1 and 
+ Mar 31. Here is who qualifies and what's allowed.\n\nRead it on CareCompa
+ ss 👇\n\n#MaOep #CareCompass #ShmorAI\n\n━━ X post ━━\nMedicare
+  Advantage Open Enrollment Period: your January to March second chance\n\
+ nIf you have a Medicare Advantage plan you get one change between Jan 1 a
+ nd Mar 31. Here is who qualifies and what's allowed.\n\nhttps://carecompa
+ ss.shmor.ai/blog/medicare-advantage-open-enrollment-jan-mar/?utm_source=x
+ &utm_medium=social&utm_campaign=autopost\n\n#MaOep #CareCompass
+URL:https://carecompass.shmor.ai/blog/medicare-advantage-open-enrollment-j
+ an-mar/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
