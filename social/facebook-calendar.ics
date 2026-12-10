@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:shmor-20261117184500000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261117T184500Z
 DTEND:20261117T190000Z
 SUMMARY:✅ Facebook + X + LinkedIn: BestVPNs: How to test your VPN for IP
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261118T080000Z
 DTEND:20261118T081500Z
 SUMMARY:✅ Facebook + X: BuildLaw: Are construction retentions being bann
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261118T120000Z
 DTEND:20261118T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: CareCompass: Medicare open enrollment
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261118170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261118T170000Z
 DTEND:20261118T171500Z
 SUMMARY:✅ Facebook + X: CarHireDeals: Dubai car rental
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261119T080000Z
 DTEND:20261119T081500Z
 SUMMARY:✅ Facebook + X: CruiseDeals: Christmas and New Year cruises: fes
@@ -149,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261119T120000Z
 DTEND:20261119T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: DevisArtisans: Audit énergétique :
@@ -185,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261119170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261119T170000Z
 DTEND:20261119T171500Z
 SUMMARY:✅ Facebook + X: DomCom Insure: Christmas gifts and your contents
@@ -213,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261120T080000Z
 DTEND:20261120T081500Z
 SUMMARY:✅ Facebook + X: EnergySavers: Energy price cap January 2027: whe
@@ -241,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261120T120000Z
 DTEND:20261120T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: FullBars: How to switch mobile provid
@@ -274,7 +274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261120170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261120T170000Z
 DTEND:20261120T171500Z
 SUMMARY:✅ Facebook + X: HandwerkerFinder: Drei Angebote einholen und fai
@@ -300,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261121T080000Z
 DTEND:20261121T081500Z
 SUMMARY:✅ Facebook + X: HappyDaysOut: An advent calendar of days out
@@ -325,7 +325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261121T120000Z
 DTEND:20261121T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: HotelHero: UK visitor levy: what Edin
@@ -362,7 +362,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261121170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261121T170000Z
 DTEND:20261121T171500Z
 SUMMARY:✅ Facebook + X: LocalPlumbers: Frozen pipes: what to do\, and wh
@@ -388,7 +388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261122T080000Z
 DTEND:20261122T081500Z
 SUMMARY:✅ Facebook + X: OnBusLaw: Selling on Vinted or eBay: when platfo
@@ -418,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261122T120000Z
 DTEND:20261122T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: PetSavings: Pet insurance: pre-existi
@@ -454,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261122170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261122T170000Z
 DTEND:20261122T171500Z
 SUMMARY:✅ Facebook + X: ProFinders: Employment Rights Act 2025: the date
@@ -482,7 +482,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261123T080000Z
 DTEND:20261123T081500Z
 SUMMARY:✅ Facebook + X: ProSourced: Making Tax Digital for Income Tax: d
@@ -510,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261123T120000Z
 DTEND:20261123T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: SillyBaby: Winter baby care: cosy\, s
@@ -540,7 +540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261123170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261123T170000Z
 DTEND:20261123T171500Z
 SUMMARY:✅ Facebook + X: StorageSavings: Storing a car for winter: SORN\,
@@ -568,7 +568,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261124T080000Z
 DTEND:20261124T081500Z
 SUMMARY:✅ Facebook + X: TapTill: Card chargebacks: how they work and wha
@@ -596,7 +596,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261124T120000Z
 DTEND:20261124T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: TradesStation: Replacement windows an
@@ -633,7 +633,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261124170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261124T170000Z
 DTEND:20261124T171500Z
 SUMMARY:✅ Facebook + X: TravelDeals: Black Friday travel deals: how to t
@@ -663,7 +663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261125T080000Z
 DTEND:20261125T081500Z
 SUMMARY:✅ Facebook + X: UK SEW: How to mend clothes: simple sewing repai
@@ -689,7 +689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261125T120000Z
 DTEND:20261125T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: ViralGadgets: Cheap chargers and powe
@@ -724,7 +724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261125170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261125T170000Z
 DTEND:20261125T171500Z
 SUMMARY:✅ Facebook + X: VoucherVault: Black Friday fake discounts: how t
@@ -752,7 +752,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261126T080000Z
 DTEND:20261126T081500Z
 SUMMARY:✅ Facebook + X: BestVPNs: Black Friday and Cyber Monday VPN deal
@@ -779,7 +779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261126T120000Z
 DTEND:20261126T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: BuildLaw: Late payment interest on co
@@ -816,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261126170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261126T170000Z
 DTEND:20261126T171500Z
 SUMMARY:✅ Facebook + X: CareCompass: Using FSA and HSA money for dental 
@@ -842,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261127T080000Z
 DTEND:20261127T081500Z
 SUMMARY:✅ Facebook + X: CarHireDeals: Car hire excess and collision dama
@@ -873,7 +873,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261127T120000Z
 DTEND:20261127T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: CruiseDeals: Barcelona's cruise passe
@@ -912,7 +912,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261127170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261127T170000Z
 DTEND:20261127T171500Z
 SUMMARY:✅ Facebook + X: DevisArtisans: Monoxyde de carbone : comment é
@@ -942,7 +942,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261128T080000Z
 DTEND:20261128T081500Z
 SUMMARY:✅ Facebook + X: DomCom Insure: Home emergency cover explained: w
@@ -970,7 +970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261128T120000Z
 DTEND:20261128T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: EnergySavers: Winter Fuel Payment 202
@@ -1005,7 +1005,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261128170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261128T170000Z
 DTEND:20261128T171500Z
 SUMMARY:✅ Facebook + X: FullBars: Slow broadband: how to use Ofcom’s s
@@ -1033,7 +1033,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261129T080000Z
 DTEND:20261129T081500Z
 SUMMARY:✅ Facebook + X: HandwerkerFinder: Rauchmelderpflicht: Welche Rä
@@ -1063,7 +1063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261129T120000Z
 DTEND:20261129T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: HappyDaysOut: Christmas light trails 
@@ -1097,7 +1097,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261129170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261129T170000Z
 DTEND:20261129T171500Z
 SUMMARY:✅ Facebook + X: HotelHero: Hotel booking scams: how to spot fake
@@ -1127,7 +1127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261130T080000Z
 DTEND:20261130T081500Z
 SUMMARY:✅ Facebook + X: LocalPlumbers: How to find your stop tap or main
@@ -1156,7 +1156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261130T120000Z
 DTEND:20261130T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: OnBusLaw: Drip pricing and hidden fee
@@ -1190,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261130170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261130T170000Z
 DTEND:20261130T171500Z
 SUMMARY:✅ Facebook + X: PetSavings: Is my dog or cat overweight? A simpl
@@ -1217,7 +1217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261201T080000Z
 DTEND:20261201T081500Z
 SUMMARY:✅ Facebook + X: ProFinders: Making Tax Digital for Income Tax: w
@@ -1247,7 +1247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261201T120000Z
 DTEND:20261201T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: ProSourced: The UK Employment Rights 
@@ -1284,7 +1284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261201170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261201T170000Z
 DTEND:20261201T171500Z
 SUMMARY:✅ Facebook + X: SillyBaby: Baby-led weaning: gagging vs choking\
@@ -1311,7 +1311,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261202T080000Z
 DTEND:20261202T081500Z
 SUMMARY:✅ Facebook + X: StorageSavings: Self storage contract: what to c
@@ -1341,7 +1341,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261202T120000Z
 DTEND:20261202T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: TapTill: Card machine contract length
@@ -1378,7 +1378,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261202170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261202T170000Z
 DTEND:20261202T171500Z
 SUMMARY:✅ Facebook + X: TradesStation: Porch planning permission: the 3m
@@ -1409,7 +1409,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261203T080000Z
 DTEND:20261203T081500Z
 SUMMARY:✅ Facebook + X: TravelDeals: FCDO travel advice: what to check b
@@ -1437,7 +1437,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261203T120000Z
 DTEND:20261203T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: UK SEW: How to protect wool and yarn 
@@ -1471,7 +1471,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261203170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261203T170000Z
 DTEND:20261203T171500Z
 SUMMARY:✅ Facebook + X: ViralGadgets: How to get rid of old gadget batte
@@ -1500,7 +1500,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261204T080000Z
 DTEND:20261204T081500Z
 SUMMARY:✅ Facebook + X: VoucherVault: Buy now\, pay later and promo code
@@ -1530,7 +1530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261204T120000Z
 DTEND:20261204T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: BestVPNs: New devices for Christmas: 
@@ -1563,7 +1563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261204170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261204T170000Z
 DTEND:20261204T171500Z
 SUMMARY:✅ Facebook + X: BuildLaw: How to enforce an adjudicator's decisi
@@ -1592,7 +1592,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261205T080000Z
 DTEND:20261205T081500Z
 SUMMARY:✅ Facebook + X: CareCompass: Dental X-rays: how often you need t
@@ -1621,7 +1621,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261205T120000Z
 DTEND:20261205T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: CarHireDeals: Italy ZTL zones in a hi
@@ -1658,7 +1658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261205170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261205T170000Z
 DTEND:20261205T171500Z
 SUMMARY:✅ Facebook + X: CruiseDeals: Cruise delayed or cancelled: what r
@@ -1689,7 +1689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261206T080000Z
 DTEND:20261206T081500Z
 SUMMARY:✅ Facebook + X: DevisArtisans: Isolation des murs par l’intér
@@ -1719,7 +1719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261206T120000Z
 DTEND:20261206T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: DomCom Insure: Buying a house: when b
@@ -1758,7 +1758,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261206170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261206T170000Z
 DTEND:20261206T171500Z
 SUMMARY:✅ Facebook + X: EnergySavers: Cold Weather Payment 2026/27: who 
@@ -1786,7 +1786,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261207T080000Z
 DTEND:20261207T081500Z
 SUMMARY:✅ Facebook + X: FullBars: Phone or broadband contract ending? Wh
@@ -1815,7 +1815,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261207T120000Z
 DTEND:20261207T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: HandwerkerFinder: Abnahme beim Handwe
@@ -1850,7 +1850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261207170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261207T170000Z
 DTEND:20261207T171500Z
 SUMMARY:✅ Facebook + X: HappyDaysOut: Seal pups at Donna Nook: how to pl
@@ -1878,7 +1878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261208T080000Z
 DTEND:20261208T081500Z
 SUMMARY:✅ Facebook + X: HotelHero: Accessible hotel rooms in the UK: you
@@ -1908,7 +1908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261208T120000Z
 DTEND:20261208T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: LocalPlumbers: Frozen condensate pipe
@@ -1946,7 +1946,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261208170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261208T170000Z
 DTEND:20261208T171500Z
 SUMMARY:✅ Facebook + X: OnBusLaw: How to check a trademark before you na
@@ -1976,7 +1976,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261209T080000Z
 DTEND:20261209T081500Z
 SUMMARY:✅ Facebook + X: PetSavings: Looking after rabbits in winter: hut
@@ -2006,7 +2006,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261209T120000Z
 DTEND:20261209T121500Z
 SUMMARY:✅ Facebook + X + LinkedIn: ProFinders: Disciplinary procedure st
@@ -2043,7 +2043,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261209170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261209T170000Z
 DTEND:20261209T171500Z
 SUMMARY:✅ Facebook + X: ProSourced: UK VAT registration threshold: when 
@@ -2071,91 +2071,91 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261210T080000Z
 DTEND:20261210T081500Z
-SUMMARY:🗓 Facebook + X: SillyBaby: Christmas visitors and your newborn:
-  handwashing\, colds and kind but firm boundaries
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Thu\, 10 Dec 2026\, 08:00 (
- UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: SillyB
- aby (sillybaby.shmor.ai)\nArticle: Christmas visitors and your newborn: h
- andwashing\, colds and kind but firm boundaries\nLink: https://sillybaby.
- shmor.ai/blog/christmas-visitors-and-newborns-germs/\nKeywords: christmas
-  visitors newborn\, visitors with a newborn baby\, newborn colds christma
- s\, keep newborn away from germs\, handwashing before holding baby\, can 
- people visit a newborn with a cold\nHashtags:\n  Facebook: #ChristmasVisi
- torsNewborn #NewbornColdsChristmas #SillyBaby #ShmorAI\n  X: #ChristmasVi
- sitorsNewborn #SillyBaby\n\n━━ Facebook post ━━\nChristmas visito
- rs and your newborn: handwashing\, colds and kind but firm boundaries\n\n
- Handwashing\, no visits when sick and what to say to relatives: protectin
- g a newborn at Christmas\, using NHS and CDC advice.\n\nRead it on SillyB
- aby 👇\n\n#ChristmasVisitorsNewborn #NewbornColdsChristmas #SillyBaby #
- ShmorAI\n\n━━ X post ━━\nChristmas visitors and your newborn: han
- dwashing\, colds and kind but firm boundaries\n\nHandwashing\, no visits 
- when sick and what to say to relatives: protecting a newborn at Christmas
- \, using NHS and CDC advice.\n\nhttps://sillybaby.shmor.ai/blog/christmas
- -visitors-and-newborns-germs/?utm_source=x&utm_medium=social&utm_campaign
- =autopost\n\n#ChristmasVisitorsNewborn #SillyBaby
+SUMMARY:✅ Facebook + X: SillyBaby: Christmas visitors and your newborn: 
+ handwashing\, colds and kind but firm boundaries
+DESCRIPTION:Status: Published via Buffer\nWhen: Thu\, 10 Dec 2026\, 08:00 
+ (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: Silly
+ Baby (sillybaby.shmor.ai)\nArticle: Christmas visitors and your newborn: 
+ handwashing\, colds and kind but firm boundaries\nLink: https://sillybaby
+ .shmor.ai/blog/christmas-visitors-and-newborns-germs/\nKeywords: christma
+ s visitors newborn\, visitors with a newborn baby\, newborn colds christm
+ as\, keep newborn away from germs\, handwashing before holding baby\, can
+  people visit a newborn with a cold\nHashtags:\n  Facebook: #ChristmasVis
+ itorsNewborn #NewbornColdsChristmas #SillyBaby #ShmorAI\n  X: #ChristmasV
+ isitorsNewborn #SillyBaby\n\n━━ Facebook post ━━\nChristmas visit
+ ors and your newborn: handwashing\, colds and kind but firm boundaries\n\
+ nHandwashing\, no visits when sick and what to say to relatives: protecti
+ ng a newborn at Christmas\, using NHS and CDC advice.\n\nRead it on Silly
+ Baby 👇\n\n#ChristmasVisitorsNewborn #NewbornColdsChristmas #SillyBaby 
+ #ShmorAI\n\n━━ X post ━━\nChristmas visitors and your newborn: ha
+ ndwashing\, colds and kind but firm boundaries\n\nHandwashing\, no visits
+  when sick and what to say to relatives: protecting a newborn at Christma
+ s\, using NHS and CDC advice.\n\nhttps://sillybaby.shmor.ai/blog/christma
+ s-visitors-and-newborns-germs/?utm_source=x&utm_medium=social&utm_campaig
+ n=autopost\n\n#ChristmasVisitorsNewborn #SillyBaby
 URL:https://sillybaby.shmor.ai/blog/christmas-visitors-and-newborns-germs/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261210T120000Z
 DTEND:20261210T121500Z
-SUMMARY:🗓 Facebook + X + LinkedIn: StorageSavings: Storing an e-bike or
-  e-scooter battery safely: what UK fire and government advice says
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Thu\, 10 Dec 2026\, 12:00 (
- UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (A
- lex F Morgan)\nSite: StorageSavings (storagesavings.shmor.ai)\nArticle: S
+SUMMARY:✅ Facebook + X + LinkedIn: StorageSavings: Storing an e-bike or 
+ e-scooter battery safely: what UK fire and government advice says
+DESCRIPTION:Status: Published via Buffer\nWhen: Thu\, 10 Dec 2026\, 12:00 
+ (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (
+ Alex F Morgan)\nSite: StorageSavings (storagesavings.shmor.ai)\nArticle: 
+ Storing an e-bike or e-scooter battery safely: what UK fire and governmen
+ t advice says\nLink: https://storagesavings.shmor.ai/blog/storing-e-bike-
+ battery-safely/\nKeywords: store e-bike battery\, e-bike battery storage 
+ safety\, how to store e-scooter battery\, lithium ion battery storage uk\
+ , storing an electric bike over winter\, can i store lithium batteries in
+  a storage unit\nHashtags:\n  Facebook: #StoreEBikeBattery #StorageSaving
+ s #ShmorAI\n  X: #StoreEBikeBattery #StorageSavings\n  LinkedIn: #StoreEB
+ ikeBattery #StorageSavings #ShmorAI\n\n━━ Facebook post ━━\nStori
+ ng an e-bike or e-scooter battery safely: what UK fire and government adv
+ ice says\n\nUK government and fire service advice on charging and storing
+  e-bike and e-scooter batteries\, and what to ask a storage firm.\n\nRead
+  it on StorageSavings 👇\n\n#StoreEBikeBattery #StorageSavings #ShmorAI
+ \n\n━━ X post ━━\nStoring an e-bike or e-scooter battery safely: 
+ what UK fire and government advice says\n\nUK government and fire service
+  advice on charging and storing e-bike and e-scooter batteries\, and what
+  to ask a storage firm.\n\nhttps://storagesavings.shmor.ai/blog/storing-e
+ -bike-battery-safely/?utm_source=x&utm_medium=social&utm_campaign=autopos
+ t\n\n#StoreEBikeBattery #StorageSavings\n\n━━ LinkedIn post ━━\nS
  toring an e-bike or e-scooter battery safely: what UK fire and government
-  advice says\nLink: https://storagesavings.shmor.ai/blog/storing-e-bike-b
- attery-safely/\nKeywords: store e-bike battery\, e-bike battery storage s
- afety\, how to store e-scooter battery\, lithium ion battery storage uk\,
-  storing an electric bike over winter\, can i store lithium batteries in 
- a storage unit\nHashtags:\n  Facebook: #StoreEBikeBattery #StorageSavings
-  #ShmorAI\n  X: #StoreEBikeBattery #StorageSavings\n  LinkedIn: #StoreEBi
- keBattery #StorageSavings #ShmorAI\n\n━━ Facebook post ━━\nStorin
- g an e-bike or e-scooter battery safely: what UK fire and government advi
- ce says\n\nUK government and fire service advice on charging and storing 
- e-bike and e-scooter batteries\, and what to ask a storage firm.\n\nRead 
- it on StorageSavings 👇\n\n#StoreEBikeBattery #StorageSavings #ShmorAI\
- n\n━━ X post ━━\nStoring an e-bike or e-scooter battery safely: w
- hat UK fire and government advice says\n\nUK government and fire service 
- advice on charging and storing e-bike and e-scooter batteries\, and what 
- to ask a storage firm.\n\nhttps://storagesavings.shmor.ai/blog/storing-e-
- bike-battery-safely/?utm_source=x&utm_medium=social&utm_campaign=autopost
- \n\n#StoreEBikeBattery #StorageSavings\n\n━━ LinkedIn post ━━\nSt
- oring an e-bike or e-scooter battery safely: what UK fire and government 
- advice says\n\nUK government and fire service advice on charging and stor
- ing e-bike and e-scooter batteries\, and what to ask a storage firm.\n\nR
- ead it on StorageSavings: https://storagesavings.shmor.ai/blog/storing-e-
- bike-battery-safely/?utm_source=linkedin&utm_medium=social&utm_campaign=a
- utopost\n\n#StoreEBikeBattery #StorageSavings #ShmorAI
+  advice says\n\nUK government and fire service advice on charging and sto
+ ring e-bike and e-scooter batteries\, and what to ask a storage firm.\n\n
+ Read it on StorageSavings: https://storagesavings.shmor.ai/blog/storing-e
+ -bike-battery-safely/?utm_source=linkedin&utm_medium=social&utm_campaign=
+ autopost\n\n#StoreEBikeBattery #StorageSavings #ShmorAI
 URL:https://storagesavings.shmor.ai/blog/storing-e-bike-battery-safely/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261210170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261210T170000Z
 DTEND:20261210T171500Z
-SUMMARY:🗓 Facebook + X: TapTill: Card machine offline mode: what happen
- s when the signal drops?
-DESCRIPTION:Status: Scheduled in Buffer\nWhen: Thu\, 10 Dec 2026\, 17:00 (
- UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: TapTil
- l (taptill.shmor.ai)\nArticle: Card machine offline mode: what happens wh
- en the signal drops?\nLink: https://taptill.shmor.ai/blog/card-machine-of
- fline-mode/\nKeywords: card machine offline mode\, card machine no intern
- et\, can card machines work offline\, take card payments without wifi\, s
- quare offline payments\, sumup offline payments\nHashtags:\n  Facebook: #
- SquareOfflinePayments #SumupOfflinePayments #TapTill #ShmorAI\n  X: #Squa
- reOfflinePayments #TapTill\n\n━━ Facebook post ━━\nCard machine o
- ffline mode: what happens when the signal drops?\n\nHow offline mode work
- s on card machines\, who carries the risk if a payment is declined\, and 
- what to check before Christmas.\n\nRead it on TapTill 👇\n\n#SquareOffl
- inePayments #SumupOfflinePayments #TapTill #ShmorAI\n\n━━ X post ━
+SUMMARY:✅ Facebook + X: TapTill: Card machine offline mode: what happens
+  when the signal drops?
+DESCRIPTION:Status: Published via Buffer\nWhen: Thu\, 10 Dec 2026\, 17:00 
+ (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: TapTi
+ ll (taptill.shmor.ai)\nArticle: Card machine offline mode: what happens w
+ hen the signal drops?\nLink: https://taptill.shmor.ai/blog/card-machine-o
+ ffline-mode/\nKeywords: card machine offline mode\, card machine no inter
+ net\, can card machines work offline\, take card payments without wifi\, 
+ square offline payments\, sumup offline payments\nHashtags:\n  Facebook: 
+ #SquareOfflinePayments #SumupOfflinePayments #TapTill #ShmorAI\n  X: #Squ
+ areOfflinePayments #TapTill\n\n━━ Facebook post ━━\nCard machine 
+ offline mode: what happens when the signal drops?\n\nHow offline mode wor
+ ks on card machines\, who carries the risk if a payment is declined\, and
+  what to check before Christmas.\n\nRead it on TapTill 👇\n\n#SquareOff
+ linePayments #SumupOfflinePayments #TapTill #ShmorAI\n\n━━ X post ━
  ━\nCard machine offline mode: what happens when the signal drops?\n\nHo
  w offline mode works on card machines\, who carries the risk if a payment
   is declined\, and what to check before Christmas.\n\nhttps://taptill.shm
@@ -2166,7 +2166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261211T080000Z
 DTEND:20261211T081500Z
 SUMMARY:🗓 Facebook + X: TradesStation: Loft insulation: how much do you
@@ -2196,7 +2196,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261211T120000Z
 DTEND:20261211T121500Z
 SUMMARY:🗓 Facebook + X + LinkedIn: TravelDeals: Travel insurance abroad
@@ -2233,7 +2233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261211170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261211T170000Z
 DTEND:20261211T171500Z
 SUMMARY:🗓 Facebook + X: UK SEW: How to sew a buttonhole on a sewing mac
@@ -2262,104 +2262,101 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261212T080000Z
 DTEND:20261212T081500Z
-SUMMARY:📝 Facebook + X: ViralGadgets: Setting up a new gadget for a chi
+SUMMARY:🗓 Facebook + X: ViralGadgets: Setting up a new gadget for a chi
  ld: a parental controls checklist
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Sat\, 12 Dec 2026\, 0
- 8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- ViralGadgets (viralgadgets.shmor.ai)\nArticle: Setting up a new gadget fo
- r a child: a parental controls checklist\nLink: https://viralgadgets.shmo
- r.ai/blog/set-up-new-gadget-for-child-parental-controls/\nKeywords: paren
- tal controls setup\, set up child tablet\, apple family sharing child acc
- ount\, google family link setup\, nintendo switch parental controls\, chr
- istmas gadgets for kids safety\nHashtags:\n  Facebook: #ParentalControlsS
- etup #ViralGadgets #ShmorAI\n  X: #ParentalControlsSetup #ViralGadgets\n\
- n━━ Facebook post ━━\nSetting up a new gadget for a child: a pare
- ntal controls checklist\n\nA practical setup checklist for parental contr
- ols on Apple\, Google and Nintendo devices before gifting.\n\nRead it on 
- ViralGadgets 👇\n\n#ParentalControlsSetup #ViralGadgets #ShmorAI\n\n━
- ━ X post ━━\nSetting up a new gadget for a child: a parental contro
- ls checklist\n\nA practical setup checklist for parental controls on Appl
- e\, Google and Nintendo devices before gifting.\n\nhttps://viralgadgets.s
- hmor.ai/blog/set-up-new-gadget-for-child-parental-controls/?utm_source=x&
- utm_medium=social&utm_campaign=autopost\n\n#ParentalControlsSetup #ViralG
- adgets
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Sat\, 12 Dec 2026\, 08:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: ViralG
+ adgets (viralgadgets.shmor.ai)\nArticle: Setting up a new gadget for a ch
+ ild: a parental controls checklist\nLink: https://viralgadgets.shmor.ai/b
+ log/set-up-new-gadget-for-child-parental-controls/\nKeywords: parental co
+ ntrols setup\, set up child tablet\, apple family sharing child account\,
+  google family link setup\, nintendo switch parental controls\, christmas
+  gadgets for kids safety\nHashtags:\n  Facebook: #ParentalControlsSetup #
+ ViralGadgets #ShmorAI\n  X: #ParentalControlsSetup #ViralGadgets\n\n━
+ ━ Facebook post ━━\nSetting up a new gadget for a child: a parental
+  controls checklist\n\nA practical setup checklist for parental controls 
+ on Apple\, Google and Nintendo devices before gifting.\n\nRead it on Vira
+ lGadgets 👇\n\n#ParentalControlsSetup #ViralGadgets #ShmorAI\n\n━━ 
+ X post ━━\nSetting up a new gadget for a child: a parental controls c
+ hecklist\n\nA practical setup checklist for parental controls on Apple\, 
+ Google and Nintendo devices before gifting.\n\nhttps://viralgadgets.shmor
+ .ai/blog/set-up-new-gadget-for-child-parental-controls/?utm_source=x&utm_
+ medium=social&utm_campaign=autopost\n\n#ParentalControlsSetup #ViralGadge
+ ts
 URL:https://viralgadgets.shmor.ai/blog/set-up-new-gadget-for-child-parenta
  l-controls/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261212T120000Z
 DTEND:20261212T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: VoucherVault: Hidden fees at checkou
+SUMMARY:🗓 Facebook + X + LinkedIn: VoucherVault: Hidden fees at checkou
  t: what UK drip pricing rules say and how to compare the real total
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Sat\, 12 Dec 2026\, 1
- 2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
- dIn (Alex F Morgan)\nSite: VoucherVault (vouchervault.shmor.ai)\nArticle:
-  Hidden fees at checkout: what UK drip pricing rules say and how to compa
- re the real total\nLink: https://vouchervault.shmor.ai/blog/hidden-fees-d
- rip-pricing-checkout/\nKeywords: drip pricing uk\, hidden fees at checkou
- t\, drip pricing law\, dmcc act drip pricing\, total price including fees
-  uk\, booking fee hidden charge\nHashtags:\n  Facebook: #DripPricingUK #D
- ripPricingLaw #VoucherVault #ShmorAI\n  X: #DripPricingUK #VoucherVault\n
-   LinkedIn: #DripPricingUK #DripPricingLaw #VoucherVault #ShmorAI\n\n━
- ━ Facebook post ━━\nHidden fees at checkout: what UK drip pricing r
- ules say and how to compare the real total\n\nWhat UK drip pricing rules 
- say\, and a simple way to compare the final total before you apply a code
- .\n\nRead it on VoucherVault 👇\n\n#DripPricingUK #DripPricingLaw #Vouc
- herVault #ShmorAI\n\n━━ X post ━━\nHidden fees at checkout: what 
- UK drip pricing rules say and how to compare the real total\n\nWhat UK dr
- ip pricing rules say\, and a simple way to compare the final total before
-  you apply a code.\n\nhttps://vouchervault.shmor.ai/blog/hidden-fees-drip
- -pricing-checkout/?utm_source=x&utm_medium=social&utm_campaign=autopost\n
- \n#DripPricingUK #VoucherVault\n\n━━ LinkedIn post ━━\nHidden fee
- s at checkout: what UK drip pricing rules say and how to compare the real
-  total\n\nWhat UK drip pricing rules say\, and a simple way to compare th
- e final total before you apply a code.\n\nRead it on VoucherVault: https:
- //vouchervault.shmor.ai/blog/hidden-fees-drip-pricing-checkout/?utm_sourc
- e=linkedin&utm_medium=social&utm_campaign=autopost\n\n#DripPricingUK #Dri
- pPricingLaw #VoucherVault #ShmorAI
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Sat\, 12 Dec 2026\, 12:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, LinkedIn (A
+ lex F Morgan)\nSite: VoucherVault (vouchervault.shmor.ai)\nArticle: Hidde
+ n fees at checkout: what UK drip pricing rules say and how to compare the
+  real total\nLink: https://vouchervault.shmor.ai/blog/hidden-fees-drip-pr
+ icing-checkout/\nKeywords: drip pricing uk\, hidden fees at checkout\, dr
+ ip pricing law\, dmcc act drip pricing\, total price including fees uk\, 
+ booking fee hidden charge\nHashtags:\n  Facebook: #DripPricingUK #DripPri
+ cingLaw #VoucherVault #ShmorAI\n  X: #DripPricingUK #VoucherVault\n  Link
+ edIn: #DripPricingUK #DripPricingLaw #VoucherVault #ShmorAI\n\n━━ Fac
+ ebook post ━━\nHidden fees at checkout: what UK drip pricing rules sa
+ y and how to compare the real total\n\nWhat UK drip pricing rules say\, a
+ nd a simple way to compare the final total before you apply a code.\n\nRe
+ ad it on VoucherVault 👇\n\n#DripPricingUK #DripPricingLaw #VoucherVaul
+ t #ShmorAI\n\n━━ X post ━━\nHidden fees at checkout: what UK drip
+  pricing rules say and how to compare the real total\n\nWhat UK drip pric
+ ing rules say\, and a simple way to compare the final total before you ap
+ ply a code.\n\nhttps://vouchervault.shmor.ai/blog/hidden-fees-drip-pricin
+ g-checkout/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Drip
+ PricingUK #VoucherVault\n\n━━ LinkedIn post ━━\nHidden fees at ch
+ eckout: what UK drip pricing rules say and how to compare the real total\
+ n\nWhat UK drip pricing rules say\, and a simple way to compare the final
+  total before you apply a code.\n\nRead it on VoucherVault: https://vouch
+ ervault.shmor.ai/blog/hidden-fees-drip-pricing-checkout/?utm_source=linke
+ din&utm_medium=social&utm_campaign=autopost\n\n#DripPricingUK #DripPricin
+ gLaw #VoucherVault #ShmorAI
 URL:https://vouchervault.shmor.ai/blog/hidden-fees-drip-pricing-checkout/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261212170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261212T170000Z
 DTEND:20261212T171500Z
-SUMMARY:📝 Facebook + X: BestVPNs: What a VPN doesn't protect you from: 
+SUMMARY:🗓 Facebook + X: BestVPNs: What a VPN doesn't protect you from: 
  phishing\, malware and weak passwords
-DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
-  may change if newer articles are published)\nWhen: Sat\, 12 Dec 2026\, 1
- 7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- BestVPNs (bestvpns.shmor.ai)\nArticle: What a VPN doesn't protect you fro
- m: phishing\, malware and weak passwords\nLink: https://bestvpns.shmor.ai
- /blog/what-a-vpn-does-not-protect-you-from/\nKeywords: does a vpn protect
-  you from hackers\, does a vpn stop phishing\, does a vpn protect against
-  malware\, what does a vpn not protect\, is a vpn enough for security\, v
- pn vs antivirus\nHashtags:\n  Facebook: #VPNVsAntivirus #BestVPNs #ShmorA
- I\n  X: #VPNVsAntivirus #BestVPNs\n\n━━ Facebook post ━━\nWhat a 
- VPN doesn't protect you from: phishing\, malware and weak passwords\n\nA 
- VPN is not a full security suite. What it can't stop\, from phishing to w
- eak passwords\, and what to do about each.\n\nRead it on BestVPNs 👇\n\
- n#VPNVsAntivirus #BestVPNs #ShmorAI\n\n━━ X post ━━\nWhat a VPN d
- oesn't protect you from: phishing\, malware and weak passwords\n\nA VPN i
- s not a full security suite. What it can't stop\, from phishing to weak p
- asswords\, and what to do about each.\n\nhttps://bestvpns.shmor.ai/blog/w
- hat-a-vpn-does-not-protect-you-from/?utm_source=x&utm_medium=social&utm_c
- ampaign=autopost\n\n#VPNVsAntivirus #BestVPNs
+DESCRIPTION:Status: Scheduled in Buffer\nWhen: Sat\, 12 Dec 2026\, 17:00 (
+ UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: BestVP
+ Ns (bestvpns.shmor.ai)\nArticle: What a VPN doesn't protect you from: phi
+ shing\, malware and weak passwords\nLink: https://bestvpns.shmor.ai/blog/
+ what-a-vpn-does-not-protect-you-from/\nKeywords: does a vpn protect you f
+ rom hackers\, does a vpn stop phishing\, does a vpn protect against malwa
+ re\, what does a vpn not protect\, is a vpn enough for security\, vpn vs 
+ antivirus\nHashtags:\n  Facebook: #VPNVsAntivirus #BestVPNs #ShmorAI\n  X
+ : #VPNVsAntivirus #BestVPNs\n\n━━ Facebook post ━━\nWhat a VPN do
+ esn't protect you from: phishing\, malware and weak passwords\n\nA VPN is
+  not a full security suite. What it can't stop\, from phishing to weak pa
+ sswords\, and what to do about each.\n\nRead it on BestVPNs 👇\n\n#VPNV
+ sAntivirus #BestVPNs #ShmorAI\n\n━━ X post ━━\nWhat a VPN doesn't
+  protect you from: phishing\, malware and weak passwords\n\nA VPN is not 
+ a full security suite. What it can't stop\, from phishing to weak passwor
+ ds\, and what to do about each.\n\nhttps://bestvpns.shmor.ai/blog/what-a-
+ vpn-does-not-protect-you-from/?utm_source=x&utm_medium=social&utm_campaig
+ n=autopost\n\n#VPNVsAntivirus #BestVPNs
 URL:https://bestvpns.shmor.ai/blog/what-a-vpn-does-not-protect-you-from/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261213T080000Z
 DTEND:20261213T081500Z
 SUMMARY:📝 Facebook + X: BuildLaw: Who pays the costs of a construction 
@@ -2388,7 +2385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261213T120000Z
 DTEND:20261213T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: CareCompass: Missed the December 15 
@@ -2429,67 +2426,69 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261213170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261213T170000Z
 DTEND:20261213T171500Z
-SUMMARY:📝 Facebook + X: CarHireDeals: Driving in the UK in a hire car: 
- a visitor’s guide
+SUMMARY:📝 Facebook + X: CarHireDeals: Switzerland motorway vignette for
+  hire car drivers: price\, validity and the CHF 200 fine
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sun\, 13 Dec 2026\, 1
  7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- CarHireDeals (carhiredeals.shmor.ai)\nArticle: Driving in the UK in a hir
- e car: a visitor’s guide\nLink: https://carhiredeals.shmor.ai/blog/driv
- ing-uk-hire-car-visitor-guide-licence-speed-limits/\nKeywords: driving in
-  the uk hire car\, can i drive in the uk with a us licence\, uk speed lim
- its for cars\, driving in britain tourist\, hire car uk visitor\, drive o
- n the left uk\nHashtags:\n  Facebook: #CarHire #CarRental #CarHireDeals #
- ShmorAI\n  X: #CarHire #CarHireDeals\n\n━━ Facebook post ━━\nDriv
- ing in the UK in a hire car: a visitor’s guide\n\nLicence rules\, speed
-  limits and pick-up tips for visitors driving a UK hire car.\n\nRead it o
- n CarHireDeals 👇\n\n#CarHire #CarRental #CarHireDeals #ShmorAI\n\n━
- ━ X post ━━\nDriving in the UK in a hire car: a visitor’s guide\n
- \nLicence rules\, speed limits and pick-up tips for visitors driving a UK
-  hire car.\n\nhttps://carhiredeals.shmor.ai/blog/driving-uk-hire-car-visi
- tor-guide-licence-speed-limits/?utm_source=x&utm_medium=social&utm_campai
- gn=autopost\n\n#CarHire #CarHireDeals
-URL:https://carhiredeals.shmor.ai/blog/driving-uk-hire-car-visitor-guide-l
- icence-speed-limits/
+ CarHireDeals (carhiredeals.shmor.ai)\nArticle: Switzerland motorway vigne
+ tte for hire car drivers: price\, validity and the CHF 200 fine\nLink: ht
+ tps://carhiredeals.shmor.ai/blog/switzerland-motorway-vignette-2027-hire-
+ car/\nKeywords: switzerland vignette hire car\, swiss motorway vignette 2
+ 027\, swiss vignette rental car\, switzerland e-vignette\, do i need a vi
+ gnette in switzerland\, swiss vignette price\nHashtags:\n  Facebook: #Swi
+ tzerlandEVignette #SwissVignettePrice #CarHireDeals #ShmorAI\n  X: #Switz
+ erlandEVignette #CarHireDeals\n\n━━ Facebook post ━━\nSwitzerland
+  motorway vignette for hire car drivers: price\, validity and the CHF 200
+  fine\n\nSwiss vignette price\, validity\, e-vignette and what to check w
+ hen you hire a car.\n\nRead it on CarHireDeals 👇\n\n#SwitzerlandEVigne
+ tte #SwissVignettePrice #CarHireDeals #ShmorAI\n\n━━ X post ━━\nS
+ witzerland motorway vignette for hire car drivers: price\, validity and t
+ he CHF 200 fine\n\nSwiss vignette price\, validity\, e-vignette and what 
+ to check when you hire a car.\n\nhttps://carhiredeals.shmor.ai/blog/switz
+ erland-motorway-vignette-2027-hire-car/?utm_source=x&utm_medium=social&ut
+ m_campaign=autopost\n\n#SwitzerlandEVignette #CarHireDeals
+URL:https://carhiredeals.shmor.ai/blog/switzerland-motorway-vignette-2027-
+ hire-car/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261214T080000Z
 DTEND:20261214T081500Z
-SUMMARY:📝 Facebook + X: CruiseDeals: Cruising while pregnant: cut-offs\
- , insurance and what to check
+SUMMARY:📝 Facebook + X: CruiseDeals: Southampton cruise terminals: how 
+ to get there\, park and arrive on time
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Mon\, 14 Dec 2026\, 0
  8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- CruiseDeals (cruisedeals.shmor.ai)\nArticle: Cruising while pregnant: cut
- -offs\, insurance and what to check\nLink: https://cruisedeals.shmor.ai/b
- log/cruising-while-pregnant-cut-offs-insurance-checks/\nKeywords: cruise 
- while pregnant\, can you go on a cruise when pregnant\, pregnant cruise c
- ut off weeks\, cruise pregnancy policy\, cruise insurance pregnancy\, nhs
-  travelling pregnant\nHashtags:\n  Facebook: #CruiseWhilePregnant #Cruise
- PregnancyPolicy #CruiseInsurancePregnancy #CruiseDeals #ShmorAI\n  X: #Cr
- uiseWhilePregnant #CruiseDeals\n\n━━ Facebook post ━━\nCruising w
- hile pregnant: cut-offs\, insurance and what to check\n\nCruise line cut-
- offs\, NHS advice and insurance checks if you are expecting.\n\nRead it o
- n CruiseDeals 👇\n\n#CruiseWhilePregnant #CruisePregnancyPolicy #Cruise
- InsurancePregnancy #CruiseDeals #ShmorAI\n\n━━ X post ━━\nCruisin
- g while pregnant: cut-offs\, insurance and what to check\n\nCruise line c
- ut-offs\, NHS advice and insurance checks if you are expecting.\n\nhttps:
- //cruisedeals.shmor.ai/blog/cruising-while-pregnant-cut-offs-insurance-ch
- ecks/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#CruiseWhil
- ePregnant #CruiseDeals
-URL:https://cruisedeals.shmor.ai/blog/cruising-while-pregnant-cut-offs-ins
- urance-checks/
+ CruiseDeals (cruisedeals.shmor.ai)\nArticle: Southampton cruise terminals
+ : how to get there\, park and arrive on time\nLink: https://cruisedeals.s
+ hmor.ai/blog/southampton-cruise-terminals-getting-there-parking/\nKeyword
+ s: southampton cruise terminals\, southampton cruise port parking\, how t
+ o get to southampton cruise terminal\, cruise from southampton\, southamp
+ ton port drop off\, ocean terminal southampton\nHashtags:\n  Facebook: #C
+ ruiseFromSouthampton #OceanTerminalSouthampton #CruiseDeals #ShmorAI\n  X
+ : #CruiseFromSouthampton #CruiseDeals\n\n━━ Facebook post ━━\nSou
+ thampton cruise terminals: how to get there\, park and arrive on time\n\n
+ The five Southampton cruise terminals\, drop-off\, parking and when to ar
+ rive.\n\nRead it on CruiseDeals 👇\n\n#CruiseFromSouthampton #OceanTerm
+ inalSouthampton #CruiseDeals #ShmorAI\n\n━━ X post ━━\nSouthampto
+ n cruise terminals: how to get there\, park and arrive on time\n\nThe fiv
+ e Southampton cruise terminals\, drop-off\, parking and when to arrive.\n
+ \nhttps://cruisedeals.shmor.ai/blog/southampton-cruise-terminals-getting-
+ there-parking/?utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#C
+ ruiseFromSouthampton #CruiseDeals
+URL:https://cruisedeals.shmor.ai/blog/southampton-cruise-terminals-getting
+ -there-parking/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261214T120000Z
 DTEND:20261214T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: DevisArtisans: Éco-PTZ : le prêt 
@@ -2526,7 +2525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261214170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261214T170000Z
 DTEND:20261214T171500Z
 SUMMARY:📝 Facebook + X: DomCom Insure: Ski holiday insurance: does stan
@@ -2557,7 +2556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261215080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261215T080000Z
 DTEND:20261215T081500Z
 SUMMARY:📝 Facebook + X: EnergySavers: Boiler flow temperature: how turn
@@ -2587,7 +2586,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261215120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261215T120000Z
 DTEND:20261215T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: FullBars: Locked phone? What Ofcom
@@ -2623,7 +2622,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261215170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261215T170000Z
 DTEND:20261215T171500Z
 SUMMARY:📝 Facebook + X: HandwerkerFinder: Schnee auf dem Dach: Dachlawi
@@ -2655,7 +2654,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261216080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261216T080000Z
 DTEND:20261216T081500Z
 SUMMARY:📝 Facebook + X: HappyDaysOut: Pantomime with kids: how to choos
@@ -2684,43 +2683,45 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261216120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261216T120000Z
 DTEND:20261216T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: HotelHero: Hotel theft in the UK: ar
- e hotels liable for your belongings?
+SUMMARY:📝 Facebook + X + LinkedIn: HotelHero: Booking a hotel through a
+  comparison site: what happens after you click
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Wed\, 16 Dec 2026\, 1
  2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
- dIn (Alex F Morgan)\nSite: HotelHero (hotelhero.shmor.ai)\nArticle: Hotel
-  theft in the UK: are hotels liable for your belongings?\nLink: https://h
- otelhero.shmor.ai/blog/hotel-theft-lost-property-uk-law-liability/\nKeywo
- rds: hotel theft uk\, hotel liable for stolen property\, hotel proprietor
- s act 1956\, hotel lost property law uk\, stolen from hotel room uk\, hot
- el safe liability\nHashtags:\n  Facebook: #HotelTheftUK #HotelSafeLiabili
- ty #HotelHero #ShmorAI\n  X: #HotelTheftUK #HotelHero\n  LinkedIn: #Hotel
- TheftUK #HotelSafeLiability #HotelHero #ShmorAI\n\n━━ Facebook post 
- ━━\nHotel theft in the UK: are hotels liable for your belongings?\n\n
- What the Hotel Proprietors Act 1956 says about stolen or lost guest prope
- rty.\n\nRead it on HotelHero 👇\n\n#HotelTheftUK #HotelSafeLiability #H
- otelHero #ShmorAI\n\n━━ X post ━━\nHotel theft in the UK: are hot
- els liable for your belongings?\n\nWhat the Hotel Proprietors Act 1956 sa
- ys about stolen or lost guest property.\n\nhttps://hotelhero.shmor.ai/blo
- g/hotel-theft-lost-property-uk-law-liability/?utm_source=x&utm_medium=soc
- ial&utm_campaign=autopost\n\n#HotelTheftUK #HotelHero\n\n━━ LinkedIn 
- post ━━\nHotel theft in the UK: are hotels liable for your belongings
- ?\n\nWhat the Hotel Proprietors Act 1956 says about stolen or lost guest 
- property.\n\nRead it on HotelHero: https://hotelhero.shmor.ai/blog/hotel-
- theft-lost-property-uk-law-liability/?utm_source=linkedin&utm_medium=soci
- al&utm_campaign=autopost\n\n#HotelTheftUK #HotelSafeLiability #HotelHero 
- #ShmorAI
-URL:https://hotelhero.shmor.ai/blog/hotel-theft-lost-property-uk-law-liabi
- lity/
+ dIn (Alex F Morgan)\nSite: HotelHero (hotelhero.shmor.ai)\nArticle: Booki
+ ng a hotel through a comparison site: what happens after you click\nLink:
+  https://hotelhero.shmor.ai/blog/booking-hotel-through-comparison-site-wh
+ o-to-contact/\nKeywords: hotel comparison site\, compare hotel prices uk\
+ , booking hotel through comparison site\, who to contact hotel booking pr
+ oblem\, booking.com vs hotels.com vs expedia\, hotel metasearch\nHashtags
+ :\n  Facebook: #HotelComparisonSite #HotelMetasearch #HotelHero #ShmorAI\
+ n  X: #HotelComparisonSite #HotelHero\n  LinkedIn: #HotelComparisonSite #
+ HotelMetasearch #HotelHero #ShmorAI\n\n━━ Facebook post ━━\nBooki
+ ng a hotel through a comparison site: what happens after you click\n\nHow
+  booking through a comparison site works\, and who to contact when someth
+ ing goes wrong.\n\nRead it on HotelHero 👇\n\n#HotelComparisonSite #Hot
+ elMetasearch #HotelHero #ShmorAI\n\n━━ X post ━━\nBooking a hotel
+  through a comparison site: what happens after you click\n\nHow booking t
+ hrough a comparison site works\, and who to contact when something goes w
+ rong.\n\nhttps://hotelhero.shmor.ai/blog/booking-hotel-through-comparison
+ -site-who-to-contact/?utm_source=x&utm_medium=social&utm_campaign=autopos
+ t\n\n#HotelComparisonSite #HotelHero\n\n━━ LinkedIn post ━━\nBook
+ ing a hotel through a comparison site: what happens after you click\n\nHo
+ w booking through a comparison site works\, and who to contact when somet
+ hing goes wrong.\n\nRead it on HotelHero: https://hotelhero.shmor.ai/blog
+ /booking-hotel-through-comparison-site-who-to-contact/?utm_source=linkedi
+ n&utm_medium=social&utm_campaign=autopost\n\n#HotelComparisonSite #HotelM
+ etasearch #HotelHero #ShmorAI
+URL:https://hotelhero.shmor.ai/blog/booking-hotel-through-comparison-site-
+ who-to-contact/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261216170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261216T170000Z
 DTEND:20261216T171500Z
 SUMMARY:📝 Facebook + X: LocalPlumbers: How to check a Gas Safe register
@@ -2751,7 +2752,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261217080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261217T080000Z
 DTEND:20261217T081500Z
 SUMMARY:📝 Facebook + X: OnBusLaw: Gift cards at Christmas: spot the sca
@@ -2778,7 +2779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261217120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261217T120000Z
 DTEND:20261217T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: PetSavings: Taking your dog or cat t
@@ -2817,7 +2818,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261217170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261217T170000Z
 DTEND:20261217T171500Z
 SUMMARY:📝 Facebook + X: ProFinders: Minimum wage rates from April 2027:
@@ -2847,7 +2848,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261218080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261218T080000Z
 DTEND:20261218T081500Z
 SUMMARY:📝 Facebook + X: ProSourced: How to hire an SEO agency (and avoi
@@ -2875,7 +2876,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261218120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261218T120000Z
 DTEND:20261218T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: SillyBaby: Vitamin D for babies: who
@@ -2910,7 +2911,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261218170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261218T170000Z
 DTEND:20261218T171500Z
 SUMMARY:📝 Facebook + X: StorageSavings: Fallen behind on self storage p
@@ -2941,7 +2942,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261219080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261219T080000Z
 DTEND:20261219T081500Z
 SUMMARY:📝 Facebook + X: TapTill: When does the money from a card machin
@@ -2972,7 +2973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261219120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261219T120000Z
 DTEND:20261219T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: TradesStation: Missing Building Regu
@@ -3011,37 +3012,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261219170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261219T170000Z
 DTEND:20261219T171500Z
-SUMMARY:📝 Facebook + X: TravelDeals: The Schengen 90/180 day rule expla
- ined: how to count your days in Europe
+SUMMARY:📝 Facebook + X: TravelDeals: Taking medicines abroad: UK rules\
+ , paperwork and hand luggage
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Sat\, 19 Dec 2026\, 1
  7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- TravelDeals (traveldeals.shmor.ai)\nArticle: The Schengen 90/180 day rule
-  explained: how to count your days in Europe\nLink: https://traveldeals.s
- hmor.ai/blog/schengen-90-180-day-rule-explained/\nKeywords: schengen 90/1
- 80 rule\, 90 days in 180 days europe\, schengen rule uk citizens\, scheng
- en 90 day rule explained\, schengen rule us citizens\, how long can i sta
- y in europe\nHashtags:\n  Facebook: #Schengen90180Rule #TravelDeals #Shmo
- rAI\n  X: #Schengen90180Rule #TravelDeals\n\n━━ Facebook post ━━\
- nThe Schengen 90/180 day rule explained: how to count your days in Europe
- \n\nYou can spend 90 days in any 180 in the Schengen area without a visa.
-  How the rolling count works and how to plan a longer trip.\n\nRead it on
-  TravelDeals 👇\n\n#Schengen90180Rule #TravelDeals #ShmorAI\n\n━━ X
-  post ━━\nThe Schengen 90/180 day rule explained: how to count your d
- ays in Europe\n\nYou can spend 90 days in any 180 in the Schengen area wi
- thout a visa. How the rolling count works and how to plan a longer trip.\
- n\nhttps://traveldeals.shmor.ai/blog/schengen-90-180-day-rule-explained/?
- utm_source=x&utm_medium=social&utm_campaign=autopost\n\n#Schengen90180Rul
- e #TravelDeals
-URL:https://traveldeals.shmor.ai/blog/schengen-90-180-day-rule-explained/
+ TravelDeals (traveldeals.shmor.ai)\nArticle: Taking medicines abroad: UK 
+ rules\, paperwork and hand luggage\nLink: https://traveldeals.shmor.ai/bl
+ og/taking-medicines-abroad-uk-controlled-drugs-rules/\nKeywords: taking m
+ edicines abroad\, travelling with prescription medication\, taking medici
+ ne abroad uk\, controlled drugs travel\, doctor's letter for medication a
+ broad\, medication in hand luggage\nHashtags:\n  Facebook: #TakingMedicin
+ esAbroad #ControlledDrugsTravel #TravelDeals #ShmorAI\n  X: #TakingMedici
+ nesAbroad #TravelDeals\n\n━━ Facebook post ━━\nTaking medicines a
+ broad: UK rules\, paperwork and hand luggage\n\nWhat GOV.UK says about co
+ ntrolled drugs\, hand luggage and paperwork when you travel with medicine
+ s.\n\nRead it on TravelDeals 👇\n\n#TakingMedicinesAbroad #ControlledDr
+ ugsTravel #TravelDeals #ShmorAI\n\n━━ X post ━━\nTaking medicines
+  abroad: UK rules\, paperwork and hand luggage\n\nWhat GOV.UK says about 
+ controlled drugs\, hand luggage and paperwork when you travel with medici
+ nes.\n\nhttps://traveldeals.shmor.ai/blog/taking-medicines-abroad-uk-cont
+ rolled-drugs-rules/?utm_source=x&utm_medium=social&utm_campaign=autopost\
+ n\n#TakingMedicinesAbroad #TravelDeals
+URL:https://traveldeals.shmor.ai/blog/taking-medicines-abroad-uk-controlle
+ d-drugs-rules/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261220080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261220T080000Z
 DTEND:20261220T081500Z
 SUMMARY:📝 Facebook + X: UK SEW: Sewing children's nightwear: the UK fla
@@ -3071,7 +3073,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261220120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261220T120000Z
 DTEND:20261220T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: ViralGadgets: Qi2 wireless charging 
@@ -3107,7 +3109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261220170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261220T170000Z
 DTEND:20261220T171500Z
 SUMMARY:📝 Facebook + X: VoucherVault: Can you stack promo codes? What r
@@ -3136,7 +3138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261221080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261221T080000Z
 DTEND:20261221T081500Z
 SUMMARY:📝 Facebook + X: BestVPNs: VPN split tunneling: what it does\, t
@@ -3165,7 +3167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261221120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261221T120000Z
 DTEND:20261221T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: BuildLaw: The Scheme for Constructio
@@ -3205,7 +3207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261221170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261221T170000Z
 DTEND:20261221T171500Z
 SUMMARY:📝 Facebook + X: CareCompass: Two dental plans: how coordination
@@ -3236,70 +3238,74 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261222080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261222T080000Z
 DTEND:20261222T081500Z
-SUMMARY:📝 Facebook + X: CarHireDeals: Child car seats in a hire car: UK
-  rules and tips
+SUMMARY:📝 Facebook + X: CarHireDeals: Driving in the UK in a hire car: 
+ a visitor’s guide
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Tue\, 22 Dec 2026\, 0
  8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
- CarHireDeals (carhiredeals.shmor.ai)\nArticle: Child car seats in a hire 
- car: UK rules and tips\nLink: https://carhiredeals.shmor.ai/blog/child-ca
- r-seats-hire-car-uk-rules/\nKeywords: child car seat hire car\, car hire 
- child seat uk\, booster seat car hire\, baby seat car rental\, child car 
- seat rules uk\, car seat rules 135cm\nHashtags:\n  Facebook: #CarHire #Ca
- rRental #CarHireDeals #ShmorAI\n  X: #CarHire #CarHireDeals\n\n━━ Fac
- ebook post ━━\nChild car seats in a hire car: UK rules and tips\n\nUK
-  child car seat rules and what to ask your hire company before you book a
-  seat.\n\nRead it on CarHireDeals 👇\n\n#CarHire #CarRental #CarHireDea
- ls #ShmorAI\n\n━━ X post ━━\nChild car seats in a hire car: UK ru
- les and tips\n\nUK child car seat rules and what to ask your hire company
-  before you book a seat.\n\nhttps://carhiredeals.shmor.ai/blog/child-car-
- seats-hire-car-uk-rules/?utm_source=x&utm_medium=social&utm_campaign=auto
- post\n\n#CarHire #CarHireDeals
-URL:https://carhiredeals.shmor.ai/blog/child-car-seats-hire-car-uk-rules/
+ CarHireDeals (carhiredeals.shmor.ai)\nArticle: Driving in the UK in a hir
+ e car: a visitor’s guide\nLink: https://carhiredeals.shmor.ai/blog/driv
+ ing-uk-hire-car-visitor-guide-licence-speed-limits/\nKeywords: driving in
+  the uk hire car\, can i drive in the uk with a us licence\, uk speed lim
+ its for cars\, driving in britain tourist\, hire car uk visitor\, drive o
+ n the left uk\nHashtags:\n  Facebook: #CarHire #CarRental #CarHireDeals #
+ ShmorAI\n  X: #CarHire #CarHireDeals\n\n━━ Facebook post ━━\nDriv
+ ing in the UK in a hire car: a visitor’s guide\n\nLicence rules\, speed
+  limits and pick-up tips for visitors driving a UK hire car.\n\nRead it o
+ n CarHireDeals 👇\n\n#CarHire #CarRental #CarHireDeals #ShmorAI\n\n━
+ ━ X post ━━\nDriving in the UK in a hire car: a visitor’s guide\n
+ \nLicence rules\, speed limits and pick-up tips for visitors driving a UK
+  hire car.\n\nhttps://carhiredeals.shmor.ai/blog/driving-uk-hire-car-visi
+ tor-guide-licence-speed-limits/?utm_source=x&utm_medium=social&utm_campai
+ gn=autopost\n\n#CarHire #CarHireDeals
+URL:https://carhiredeals.shmor.ai/blog/driving-uk-hire-car-visitor-guide-l
+ icence-speed-limits/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261222120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261222T120000Z
 DTEND:20261222T121500Z
-SUMMARY:📝 Facebook + X + LinkedIn: CruiseDeals: Seasickness on a cruise
- : how to prevent and ease it
+SUMMARY:📝 Facebook + X + LinkedIn: CruiseDeals: Cruising while pregnant
+ : cut-offs\, insurance and what to check
 DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
   may change if newer articles are published)\nWhen: Tue\, 22 Dec 2026\, 1
  2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
- dIn (Alex F Morgan)\nSite: CruiseDeals (cruisedeals.shmor.ai)\nArticle: S
- easickness on a cruise: how to prevent and ease it\nLink: https://cruised
- eals.shmor.ai/blog/seasickness-on-a-cruise-how-to-prevent-it/\nKeywords: 
- seasickness on a cruise\, cruise seasickness tips\, how to avoid seasickn
- ess on a cruise\, motion sickness cruise ship\, seasickness remedies crui
- se\, best cabin for seasickness\nHashtags:\n  Facebook: #CruiseSeasicknes
- sTips #CruiseDeals #ShmorAI\n  X: #CruiseSeasicknessTips #CruiseDeals\n  
- LinkedIn: #CruiseSeasicknessTips #CruiseDeals #ShmorAI\n\n━━ Facebook
-  post ━━\nSeasickness on a cruise: how to prevent and ease it\n\nNHS-
- based tips to prevent and ease seasickness on a cruise\, from cabin choic
- e to pharmacy remedies.\n\nRead it on CruiseDeals 👇\n\n#CruiseSeasickn
- essTips #CruiseDeals #ShmorAI\n\n━━ X post ━━\nSeasickness on a c
- ruise: how to prevent and ease it\n\nNHS-based tips to prevent and ease s
- easickness on a cruise\, from cabin choice to pharmacy remedies.\n\nhttps
- ://cruisedeals.shmor.ai/blog/seasickness-on-a-cruise-how-to-prevent-it/?u
- tm_source=x&utm_medium=social&utm_campaign=autopost\n\n#CruiseSeasickness
- Tips #CruiseDeals\n\n━━ LinkedIn post ━━\nSeasickness on a cruise
- : how to prevent and ease it\n\nNHS-based tips to prevent and ease seasic
- kness on a cruise\, from cabin choice to pharmacy remedies.\n\nRead it on
-  CruiseDeals: https://cruisedeals.shmor.ai/blog/seasickness-on-a-cruise-h
- ow-to-prevent-it/?utm_source=linkedin&utm_medium=social&utm_campaign=auto
- post\n\n#CruiseSeasicknessTips #CruiseDeals #ShmorAI
-URL:https://cruisedeals.shmor.ai/blog/seasickness-on-a-cruise-how-to-preve
- nt-it/
+ dIn (Alex F Morgan)\nSite: CruiseDeals (cruisedeals.shmor.ai)\nArticle: C
+ ruising while pregnant: cut-offs\, insurance and what to check\nLink: htt
+ ps://cruisedeals.shmor.ai/blog/cruising-while-pregnant-cut-offs-insurance
+ -checks/\nKeywords: cruise while pregnant\, can you go on a cruise when p
+ regnant\, pregnant cruise cut off weeks\, cruise pregnancy policy\, cruis
+ e insurance pregnancy\, nhs travelling pregnant\nHashtags:\n  Facebook: #
+ CruiseWhilePregnant #CruisePregnancyPolicy #CruiseInsurancePregnancy #Cru
+ iseDeals #ShmorAI\n  X: #CruiseWhilePregnant #CruiseDeals\n  LinkedIn: #C
+ ruiseWhilePregnant #CruisePregnancyPolicy #CruiseDeals #ShmorAI\n\n━━
+  Facebook post ━━\nCruising while pregnant: cut-offs\, insurance and 
+ what to check\n\nCruise line cut-offs\, NHS advice and insurance checks i
+ f you are expecting.\n\nRead it on CruiseDeals 👇\n\n#CruiseWhilePregna
+ nt #CruisePregnancyPolicy #CruiseInsurancePregnancy #CruiseDeals #ShmorAI
+ \n\n━━ X post ━━\nCruising while pregnant: cut-offs\, insurance a
+ nd what to check\n\nCruise line cut-offs\, NHS advice and insurance check
+ s if you are expecting.\n\nhttps://cruisedeals.shmor.ai/blog/cruising-whi
+ le-pregnant-cut-offs-insurance-checks/?utm_source=x&utm_medium=social&utm
+ _campaign=autopost\n\n#CruiseWhilePregnant #CruiseDeals\n\n━━ LinkedI
+ n post ━━\nCruising while pregnant: cut-offs\, insurance and what to 
+ check\n\nCruise line cut-offs\, NHS advice and insurance checks if you ar
+ e expecting.\n\nRead it on CruiseDeals: https://cruisedeals.shmor.ai/blog
+ /cruising-while-pregnant-cut-offs-insurance-checks/?utm_source=linkedin&u
+ tm_medium=social&utm_campaign=autopost\n\n#CruiseWhilePregnant #CruisePre
+ gnancyPolicy #CruiseDeals #ShmorAI
+URL:https://cruisedeals.shmor.ai/blog/cruising-while-pregnant-cut-offs-ins
+ urance-checks/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261222170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261222T170000Z
 DTEND:20261222T171500Z
 SUMMARY:📝 Facebook + X: DevisArtisans: Affichage du permis de construir
@@ -3330,7 +3336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261223080000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261223T080000Z
 DTEND:20261223T081500Z
 SUMMARY:📝 Facebook + X: DomCom Insure: How to complain about your insur
@@ -3360,7 +3366,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261223120000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261223T120000Z
 DTEND:20261223T121500Z
 SUMMARY:📝 Facebook + X + LinkedIn: EnergySavers: Boiler Upgrade Scheme:
@@ -3398,7 +3404,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shmor-20261223170000000@shmor.ai
-DTSTAMP:20261209T213115Z
+DTSTAMP:20261210T231935Z
 DTSTART:20261223T170000Z
 DTEND:20261223T171500Z
 SUMMARY:📝 Facebook + X: FullBars: Broadband automatic compensation: wha
@@ -3424,6 +3430,103 @@ DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
  m_medium=social&utm_campaign=autopost\n\n#BroadbandCompensationUK #FullBa
  rs
 URL:https://fullbars.shmor.ai/blog/broadband-automatic-compensation-uk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261224080000000@shmor.ai
+DTSTAMP:20261210T231935Z
+DTSTART:20261224T080000Z
+DTEND:20261224T081500Z
+SUMMARY:📝 Facebook + X: HandwerkerFinder: Wasserleitungen und Außenwas
+ serhahn frostsicher machen
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Thu\, 24 Dec 2026\, 0
+ 8:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
+ HandwerkerFinder (handwerkerfinder.shmor.ai)\nArticle: Wasserleitungen un
+ d Außenwasserhahn frostsicher machen\nLink: https://handwerkerfinder.shm
+ or.ai/blog/wasserleitungen-frostsicher-machen/\nKeywords: außenwasserhah
+ n winterfest machen\, wasserleitung frostsicher machen\, wasserleitung ei
+ ngefroren was tun\, frostschaden wasserleitung versicherung\, außenhahn 
+ entleeren\, rohre vor frost schützen\nHashtags:\n  Facebook: #Außenhahn
+ Entleeren #HandwerkerFinder #ShmorAI\n  X: #AußenhahnEntleeren #Handwerk
+ erFinder\n\n━━ Facebook post ━━\nWasserleitungen und Außenwasser
+ hahn frostsicher machen\n\nSo machen Sie Außenhahn und Wasserleitungen w
+ interfest\, und was Ihre Versicherung erwartet.\n\nJetzt lesen auf Handwe
+ rkerFinder 👇\n\n#AußenhahnEntleeren #HandwerkerFinder #ShmorAI\n\n━
+ ━ X post ━━\nWasserleitungen und Außenwasserhahn frostsicher mache
+ n\n\nSo machen Sie Außenhahn und Wasserleitungen winterfest\, und was Ih
+ re Versicherung erwartet.\n\nhttps://handwerkerfinder.shmor.ai/blog/wasse
+ rleitungen-frostsicher-machen/?utm_source=x&utm_medium=social&utm_campaig
+ n=autopost\n\n#AußenhahnEntleeren #HandwerkerFinder
+URL:https://handwerkerfinder.shmor.ai/blog/wasserleitungen-frostsicher-mac
+ hen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261224120000000@shmor.ai
+DTSTAMP:20261210T231935Z
+DTSTART:20261224T120000Z
+DTEND:20261224T121500Z
+SUMMARY:📝 Facebook + X + LinkedIn: HappyDaysOut: Historic Scotland fami
+ ly membership: is it worth it for a day out with kids?
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Thu\, 24 Dec 2026\, 1
+ 2:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\, Linke
+ dIn (Alex F Morgan)\nSite: HappyDaysOut (happydaysout.shmor.ai)\nArticle:
+  Historic Scotland family membership: is it worth it for a day out with k
+ ids?\nLink: https://happydaysout.shmor.ai/blog/historic-scotland-family-m
+ embership-worth-it/\nKeywords: historic scotland family membership\, hist
+ oric environment scotland membership\, historic scotland explorer pass\, 
+ historic scotland family ticket\, historic sundays scotland\, scottish ca
+ stles with kids\nHashtags:\n  Facebook: #HistoricSundaysScotland #HappyDa
+ ysOut #ShmorAI\n  X: #HistoricSundaysScotland #HappyDaysOut\n  LinkedIn: 
+ #HistoricSundaysScotland #HappyDaysOut #ShmorAI\n\n━━ Facebook post 
+ ━━\nHistoric Scotland family membership: is it worth it for a day out
+  with kids?\n\nHow HES family membership\, the Explorer Pass and Historic
+  Sundays work\, and how to decide.\n\nRead it on HappyDaysOut 👇\n\n#Hi
+ storicSundaysScotland #HappyDaysOut #ShmorAI\n\n━━ X post ━━\nHis
+ toric Scotland family membership: is it worth it for a day out with kids?
+ \n\nHow HES family membership\, the Explorer Pass and Historic Sundays wo
+ rk\, and how to decide.\n\nhttps://happydaysout.shmor.ai/blog/historic-sc
+ otland-family-membership-worth-it/?utm_source=x&utm_medium=social&utm_cam
+ paign=autopost\n\n#HistoricSundaysScotland #HappyDaysOut\n\n━━ Linked
+ In post ━━\nHistoric Scotland family membership: is it worth it for a
+  day out with kids?\n\nHow HES family membership\, the Explorer Pass and 
+ Historic Sundays work\, and how to decide.\n\nRead it on HappyDaysOut: ht
+ tps://happydaysout.shmor.ai/blog/historic-scotland-family-membership-wort
+ h-it/?utm_source=linkedin&utm_medium=social&utm_campaign=autopost\n\n#His
+ toricSundaysScotland #HappyDaysOut #ShmorAI
+URL:https://happydaysout.shmor.ai/blog/historic-scotland-family-membership
+ -worth-it/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shmor-20261224170000000@shmor.ai
+DTSTAMP:20261210T231935Z
+DTSTART:20261224T170000Z
+DTEND:20261224T171500Z
+SUMMARY:📝 Facebook + X: HotelHero: Hotel theft in the UK: are hotels li
+ able for your belongings?
+DESCRIPTION:Status: Planned (forecast\; scheduled into Buffer 48 h ahead\,
+  may change if newer articles are published)\nWhen: Thu\, 24 Dec 2026\, 1
+ 7:00 (UK time)\nNetworks: Facebook (Shmor.ai Page)\, X (@Shmorai)\nSite: 
+ HotelHero (hotelhero.shmor.ai)\nArticle: Hotel theft in the UK: are hotel
+ s liable for your belongings?\nLink: https://hotelhero.shmor.ai/blog/hote
+ l-theft-lost-property-uk-law-liability/\nKeywords: hotel theft uk\, hotel
+  liable for stolen property\, hotel proprietors act 1956\, hotel lost pro
+ perty law uk\, stolen from hotel room uk\, hotel safe liability\nHashtags
+ :\n  Facebook: #HotelTheftUK #HotelSafeLiability #HotelHero #ShmorAI\n  X
+ : #HotelTheftUK #HotelHero\n\n━━ Facebook post ━━\nHotel theft in
+  the UK: are hotels liable for your belongings?\n\nWhat the Hotel Proprie
+ tors Act 1956 says about stolen or lost guest property.\n\nRead it on Hot
+ elHero 👇\n\n#HotelTheftUK #HotelSafeLiability #HotelHero #ShmorAI\n\n
+ ━━ X post ━━\nHotel theft in the UK: are hotels liable for your b
+ elongings?\n\nWhat the Hotel Proprietors Act 1956 says about stolen or lo
+ st guest property.\n\nhttps://hotelhero.shmor.ai/blog/hotel-theft-lost-pr
+ operty-uk-law-liability/?utm_source=x&utm_medium=social&utm_campaign=auto
+ post\n\n#HotelTheftUK #HotelHero
+URL:https://hotelhero.shmor.ai/blog/hotel-theft-lost-property-uk-law-liabi
+ lity/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
