@@ -1423,6 +1423,62 @@
    "title": "What a VPN doesn't protect you from: phishing, malware and weak passwords",
    "site": "BestVPNs",
    "buffer": "6b1b33861f13833596b8669f"
+  },
+  {
+   "at": "2026-12-13T08:00:00.000Z",
+   "service": "facebook",
+   "url": "https://buildlaw.shmor.ai/blog/who-pays-adjudication-costs/",
+   "title": "Who pays the costs of a construction adjudication?",
+   "site": "BuildLaw",
+   "buffer": "6b1c8c036424bceeb2e84404"
+  },
+  {
+   "at": "2026-12-13T08:00:00.000Z",
+   "service": "twitter",
+   "url": "https://buildlaw.shmor.ai/blog/who-pays-adjudication-costs/",
+   "title": "Who pays the costs of a construction adjudication?",
+   "site": "BuildLaw",
+   "buffer": "6b1c8c03eb81417f37dc6d9f"
+  },
+  {
+   "at": "2026-12-13T12:00:00.000Z",
+   "service": "facebook",
+   "url": "https://carecompass.shmor.ai/blog/dental-predetermination-pretreatment-estimate/",
+   "title": "Dental predetermination: how to find out what your insurance will pay before treatment",
+   "site": "CareCompass",
+   "buffer": "6b1c8c03bc9ba00e3237aaea"
+  },
+  {
+   "at": "2026-12-13T12:00:00.000Z",
+   "service": "twitter",
+   "url": "https://carecompass.shmor.ai/blog/dental-predetermination-pretreatment-estimate/",
+   "title": "Dental predetermination: how to find out what your insurance will pay before treatment",
+   "site": "CareCompass",
+   "buffer": "6b1c8c03f30f22d70696adcb"
+  },
+  {
+   "at": "2026-12-13T12:00:00.000Z",
+   "service": "linkedin",
+   "url": "https://carecompass.shmor.ai/blog/dental-predetermination-pretreatment-estimate/",
+   "title": "Dental predetermination: how to find out what your insurance will pay before treatment",
+   "site": "CareCompass",
+   "buffer": "6b1c8c036424bceeb2e8441b"
+  },
+  {
+   "at": "2026-12-13T17:00:00.000Z",
+   "service": "facebook",
+   "url": "https://carhiredeals.shmor.ai/blog/switzerland-motorway-vignette-2027-hire-car/",
+   "title": "Switzerland motorway vignette for hire car drivers: price, validity and the CHF 200 fine",
+   "site": "CarHireDeals",
+   "buffer": "6b1c8c04f30f22d70696adcd"
+  },
+  {
+   "at": "2026-12-13T17:00:00.000Z",
+   "service": "twitter",
+   "url": "https://carhiredeals.shmor.ai/blog/switzerland-motorway-vignette-2027-hire-car/",
+   "title": "Switzerland motorway vignette for hire car drivers: price, validity and the CHF 200 fine",
+   "site": "CarHireDeals",
+   "buffer": "6b1c8c04e4127730e12e5095"
   }
  ]
 }
