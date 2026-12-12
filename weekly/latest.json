@@ -1,10 +1,65 @@
 {
   "issue": "2026-W50",
-  "generated": "2026-12-11T06:42:47.938Z",
-  "subject": "The Shmor Weekly: How to find a hidden water leak with your water meter",
-  "preheader": "This week: LocalPlumbers, ProFinders, TradesStation and more, all in one place.",
+  "generated": "2026-12-12T06:44:03.223Z",
+  "subject": "The Shmor Weekly: Hire car damage check: what to do before you drive away",
+  "preheader": "This week: CarHireDeals, CruiseDeals, HotelHero and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
+    {
+      "site": "CarHireDeals",
+      "siteId": "carhiredeals",
+      "accent": "#2F6BFF",
+      "date": "2026-12-11",
+      "title": "Hire car damage check: what to do before you drive away",
+      "blurb": "How to inspect, photograph and record your hire car so you are not charged for damage you did not cause.",
+      "url": "https://carhiredeals.shmor.ai/blog/hire-car-damage-check-before-you-drive-away/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/ATW_Car_Rental_Center.jpg/1920px-ATW_Car_Rental_Center.jpg",
+      "imageAlt": "A car rental centre building at a regional airport"
+    },
+    {
+      "site": "CruiseDeals",
+      "siteId": "cruisedeals",
+      "accent": "#0E2A4D",
+      "date": "2026-12-11",
+      "title": "Palma cruise limits from 2027: what Mallorca cruisers should know",
+      "blurb": "The new agreement for Palma cruise calls from 2027: berth limits, ships per day and cleaner-ship priority.",
+      "url": "https://cruisedeals.shmor.ai/blog/palma-cruise-limits-2027-mallorca-cruise-passengers/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://images.unsplash.com/photo-1548574505-5e239809ee19?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Aerial view of several cruise ships docked at a turquoise harbour"
+    },
+    {
+      "site": "HotelHero",
+      "siteId": "hotelhero",
+      "accent": "#0F1A3C",
+      "date": "2026-12-11",
+      "title": "Paying for a hotel by card: Section 75 and chargeback explained",
+      "blurb": "Credit card or debit card? How Section 75 and chargeback can help if a hotel stay goes wrong.",
+      "url": "https://hotelhero.shmor.ai/blog/pay-for-hotel-by-credit-card-section-75-chargeback/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Neatly made hotel bed with white linen and throw pillows"
+    },
+    {
+      "site": "TravelDeals",
+      "siteId": "traveldeals",
+      "accent": "#0A6CD6",
+      "date": "2026-12-11",
+      "title": "Taking a child abroad: permission, consent letters and paperwork",
+      "blurb": "What GOV.UK says about permission, letters and proof when you take a child abroad.",
+      "url": "https://traveldeals.shmor.ai/blog/taking-a-child-abroad-permission-letter-uk/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://images.unsplash.com/photo-1693020077268-1a3b572103c1?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Family walking along the beach at sunset"
+    },
+    {
+      "site": "BuildLaw",
+      "siteId": "buildlaw",
+      "accent": "#0A1A33",
+      "date": "2026-12-10",
+      "title": "How to serve a notice under a construction contract (and prove it)",
+      "blurb": "What the Construction Act says about serving notices, why the contract's own wording comes first, and how to prove service.",
+      "url": "https://buildlaw.shmor.ai/blog/how-to-serve-notice-construction-contract/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://images.unsplash.com/photo-1774600166818-e554a4d4c376?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Two women in hard hats reviewing blueprints indoors"
+    },
     {
       "site": "LocalPlumbers",
       "siteId": "localplumbers",
@@ -17,6 +72,17 @@
       "imageAlt": "A pair of copper pipes on a wall"
     },
     {
+      "site": "OnBusLaw",
+      "siteId": "onbuslaw",
+      "accent": "#0F1E3A",
+      "date": "2026-12-10",
+      "title": "Website cookie consent rules: do you need a banner in the UK, EU and US?",
+      "blurb": "When you need cookie consent in the UK, EU and US, and what changed in the UK in 2026.",
+      "url": "https://onbuslaw.shmor.ai/blog/website-cookie-consent-rules-uk-eu-us/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "image": "https://images.unsplash.com/photo-1595666944516-bbb485958fb5?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Black and white sign reading privacy please"
+    },
+    {
       "site": "ProFinders",
       "siteId": "profinders",
       "accent": "#0F9B77",
@@ -26,72 +92,6 @@
       "url": "https://profinders.shmor.ai/blog/hiring-first-employee-uk-checklist/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
       "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Two people shaking hands"
-    },
-    {
-      "site": "TradesStation",
-      "siteId": "tradesstation",
-      "accent": "#FFB300",
-      "date": "2026-12-10",
-      "title": "Roof leak in winter: what to do first and who to call",
-      "blurb": "Roof leaking in a storm? What to do indoors first, why not to climb up yourself and how to find a competent roofer.",
-      "url": "https://tradesstation.shmor.ai/blog/roof-leak-in-winter-what-to-do/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1642799829852-4049c0a74d97?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Row of chimneys and pitched roofs on brick terraced houses"
-    },
-    {
-      "site": "UK SEW",
-      "siteId": "uksew",
-      "accent": "#14213D",
-      "date": "2026-12-10",
-      "title": "How to sew a blind hem on a sewing machine",
-      "blurb": "Hem trousers, skirts and curtains neatly: choose the blind hem foot and stitch, fold the hem and set the guide.",
-      "url": "https://uksew.shmor.ai/blog/how-to-sew-a-blind-hem-sewing-machine/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1633655442356-ab2dbc69c772?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Tailor working on a piece of cloth"
-    },
-    {
-      "site": "BestVPNs",
-      "siteId": "bestvpns",
-      "accent": "#141A24",
-      "date": "2026-12-09",
-      "title": "Hotel and airport Wi-Fi on holiday: what a VPN helps with and what it doesn't",
-      "blurb": "What a VPN does on hotel and airport Wi-Fi, plus official advice on banking and public networks.",
-      "url": "https://bestvpns.shmor.ai/blog/vpn-for-holiday-travel-hotel-airport-wifi/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1545184180-25d471fe75eb?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Man drinking coffee while using a laptop in a café"
-    },
-    {
-      "site": "CareCompass",
-      "siteId": "carecompass",
-      "accent": "#13213F",
-      "date": "2026-12-09",
-      "title": "Dental predetermination: how to find out what your insurance will pay before treatment",
-      "blurb": "A pre-estimate shows what your dental plan expects to pay before treatment, but it is not a guarantee.",
-      "url": "https://carecompass.shmor.ai/blog/dental-predetermination-pretreatment-estimate/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Clinician using a laptop with a stethoscope on the desk"
-    },
-    {
-      "site": "CarHireDeals",
-      "siteId": "carhiredeals",
-      "accent": "#2F6BFF",
-      "date": "2026-12-09",
-      "title": "Switzerland motorway vignette for hire car drivers: price, validity and the CHF 200 fine",
-      "blurb": "Swiss vignette price, validity, e-vignette and what to check when you hire a car.",
-      "url": "https://carhiredeals.shmor.ai/blog/switzerland-motorway-vignette-2027-hire-car/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/A2-Br%C3%BCcke_%C3%BCber_den_Tessin%2C_Airolo_TI_20250617-jag9889.jpg/1920px-A2-Br%C3%BCcke_%C3%BCber_den_Tessin%2C_Airolo_TI_20250617-jag9889.jpg",
-      "imageAlt": "Swiss A2 motorway bridge over the Ticino river at Airolo"
-    },
-    {
-      "site": "CruiseDeals",
-      "siteId": "cruisedeals",
-      "accent": "#0E2A4D",
-      "date": "2026-12-09",
-      "title": "Southampton cruise terminals: how to get there, park and arrive on time",
-      "blurb": "The five Southampton cruise terminals, drop-off, parking and when to arrive.",
-      "url": "https://cruisedeals.shmor.ai/blog/southampton-cruise-terminals-getting-there-parking/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Horizon_Cruise_Terminal%2C_Southampton_1.jpg/1920px-Horizon_Cruise_Terminal%2C_Southampton_1.jpg",
-      "imageAlt": "Horizon Cruise Terminal building at the Port of Southampton"
     }
   ],
   "cta": {
