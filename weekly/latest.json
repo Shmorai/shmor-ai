@@ -1,10 +1,54 @@
 {
   "issue": "2026-W51",
-  "generated": "2026-12-14T06:42:42.209Z",
-  "subject": "The Shmor Weekly: VAT domestic reverse charge: how it changes construction invoices",
-  "preheader": "This week: BuildLaw, HappyDaysOut, LocalPlumbers and more, all in one place.",
+  "generated": "2026-12-14T06:46:46.963Z",
+  "subject": "The Shmor Weekly: UK Clean Air Zones in a hire car: where they apply, whether you pay and how",
+  "preheader": "This week: CarHireDeals, CruiseDeals, HotelHero and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
+    {
+      "site": "CarHireDeals",
+      "siteId": "carhiredeals",
+      "accent": "#2F6BFF",
+      "date": "2026-12-14",
+      "title": "UK Clean Air Zones in a hire car: where they apply, whether you pay and how",
+      "blurb": "Which UK Clean Air Zones charge cars, the emission standards and how to pay, from GOV.UK.",
+      "url": "https://carhiredeals.shmor.ai/blog/uk-clean-air-zones-hire-car-bristol-birmingham-charges/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dighton_Street_Clean_Air_Zone_signs_-_June_2026.jpg/1920px-Dighton_Street_Clean_Air_Zone_signs_-_June_2026.jpg",
+      "imageAlt": "Clean Air Zone road signs on a city street in Bristol"
+    },
+    {
+      "site": "CruiseDeals",
+      "siteId": "cruisedeals",
+      "accent": "#0E2A4D",
+      "date": "2026-12-14",
+      "title": "Why do Alaska cruises stop in Canada? The Passenger Vessel Services Act explained",
+      "blurb": "The US law behind the Canadian port call on many Alaska cruises, in plain English.",
+      "url": "https://cruisedeals.shmor.ai/blog/why-alaska-cruises-stop-in-canada-passenger-vessel-services-act/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Canada_Place_Cruise_ship_2011.jpg/1920px-Canada_Place_Cruise_ship_2011.jpg",
+      "imageAlt": "A cruise ship berthed beside the Canada Place cruise terminal in Vancouver"
+    },
+    {
+      "site": "HotelHero",
+      "siteId": "hotelhero",
+      "accent": "#0F1A3C",
+      "date": "2026-12-14",
+      "title": "Christmas and New Year hotel breaks in the UK: bank holiday dates for 2026-27 and what to check before you book",
+      "blurb": "Official 2026-27 bank holiday dates and a quick checklist for a Christmas or New Year hotel stay.",
+      "url": "https://hotelhero.shmor.ai/blog/christmas-new-year-hotel-breaks-uk-bank-holiday-dates-2026-27/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Christmas_Market%2C_Princes_Street_Gardens_Edinburgh_-_geograph.org.uk_-_5995165.jpg/1920px-Christmas_Market%2C_Princes_Street_Gardens_Edinburgh_-_geograph.org.uk_-_5995165.jpg",
+      "imageAlt": "Christmas market stalls and lights in Princes Street Gardens, Edinburgh"
+    },
+    {
+      "site": "TravelDeals",
+      "siteId": "traveldeals",
+      "accent": "#0A6CD6",
+      "date": "2026-12-14",
+      "title": "Power banks on planes: the UK rules on 100Wh, two per person and hand luggage",
+      "blurb": "What the UK CAA says about power banks: hand luggage only, 100Wh, two per person.",
+      "url": "https://traveldeals.shmor.ai/blog/power-banks-on-planes-uk-rules-100wh-two-limit/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Alicante_Airport_Departures_June_2024.jpg/1920px-Alicante_Airport_Departures_June_2024.jpg",
+      "imageAlt": "Passengers and check-in desks in the departures hall of an airport terminal"
+    },
     {
       "site": "BuildLaw",
       "siteId": "buildlaw",
@@ -48,50 +92,6 @@
       "url": "https://onbuslaw.shmor.ai/blog/fake-delivery-text-scams-what-to-do/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1920px-Smartphone_display_screen.jpg",
       "imageAlt": "Close-up of a smartphone lock screen showing the time"
-    },
-    {
-      "site": "ProFinders",
-      "siteId": "profinders",
-      "accent": "#0F9B77",
-      "date": "2026-12-12",
-      "title": "Holiday entitlement and holiday pay: a UK employer's guide",
-      "blurb": "Holiday entitlement and pay for UK employers: 5.6 weeks, part-time and irregular hours, how to calculate pay and the 2026 record rules.",
-      "url": "https://profinders.shmor.ai/blog/holiday-entitlement-and-holiday-pay-uk-employers/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
-      "image": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "HR consultant meeting a candidate at an office desk"
-    },
-    {
-      "site": "ProSourced",
-      "siteId": "prosourced",
-      "accent": "#1A1233",
-      "date": "2026-12-12",
-      "title": "UK minimum wage rates for April 2027: what employers and payroll providers should do now",
-      "blurb": "The new UK minimum wage rates from April 2027 and a payroll checklist for employers and outsourced payroll providers.",
-      "url": "https://prosourced.shmor.ai/blog/minimum-wage-april-2027-payroll-checklist/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Account_Book_Ledger_MET_DP214203.jpg/1920px-Account_Book_Ledger_MET_DP214203.jpg",
-      "imageAlt": "An open 19th-century handwritten account ledger with columns of entries and sums"
-    },
-    {
-      "site": "TapTill",
-      "siteId": "taptill",
-      "accent": "#1C1A6E",
-      "date": "2026-12-12",
-      "title": "VAT and tax on card machine fees: what can a UK business reclaim?",
-      "blurb": "Which parts of a UK card machine bill carry VAT, what a VAT-registered business can reclaim and how card fees count as expenses.",
-      "url": "https://taptill.shmor.ai/blog/vat-and-tax-on-card-machine-fees/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
-      "image": "https://images.unsplash.com/photo-1564986410613-97e0b371efe5?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "A black adding calculator on a desk"
-    },
-    {
-      "site": "TradesStation",
-      "siteId": "tradesstation",
-      "accent": "#FFB300",
-      "date": "2026-12-12",
-      "title": "Damp and mould in winter: condensation, rising damp or a leak?",
-      "blurb": "Damp or mould this winter? How to tell condensation from rising damp or a leak, and which trade to call.",
-      "url": "https://tradesstation.shmor.ai/blog/damp-and-mould-condensation-or-rising-damp/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
-      "image": "https://images.unsplash.com/photo-1559173525-d16dfd7c17fe?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Light grey wall with an uneven plaster surface"
     }
   ],
   "cta": {
