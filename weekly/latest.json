@@ -1,10 +1,32 @@
 {
-  "issue": "2026-W50",
-  "generated": "2026-12-13T06:43:36.301Z",
-  "subject": "The Shmor Weekly: Low water pressure at home: what to check before you call anyone",
-  "preheader": "This week: LocalPlumbers, ProFinders, TradesStation and more, all in one place.",
+  "issue": "2026-W51",
+  "generated": "2026-12-14T06:42:42.209Z",
+  "subject": "The Shmor Weekly: VAT domestic reverse charge: how it changes construction invoices",
+  "preheader": "This week: BuildLaw, HappyDaysOut, LocalPlumbers and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
+    {
+      "site": "BuildLaw",
+      "siteId": "buildlaw",
+      "accent": "#0A1A33",
+      "date": "2026-12-12",
+      "title": "VAT domestic reverse charge: how it changes construction invoices",
+      "blurb": "When the VAT domestic reverse charge applies to UK construction work, who is an end user and what your invoice must show.",
+      "url": "https://buildlaw.shmor.ai/blog/vat-domestic-reverse-charge-construction-invoices/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/20230107_Construction_Site_Nuremberg.jpg/1920px-20230107_Construction_Site_Nuremberg.jpg",
+      "imageAlt": "A large building site with cranes and scaffolding in Nuremberg"
+    },
+    {
+      "site": "HappyDaysOut",
+      "siteId": "happydaysout",
+      "accent": "#FF7A1A",
+      "date": "2026-12-12",
+      "title": "Theme park height restrictions: how to plan a day out if your child is too short",
+      "blurb": "How minimum heights work, accompanied-rider rules and how to plan if a child is too short.",
+      "url": "https://happydaysout.shmor.ai/blog/theme-park-height-restrictions-kids/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Hyper_Coaster_Land_of_Legends_1.jpg/1920px-Hyper_Coaster_Land_of_Legends_1.jpg",
+      "imageAlt": "A large steel roller coaster track curving against the sky at an amusement park"
+    },
     {
       "site": "LocalPlumbers",
       "siteId": "localplumbers",
@@ -12,9 +34,20 @@
       "date": "2026-12-12",
       "title": "Low water pressure at home: what to check before you call anyone",
       "blurb": "Weak taps or shower? Check whether it's your plumbing or the water company, what the 0.7 bar standard means and when to call a plumber.",
-      "url": "https://localplumbers.shmor.ai/blog/low-water-pressure-at-home-causes-what-to-check/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "url": "https://localplumbers.shmor.ai/blog/low-water-pressure-at-home-causes-what-to-check/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
       "image": "https://images.unsplash.com/photo-1596394723269-b2cbca4e6313?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Water drop on a brass pipe"
+    },
+    {
+      "site": "OnBusLaw",
+      "siteId": "onbuslaw",
+      "accent": "#0F1E3A",
+      "date": "2026-12-12",
+      "title": "Fake parcel delivery texts: how to spot them, report them and recover",
+      "blurb": "How to spot fake missed-delivery texts, check a real parcel safely, report the message and what to do if you clicked.",
+      "url": "https://onbuslaw.shmor.ai/blog/fake-delivery-text-scams-what-to-do/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1920px-Smartphone_display_screen.jpg",
+      "imageAlt": "Close-up of a smartphone lock screen showing the time"
     },
     {
       "site": "ProFinders",
@@ -23,9 +56,31 @@
       "date": "2026-12-12",
       "title": "Holiday entitlement and holiday pay: a UK employer's guide",
       "blurb": "Holiday entitlement and pay for UK employers: 5.6 weeks, part-time and irregular hours, how to calculate pay and the 2026 record rules.",
-      "url": "https://profinders.shmor.ai/blog/holiday-entitlement-and-holiday-pay-uk-employers/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "url": "https://profinders.shmor.ai/blog/holiday-entitlement-and-holiday-pay-uk-employers/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
       "image": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "HR consultant meeting a candidate at an office desk"
+    },
+    {
+      "site": "ProSourced",
+      "siteId": "prosourced",
+      "accent": "#1A1233",
+      "date": "2026-12-12",
+      "title": "UK minimum wage rates for April 2027: what employers and payroll providers should do now",
+      "blurb": "The new UK minimum wage rates from April 2027 and a payroll checklist for employers and outsourced payroll providers.",
+      "url": "https://prosourced.shmor.ai/blog/minimum-wage-april-2027-payroll-checklist/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Account_Book_Ledger_MET_DP214203.jpg/1920px-Account_Book_Ledger_MET_DP214203.jpg",
+      "imageAlt": "An open 19th-century handwritten account ledger with columns of entries and sums"
+    },
+    {
+      "site": "TapTill",
+      "siteId": "taptill",
+      "accent": "#1C1A6E",
+      "date": "2026-12-12",
+      "title": "VAT and tax on card machine fees: what can a UK business reclaim?",
+      "blurb": "Which parts of a UK card machine bill carry VAT, what a VAT-registered business can reclaim and how card fees count as expenses.",
+      "url": "https://taptill.shmor.ai/blog/vat-and-tax-on-card-machine-fees/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://images.unsplash.com/photo-1564986410613-97e0b371efe5?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "A black adding calculator on a desk"
     },
     {
       "site": "TradesStation",
@@ -34,68 +89,13 @@
       "date": "2026-12-12",
       "title": "Damp and mould in winter: condensation, rising damp or a leak?",
       "blurb": "Damp or mould this winter? How to tell condensation from rising damp or a leak, and which trade to call.",
-      "url": "https://tradesstation.shmor.ai/blog/damp-and-mould-condensation-or-rising-damp/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
+      "url": "https://tradesstation.shmor.ai/blog/damp-and-mould-condensation-or-rising-damp/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
       "image": "https://images.unsplash.com/photo-1559173525-d16dfd7c17fe?w=1120&h=560&fit=crop&auto=format&q=70",
       "imageAlt": "Light grey wall with an uneven plaster surface"
-    },
-    {
-      "site": "UK SEW",
-      "siteId": "uksew",
-      "accent": "#14213D",
-      "date": "2026-12-12",
-      "title": "How to sew a zip on a sewing machine: standard and invisible",
-      "blurb": "Sewing in a zip: standard zip with a zipper foot, invisible zip with a concealed zip foot, plus fixes for puckers and wobbly stitching.",
-      "url": "https://uksew.shmor.ai/blog/how-to-sew-a-zip-sewing-machine-invisible-zip/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1497997092403-f091fcf5b6c4?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Sewing machine presser foot with thread on dark cloth"
-    },
-    {
-      "site": "BestVPNs",
-      "siteId": "bestvpns",
-      "accent": "#141A24",
-      "date": "2026-12-11",
-      "title": "Fake free VPN apps: the malware and proxy risk, and how to avoid it",
-      "blurb": "Malware can pose as a free VPN. Learn the warning signs and how to download and set up a VPN safely.",
-      "url": "https://bestvpns.shmor.ai/blog/fake-free-vpn-apps-malware-residential-proxy/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1614064643392-8dd713152ae9?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Pink and silver padlock resting on a black computer keyboard"
-    },
-    {
-      "site": "CareCompass",
-      "siteId": "carecompass",
-      "accent": "#13213F",
-      "date": "2026-12-11",
-      "title": "Is cosmetic surgery covered by insurance? How US plans draw the line",
-      "blurb": "Cosmetic surgery is usually not covered, but some procedures are when they are medically necessary. Here is how to check.",
-      "url": "https://carecompass.shmor.ai/blog/is-cosmetic-surgery-covered-by-insurance/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Two surgeons in blue scrubs performing a procedure in an operating room"
-    },
-    {
-      "site": "CarHireDeals",
-      "siteId": "carhiredeals",
-      "accent": "#2F6BFF",
-      "date": "2026-12-11",
-      "title": "Hire car damage check: what to do before you drive away",
-      "blurb": "How to inspect, photograph and record your hire car so you are not charged for damage you did not cause.",
-      "url": "https://carhiredeals.shmor.ai/blog/hire-car-damage-check-before-you-drive-away/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/ATW_Car_Rental_Center.jpg/1920px-ATW_Car_Rental_Center.jpg",
-      "imageAlt": "A car rental centre building at a regional airport"
-    },
-    {
-      "site": "CruiseDeals",
-      "siteId": "cruisedeals",
-      "accent": "#0E2A4D",
-      "date": "2026-12-11",
-      "title": "Palma cruise limits from 2027: what Mallorca cruisers should know",
-      "blurb": "The new agreement for Palma cruise calls from 2027: berth limits, ships per day and cleaner-ship priority.",
-      "url": "https://cruisedeals.shmor.ai/blog/palma-cruise-limits-2027-mallorca-cruise-passengers/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50",
-      "image": "https://images.unsplash.com/photo-1548574505-5e239809ee19?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Aerial view of several cruise ships docked at a turquoise harbour"
     }
   ],
   "cta": {
     "text": "Explore every Shmor marketplace",
-    "url": "https://shmor.ai/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W50"
+    "url": "https://shmor.ai/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51"
   }
 }
