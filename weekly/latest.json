@@ -1,8 +1,8 @@
 {
   "issue": "2026-W51",
-  "generated": "2026-12-15T06:43:05.715Z",
+  "generated": "2026-12-16T06:45:16.671Z",
   "subject": "The Shmor Weekly: UK Clean Air Zones in a hire car: where they apply, whether you pay and how",
-  "preheader": "This week: CarHireDeals, CruiseDeals, HotelHero and more, all in one place.",
+  "preheader": "This week: CarHireDeals, CruiseDeals, EnergySavers and more, all in one place.",
   "intro": "Here's this week's round-up from across the Shmor network: the freshest guides and money-saving finds from 8 of our marketplaces, picked so you don't have to go looking.",
   "items": [
     {
@@ -28,6 +28,28 @@
       "imageAlt": "A cruise ship berthed beside the Canada Place cruise terminal in Vancouver"
     },
     {
+      "site": "EnergySavers",
+      "siteId": "energysavers",
+      "accent": "#062A23",
+      "date": "2026-12-14",
+      "title": "Energy back bill: when your supplier can and cannot charge you for past usage",
+      "blurb": "Ofgem's 12-month back billing rule: when you do not have to pay, when you do, and how to challenge a back bill.",
+      "url": "https://energysavers.shmor.ai/blog/energy-back-bill-12-month-rule/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "A black and white electricity meter"
+    },
+    {
+      "site": "FullBars",
+      "siteId": "fullbars",
+      "accent": "#0D0B24",
+      "date": "2026-12-14",
+      "title": "How to improve your home Wi-Fi: mesh vs booster vs powerline, and when to check your broadband first",
+      "blurb": "Mesh, Wi-Fi boosters or powerline adapters? How to fix weak Wi-Fi, and how to tell if your broadband is the real culprit.",
+      "url": "https://fullbars.shmor.ai/blog/improve-home-wifi-mesh-booster-powerline/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://images.unsplash.com/photo-1616531770192-6eaea74c2456?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Laptop showing a video call next to a houseplant"
+    },
+    {
       "site": "HotelHero",
       "siteId": "hotelhero",
       "accent": "#0F1A3C",
@@ -37,6 +59,17 @@
       "url": "https://hotelhero.shmor.ai/blog/christmas-new-year-hotel-breaks-uk-bank-holiday-dates-2026-27/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Christmas_Market%2C_Princes_Street_Gardens_Edinburgh_-_geograph.org.uk_-_5995165.jpg/1920px-Christmas_Market%2C_Princes_Street_Gardens_Edinburgh_-_geograph.org.uk_-_5995165.jpg",
       "imageAlt": "Christmas market stalls and lights in Princes Street Gardens, Edinburgh"
+    },
+    {
+      "site": "StorageSavings",
+      "siteId": "storagesavings",
+      "accent": "#FACC15",
+      "date": "2026-12-14",
+      "title": "Moving house and need storage in between? How to plan for a gap between completion dates",
+      "blurb": "Completion dates not matching? How short-term self storage can bridge a house move, and what to check first.",
+      "url": "https://storagesavings.shmor.ai/blog/moving-house-storage-gap-completion-dates/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://images.unsplash.com/photo-1663625318264-695d2d04f11a?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "Packed boxes in a room by a window ready for storage"
     },
     {
       "site": "TravelDeals",
@@ -50,48 +83,15 @@
       "imageAlt": "Passengers and check-in desks in the departures hall of an airport terminal"
     },
     {
-      "site": "BuildLaw",
-      "siteId": "buildlaw",
-      "accent": "#0A1A33",
-      "date": "2026-12-12",
-      "title": "VAT domestic reverse charge: how it changes construction invoices",
-      "blurb": "When the VAT domestic reverse charge applies to UK construction work, who is an end user and what your invoice must show.",
-      "url": "https://buildlaw.shmor.ai/blog/vat-domestic-reverse-charge-construction-invoices/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/20230107_Construction_Site_Nuremberg.jpg/1920px-20230107_Construction_Site_Nuremberg.jpg",
-      "imageAlt": "A large building site with cranes and scaffolding in Nuremberg"
-    },
-    {
-      "site": "HappyDaysOut",
-      "siteId": "happydaysout",
-      "accent": "#FF7A1A",
-      "date": "2026-12-12",
-      "title": "Theme park height restrictions: how to plan a day out if your child is too short",
-      "blurb": "How minimum heights work, accompanied-rider rules and how to plan if a child is too short.",
-      "url": "https://happydaysout.shmor.ai/blog/theme-park-height-restrictions-kids/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Hyper_Coaster_Land_of_Legends_1.jpg/1920px-Hyper_Coaster_Land_of_Legends_1.jpg",
-      "imageAlt": "A large steel roller coaster track curving against the sky at an amusement park"
-    },
-    {
-      "site": "LocalPlumbers",
-      "siteId": "localplumbers",
-      "accent": "#C35F25",
-      "date": "2026-12-12",
-      "title": "Low water pressure at home: what to check before you call anyone",
-      "blurb": "Weak taps or shower? Check whether it's your plumbing or the water company, what the 0.7 bar standard means and when to call a plumber.",
-      "url": "https://localplumbers.shmor.ai/blog/low-water-pressure-at-home-causes-what-to-check/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
-      "image": "https://images.unsplash.com/photo-1596394723269-b2cbca4e6313?w=1120&h=560&fit=crop&auto=format&q=70",
-      "imageAlt": "Water drop on a brass pipe"
-    },
-    {
-      "site": "OnBusLaw",
-      "siteId": "onbuslaw",
-      "accent": "#0F1E3A",
-      "date": "2026-12-12",
-      "title": "Fake parcel delivery texts: how to spot them, report them and recover",
-      "blurb": "How to spot fake missed-delivery texts, check a real parcel safely, report the message and what to do if you clicked.",
-      "url": "https://onbuslaw.shmor.ai/blog/fake-delivery-text-scams-what-to-do/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1920px-Smartphone_display_screen.jpg",
-      "imageAlt": "Close-up of a smartphone lock screen showing the time"
+      "site": "VoucherVault",
+      "siteId": "vouchervault",
+      "accent": "#E5136F",
+      "date": "2026-12-14",
+      "title": "Christmas order running late? Your delivery and refund rights in the UK and US",
+      "blurb": "Late Christmas parcel? The UK 30-day delivery rule, your cancellation rights, the US FTC shipping rule and how to complain.",
+      "url": "https://vouchervault.shmor.ai/blog/christmas-orders-late-delivery-rights-uk-us/?utm_source=shmor-weekly&utm_medium=email&utm_campaign=2026-W51",
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1120&h=560&fit=crop&auto=format&q=70",
+      "imageAlt": "A shopper holding paper shopping bags"
     }
   ],
   "cta": {
